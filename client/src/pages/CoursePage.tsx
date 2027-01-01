@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import type { ChapterProgressSummary } from '@shared/types';
+import type { ChapterProgressSummary, ReviewSessionDetail } from '@shared/types';
 import { apiFetch } from '../api';
 import { AppHeader } from '../components/AppHeader';
 import { useLearner } from '../context/LearnerContext';
@@ -50,11 +50,13 @@ export function CoursePage() {
     setStartingReview(ch.chapterId);
     setError(null);
     try {
-      const res = await apiFetch<{ session: { id: number } }>('/api/reviews/start', {
+      const res = await apiFetch<{ session: ReviewSessionDetail }>('/api/reviews/start', {
         method: 'POST',
         body: { learnerId: learner.id, chapterId: ch.chapterId }
       });
-      navigate(`/review/${res.session.id}`);
+      navigate(`/review/${res.session.id}`, {
+        state: { initialSession: res.session }
+      });
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Could not start review.');
     } finally {

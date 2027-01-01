@@ -18,6 +18,30 @@ export interface OpenRouterCallOptions {
 export interface OpenRouterResult {
   content: string;
   model: string;
+  finishReason: string | null;
+}
+
+export const DEFAULT_OPENROUTER_MAX_TOKENS = 4096;
+export const MIN_OPENROUTER_MAX_TOKENS = 512;
+export const MAX_OPENROUTER_MAX_TOKENS = 32768;
+
+export class OpenRouterTokenLimitError extends Error {
+  readonly code = 'token_limit' as const;
+  readonly maxTokens: number;
+
+  constructor(maxTokens: number, message?: string) {
+    super(
+      message ??
+        `The model hit the max output token limit (${maxTokens} tokens) before finishing its reply. Ask a parent to increase Max Output Tokens in Parent Dashboard -> Settings.`
+    );
+    this.name = 'OpenRouterTokenLimitError';
+    this.maxTokens = maxTokens;
+  }
+}
+
+export function clampOpenRouterMaxTokens(value: number): number {
+  if (!Number.isFinite(value)) return DEFAULT_OPENROUTER_MAX_TOKENS;
+  return Math.min(MAX_OPENROUTER_MAX_TOKENS, Math.max(MIN_OPENROUTER_MAX_TOKENS, Math.round(value)));
 }
 
 const OPENROUTER_URL = 'https://openrouter.ai/api/v1/chat/completions';
@@ -25,6 +49,7 @@ const OPENROUTER_URL = 'https://openrouter.ai/api/v1/chat/completions';
 export function getOpenRouterConfig(db: DatabaseSync): {
   apiKey: string;
   model: string;
+  maxTokens: number;
   maxReviewTurns: number;
 } {
   const apiKey = (getSetting(db, 'openrouter_api_key') || process.env.OPENROUTER_API_KEY || '').trim();
@@ -33,9 +58,16 @@ export function getOpenRouterConfig(db: DatabaseSync): {
     process.env.OPENROUTER_MODEL ||
     'anthropic/claude-sonnet-4'
   ).trim();
+  const rawMaxTokens = Number.parseInt(
+    getSetting(db, 'openrouter_max_tokens') ||
+      process.env.OPENROUTER_MAX_TOKENS ||
+      String(DEFAULT_OPENROUTER_MAX_TOKENS),
+    10
+  );
+  const maxTokens = clampOpenRouterMaxTokens(rawMaxTokens);
   const rawTurns = Number.parseInt(getSetting(db, 'max_review_turns') || '8', 10);
   const maxReviewTurns = Number.isFinite(rawTurns) ? Math.min(20, Math.max(3, rawTurns)) : 8;
-  return { apiKey, model, maxReviewTurns };
+  return { apiKey, model, maxTokens, maxReviewTurns };
 }
 
 export async function callOpenRouter(options: OpenRouterCallOptions): Promise<OpenRouterResult> {
@@ -45,11 +77,13 @@ export async function callOpenRouter(options: OpenRouterCallOptions): Promise<Op
     );
   }
 
+  const effectiveMaxTokens = options.maxTokens ?? DEFAULT_OPENROUTER_MAX_TOKENS;
+
   const body: Record<string, unknown> = {
     model: options.model,
     messages: options.messages,
     temperature: options.temperature ?? 0.5,
-    max_tokens: options.maxTokens ?? 1200
+    max_tokens: effectiveMaxTokens
   };
 
   if (options.jsonMode) {
@@ -93,16 +127,22 @@ export async function callOpenRouter(options: OpenRouterCallOptions): Promise<Op
 
   const data = (await response.json()) as {
     model?: string;
-    choices?: { message?: { content?: string | null } }[];
+    choices?: { finish_reason?: string | null; message?: { content?: string | null } }[];
   };
-  const content = data.choices?.[0]?.message?.content?.trim();
+  const choice = data.choices?.[0];
+  const finishReason = choice?.finish_reason ?? null;
+  const content = choice?.message?.content?.trim();
   if (!content) {
+    if (finishReason === 'length') {
+      throw new OpenRouterTokenLimitError(effectiveMaxTokens);
+    }
     throw new Error('OpenRouter returned an empty response.');
   }
 
   return {
     content,
-    model: data.model || options.model
+    model: data.model || options.model,
+    finishReason
   };
 }
 

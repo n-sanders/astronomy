@@ -144,7 +144,8 @@ export function registerChapterQuizRoutes(
           chapter,
           results: graded.results,
           apiKey: config.apiKey,
-          model: config.model
+          model: config.model,
+          maxTokens: config.maxTokens
         });
         overallCoaching = coaching.overallCoaching;
         for (const r of graded.results) {

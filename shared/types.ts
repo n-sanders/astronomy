@@ -202,6 +202,12 @@ export interface ReviewMessage {
   createdAt: string;
 }
 
+export interface ReviewWarning {
+  code: 'token_limit';
+  message: string;
+  maxTokens: number;
+}
+
 export interface ReviewSessionDetail {
   id: number;
   sittingId: number;
@@ -259,6 +265,7 @@ export interface ParentSettingsView {
   hasApiKey: boolean;
   apiKeyMasked: string;
   openrouterModel: string;
+  openrouterMaxTokens: number;
   maxReviewTurns: number;
   siteTitle: string;
   pinConfigured: boolean;

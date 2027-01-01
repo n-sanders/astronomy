@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import type { ChapterProgressSummary, ParsedBlock } from '@shared/types';
+import type { ChapterProgressSummary, ParsedBlock, ReviewSessionDetail } from '@shared/types';
 import { apiFetch } from '../api';
 import { AppHeader } from '../components/AppHeader';
 import { TextbookBlocks } from '../components/TextbookBlock';
@@ -146,11 +146,13 @@ export function ReaderPage() {
     setStartingReview(true);
     setError(null);
     try {
-      const res = await apiFetch<{ session: { id: number } }>('/api/reviews/start', {
+      const res = await apiFetch<{ session: ReviewSessionDetail }>('/api/reviews/start', {
         method: 'POST',
         body: { learnerId: learner.id, chapterId }
       });
-      navigate(`/review/${res.session.id}`);
+      navigate(`/review/${res.session.id}`, {
+        state: { initialSession: res.session }
+      });
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Could not start review.');
     } finally {
@@ -288,7 +290,7 @@ export function ReaderPage() {
                   disabled={startingReview}
                   onClick={handleStartReview}
                 >
-                  {startingReview ? 'Preparing Socratic review…' : 'Stop and review today’s reading'}
+                  {startingReview ? 'Opening review…' : 'Stop and review today’s reading'}
                 </button>
               )}
 

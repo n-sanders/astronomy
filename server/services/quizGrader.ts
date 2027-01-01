@@ -90,6 +90,7 @@ export async function generateMissedQuestionCoaching(params: {
   results: GradedQuestionResult[];
   apiKey: string;
   model: string;
+  maxTokens?: number;
 }): Promise<{
   overallCoaching: string | null;
   perQuestionCoaching: Record<string, string>;
@@ -136,7 +137,7 @@ export async function generateMissedQuestionCoaching(params: {
         { role: 'user', content: missedContext }
       ],
       temperature: 0.4,
-      maxTokens: 1000,
+      maxTokens: params.maxTokens ?? 4096,
       jsonMode: true
     });
 

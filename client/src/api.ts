@@ -1,8 +1,16 @@
 export class ApiError extends Error {
   status: number;
-  constructor(message: string, status: number) {
+  code?: string;
+  maxTokens?: number;
+  constructor(
+    message: string,
+    status: number,
+    extra?: { code?: string; maxTokens?: number }
+  ) {
     super(message);
     this.status = status;
+    this.code = extra?.code;
+    this.maxTokens = extra?.maxTokens;
   }
 }
 
@@ -31,11 +39,16 @@ export async function apiFetch<T>(
   }
 
   if (!res.ok) {
+    const rec =
+      data && typeof data === 'object' ? (data as Record<string, unknown>) : null;
     const errMsg =
-      data && typeof data === 'object' && 'error' in data && typeof (data as { error: unknown }).error === 'string'
-        ? (data as { error: string }).error
+      rec && typeof rec.error === 'string'
+        ? rec.error
         : `Request failed (HTTP ${res.status})`;
-    throw new ApiError(errMsg, res.status);
+    const code = rec && typeof rec.code === 'string' ? rec.code : undefined;
+    const maxTokens =
+      rec && typeof rec.maxTokens === 'number' ? rec.maxTokens : undefined;
+    throw new ApiError(errMsg, res.status, { code, maxTokens });
   }
 
   return data as T;

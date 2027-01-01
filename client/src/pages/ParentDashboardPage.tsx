@@ -153,6 +153,7 @@ export function ParentDashboardPage() {
   // Settings form state
   const [apiKeyDraft, setApiKeyDraft] = useState('');
   const [modelDraft, setModelDraft] = useState('');
+  const [maxTokensDraft, setMaxTokensDraft] = useState(4096);
   const [turnsDraft, setTurnsDraft] = useState(8);
   const [siteTitleDraft, setSiteTitleDraft] = useState('');
   const [newPinDraft, setNewPinDraft] = useState('');
@@ -166,6 +167,7 @@ export function ParentDashboardPage() {
       const res = await apiFetch<OverviewResponse>('/api/parent/overview');
       setOverview(res);
       setModelDraft(res.settings.openrouterModel);
+      setMaxTokensDraft(res.settings.openrouterMaxTokens);
       setTurnsDraft(res.settings.maxReviewTurns);
       setSiteTitleDraft(res.settings.siteTitle);
       if (selectedLearnerId === null && res.learners.length > 0) {
@@ -251,6 +253,7 @@ export function ParentDashboardPage() {
         body: {
           openrouterApiKey: apiKeyDraft.trim() || undefined,
           openrouterModel: modelDraft.trim(),
+          openrouterMaxTokens: maxTokensDraft,
           maxReviewTurns: turnsDraft,
           siteTitle: siteTitleDraft.trim(),
           newPin: newPinDraft.trim() || undefined
@@ -848,6 +851,27 @@ export function ParentDashboardPage() {
                           <option key={m} value={m} />
                         ))}
                       </datalist>
+                    </div>
+
+                    <div>
+                      <label htmlFor="or-max-tokens" className="popover-label">
+                        Max Output Tokens (512–32768)
+                      </label>
+                      <input
+                        id="or-max-tokens"
+                        type="number"
+                        min={512}
+                        max={32768}
+                        step={256}
+                        className="input"
+                        style={{ maxWidth: 180 }}
+                        value={maxTokensDraft}
+                        onChange={(e) => setMaxTokensDraft(Number(e.target.value))}
+                        required
+                      />
+                      <div className="muted" style={{ fontSize: 12.5, marginTop: 4 }}>
+                        Shared with internal reasoning tokens on thinking models (4096 recommended).
+                      </div>
                     </div>
 
                     <div>

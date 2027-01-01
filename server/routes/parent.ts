@@ -18,6 +18,7 @@ import {
 } from '../services/auth.js';
 import type { ContentLoader } from '../services/contentLoader.js';
 import {
+  clampOpenRouterMaxTokens,
   getOpenRouterConfig,
   testOpenRouterConnection
 } from '../services/openRouter.js';
@@ -89,11 +90,12 @@ function getLatestMasteryMap(
 }
 
 function buildSettingsView(db: DatabaseSync): ParentSettingsView {
-  const { apiKey, model, maxReviewTurns } = getOpenRouterConfig(db);
+  const { apiKey, model, maxTokens, maxReviewTurns } = getOpenRouterConfig(db);
   return {
     hasApiKey: Boolean(apiKey),
     apiKeyMasked: maskApiKey(apiKey || null),
     openrouterModel: model,
+    openrouterMaxTokens: maxTokens,
     maxReviewTurns,
     siteTitle: getSetting(db, 'site_title') || 'Astronomy Learning Studio',
     pinConfigured: isPinConfigured(db)
@@ -406,6 +408,7 @@ export function registerParentRoutes(
       openrouterApiKey?: string;
       clearApiKey?: boolean;
       openrouterModel?: string;
+      openrouterMaxTokens?: number;
       maxReviewTurns?: number;
       siteTitle?: string;
       newPin?: string;
@@ -422,6 +425,13 @@ export function registerParentRoutes(
 
     if (typeof body.openrouterModel === 'string' && body.openrouterModel.trim()) {
       setSetting(db, 'openrouter_model', body.openrouterModel.trim());
+    }
+
+    if (body.openrouterMaxTokens !== undefined) {
+      const parsed = Number(body.openrouterMaxTokens);
+      if (Number.isFinite(parsed)) {
+        setSetting(db, 'openrouter_max_tokens', String(clampOpenRouterMaxTokens(parsed)));
+      }
     }
 
     if (body.maxReviewTurns !== undefined) {
