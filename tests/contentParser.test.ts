@@ -1,7 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { parseChunkContent } from '../shared/contentParser.js';
+import { extractKeyConcepts, parseChunkContent } from '../shared/contentParser.js';
+import { ContentLoader } from '../server/services/contentLoader.js';
 import type { RawChapterPlan } from '../shared/types.js';
 
 const ch1Path = path.resolve(process.cwd(), 'content/chapters/Chapter_1_Plan.json');
@@ -67,5 +68,43 @@ describe('contentParser', () => {
       headers: ['Metric', 'Mars', 'Earth'],
       rows: [['Gravity', '0.38 g', '1.00 g']]
     });
+  });
+
+  it('uses explicit keyConcepts when provided and derives fallback concepts when omitted', () => {
+    const withExplicit = parseChunkContent(
+      {
+        id: 'test-1',
+        title: 'Test Section',
+        content: [{ text: 'Short body text.' }],
+        keyIdeas: ['Full explanation of orbital eccentricity and foci.'],
+        keyConcepts: ['Orbital eccentricity', 'Ellipses and foci']
+      },
+      0
+    );
+    expect(withExplicit.keyConcepts).toEqual(['Orbital eccentricity', 'Ellipses and foci']);
+
+    const fallback = extractKeyConcepts({
+      keyIdeas: [
+        'The terminator is the boundary between lunar day and night.',
+        'Mars has water ice at its poles and in the ground, while low air pressure makes exposed liquid water unstable.'
+      ]
+    });
+    expect(fallback).toEqual([
+      'The terminator is the boundary between lunar day and night',
+      'Mars has water ice at its poles and in the ground'
+    ]);
+  });
+
+  it('provides estimated reading times and named keyConcepts for every chunk in all chapters', () => {
+    const loader = new ContentLoader(path.resolve(process.cwd(), 'content'));
+    const chapters = loader.getAll();
+    expect(chapters.length).toBeGreaterThanOrEqual(3);
+
+    for (const chapter of chapters) {
+      for (const chunk of chapter.chunks) {
+        expect(chunk.estimatedMinutes).toBeGreaterThanOrEqual(1);
+        expect(chunk.keyConcepts.length).toBeGreaterThanOrEqual(2);
+      }
+    }
   });
 });

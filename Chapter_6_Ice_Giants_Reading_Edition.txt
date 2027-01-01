@@ -1,0 +1,239 @@
+Chapter 6 - Jovian Planets
+
+[Image description: The narrow eyepiece and large front lens lie along the same straight tube.]
+
+Explore
+
+1. Who was the musician who discovered a planet?
+2. Why is Neptune called a pen-and-paper planet?
+3. Which planet shares its name with the Roman god of the sea?
+
+The four planets beyond Mars are sometimes called the Jovian planets. The word “Jovian” is from Jove, another name for Jupiter. In order from the Sun they are Jupiter, Saturn, Uranus and Neptune. All four are enormous compared with Earth. They spin quickly and have deep atmospheres rich in hydrogen and helium.
+
+You may have heard all four called gas giants. They certainly look like a family from the outside. But hydrogen and helium make up most of Jupiter and Saturn. In Uranus and Neptune a much larger share of the mass is in heavier materials, including water, ammonia and methane. Astronomers call these substances ices because they can freeze in the cold outer solar system. Deep inside a planet they can be hot and under enormous pressure. That is why the name ice giant can be misleading if you picture a giant snowball.
+
+[Image description: Webb sees bright, nested rings around Uranus. Infrared light is shown in visible colors, bringing out a bright polar cap.]
+
+Ancient observers counted seven lights that wandered among the stars. They included the Sun and Moon along with Mercury, Venus, Mars, Jupiter and Saturn. Earth was their observing place. Even after astronomers came to count Earth as a planet, Saturn marked the outer edge of the known planetary family. For someone used to that familiar list, imagining another world might have felt as odd as adding an eighth day to the week.
+
+Amateurs have a long history of making important discoveries in science. In astronomy, one of the greatest amateurs was William Herschel. Born in Hanover in 1738, Herschel moved to England as a young musician. He earned a living by teaching music. In Bath he played the organ at the Octagon Chapel and directed concerts. His sister Caroline joined him there and became an accomplished singer.
+
+William read about the dazzling clouds of Venus, the red surface of Mars, the four large moons of Jupiter and the mysterious rings of Saturn. He longed to see them for himself. He checked the price of a telescope. One powerful enough to reveal planetary detail was far more than he could afford. He rented a small reflecting telescope.
+
+One story about his enthusiasm tells how he fitted observations into the interval of a concert. While the audience waited, William hurried home. Still dressed in his conductor’s clothes, he would peer into the telescope set up in his garden. After a few minutes, he would hurry back to finish the concert.
+
+Eventually he had to return the instrument. His goal was to have a telescope of his own. He wanted a bigger and better one than the instrument he had rented. He could not afford to buy one, but maybe he could make one.
+
+[Image description: The long tube tilts on a wooden stand. An observer looks in from the side near the upper end of this reflector.]
+
+Isaac Newton had built a working reflecting telescope more than a century earlier. A curved metal mirror collected light and brought it to a focus to form an image. In Newton’s design a small flat mirror tilted near the open end of the tube turns the converging light sideways. The observer looks through an eyepiece there.
+
+[Image description: An early drawing shows Newton’s short reflecting telescope on a ball-shaped pivot with its parts sketched below.]
+
+Herschel made mirrors from speculum metal, an alloy of copper and tin. A fine polish made the surface shine, but the metal tarnished. In addition to the extra labor, polishing the mirror had to be done carefully. Otherwise, the polishing changed the shape of the mirror and spoiled its ability to form a sharp image. William Herschel did not mind the extra effort if it meant he could have a telescope of his own.
+
+The first telescope he built was better than none at all, but not as good as he had hoped. So he made another, and another. Each attempt taught him more about grinding just the right curve.
+
+When an astronomer describes a telescope as a six-inch reflector, the six inches measure the diameter of the main mirror. This is its aperture. A wider mirror gathers more light. To change the magnification, William could put a different eyepiece in the same instrument. That simple change was to help him discover a planet.
+
+William wanted to survey the stars. He was especially interested in pairs that appeared very close together. He pointed his telescope to the sky and let the rotation of the Earth bring new stars into view. As the stars drifted across his eyepiece, he examined each one. Some were very bright. Others were extremely dim. They came in pairs, triplets, and in sprays of stars clustered together. Caroline became a skilled observing partner, recording observations and helping organize the results.
+
+On March 13, 1781, in Bath, William noticed a curious object near the border of Taurus and Gemini. He used a more powerful eyepiece. Instead of a star-like point of light, it showed a fuzzy disk. As he increased the power, the disk grew more obvious. The nearby stars stayed tiny. Had he found a comet?
+
+[Image description: The white stars keep their pattern. The turquoise point moves left between observations. Color and displacement are exaggerated for comparison.]
+
+When he checked again a few nights later, the object had moved among the stars. That was a strong clue that it belonged to our solar system. But both comets and planets move. Herschel reported the object as a possible comet.
+
+Other observers followed it. Month by month, the positions began to trace out a nearly circular orbit far beyond Saturn. The object showed a distinct disk without a comet’s usual fuzzy surroundings. Taken together, the evidence convinced astronomers that William had found a new planet.
+
+What about a name? Herschel proposed Georgium Sidus, or George’s Star, in honor of King George III. Few people outside of England thought that was a good idea. Johann Bode, a German astronomer, suggested the name Uranus. Once again, Greek mythology supplied the name. Going outward, Zeus (Jupiter) was the son of Kronos (Saturn) and Kronos was the son of Uranus. The name Uranus gradually won out.
+
+In 1782 the king gave William a paid position as his astronomer. William could give up his musical duties and devote his nights to the sky. He built ever larger instruments. He built one with a mirror 48 inches across. The tube and mounting towered over his house.
+
+Caroline helped prepare observations for publication and searched the sky with a telescope of her own. She made discoveries of her own including eight comets. She also corrected and indexed star observations so that other astronomers could find them again. She received a salary for her astronomical work, an unusual distinction for a woman at that time.
+
+William died in 1822 at the age of 83. His son John Herschel became a great astronomer and scientist, too. Caroline returned to Hanover and continued working on astronomical catalogs. She lived to be 97.
+
+William kept coming back to his new planet. In 1787 he noted two satellites circling it. They circled Uranus in a curious direction. Imagine looking down on the flat sheet on which the planets travel around the Sun. Instead of keeping close to that sheet, the moons go well above and below it.
+
+[Image description: A ring appears as a steep oval around Uranus. Bright points nearby are moons.]
+
+The major moons and narrow rings go around close to Uranus’s equatorial plane. Its spin axis is tipped about 98 degrees from a line perpendicular to its orbit. Uranus spins almost on its side. A tremendous collision early in its history is one possible explanation.
+
+Imagine being at the north pole of Uranus and above the clouds. The Sun would be nearly directly overhead on the first day of summer. As the weeks and months pass, it would neither rise nor set, but would instead spiral around and around going ever closer to the horizon. Finally, it would disappear below the horizon. A trip around the Sun takes 84 Earth years. Each pole spends about half that time in daylight and the other half in darkness. That makes a polar night about 42 Earth years long!
+
+[Image description: From 2001 at left to 2007 at right the apparent oval of the rings narrows to a line as Uranus approaches equinox.]
+
+Think back to Saturn. As we move into the plane of a set of rings, the wide oval narrows almost to a line. Here you can watch that happen to the rings of Uranus.
+
+The two moons William discovered were later named Titania and Oberon after the fairy queen and king in Shakespeare’s A Midsummer Night’s Dream. In 1851, William Lassell, another English astronomer, discovered two more moons. They became Ariel and Umbriel. John Herschel suggested names drawn from Shakespeare and the poet Alexander Pope. The fifth major moon, named Miranda, was discovered in 1948. Titania, in keeping with its name, is the largest.
+
+[Image description: From left to right are Umbriel, Titania, Ariel, Oberon and Miranda. The portraits are enlarged to similar widths for comparing surface features, not sizes.]
+
+Remember how Titan helped us weigh Saturn? The same method works here. Measure the size of a moon’s orbit and time one trip around it. Uranus turns out to have about 14½ times the mass of Earth.
+
+[Image description: Parallel ridges cross Miranda’s bright face. Deep grooves interrupt the curve of the horizon.]
+
+Miranda is the smallest of the five major moons. We had no idea how complicated its surface was until Voyager 2 flew by in January 1986. The spacecraft passed about 50,000 miles above Uranus’s cloud tops.
+
+[Image description: Uranus looks nearly featureless in this view. Other wavelengths reveal far more detail in the clouds.]
+
+The planet itself looked surprisingly smooth. Methane in its atmosphere absorbs red light, helping give Uranus a blue-green appearance. High in the atmosphere temperatures can fall below −350°F. There is no solid surface to stand on. Clouds at different latitudes blow at different speeds, so timing one cloud won’t necessarily give the planet’s rotation period. A commonly used estimate is about 17 hours.
+
+After William Herschel found Uranus, astronomers searched older star charts thinking the planet might have been seen before. They found several old observations. Earlier observers had marked Uranus down as a star. One mark on a single night gave them little reason to suspect anything unusual.
+
+Now those marks were precious. Astronomers could follow Uranus back along its path to years before Herschel was born. They could also try a test. Could one orbit explain both the old positions and the new ones?
+
+In 1821 the French astronomer Alexis Bouvard published tables predicting where Uranus would appear. The old and new measurements refused to fit together perfectly. Even after astronomers allowed for the pulls of Jupiter and Saturn, differences persisted.
+
+[Image description: The two rows line up at first. Later the observed points fall farther to the right of their predictions. This invented example shows how a pattern can emerge from small errors.]
+
+Imagine keeping a record of a clock that seems a little fast. One reading could be a mistake. If it gains another minute every day, you have a pattern to explain. Could a planet beyond Uranus be tugging it a little ahead of or behind its predicted position?
+
+Usually an astronomer starts with the positions and masses of planets and works out their pulls on one another. This time the pull was the clue. Where was the planet doing the pulling? How much mass did it have? How fast was it moving? Calculating its location would be a real challenge.
+
+In 1841 John Couch Adams, a student at Cambridge University in England, made a note to try the problem after graduation. He had grown up on a farm in Cornwall. In 1843 he finished first in the university’s mathematics examinations, earning the title Senior Wrangler.
+
+To begin, Adams tried a circular orbit at roughly twice the distance of Uranus from the Sun. That gave him fewer unknowns to juggle. He could try a position for the planet, calculate how its gravity would change the motion of Uranus and compare the result with the observations. All this had to be done by hand.
+
+By 1845 Adams had a direction in which to look. He shared his results with James Challis at Cambridge and left a written prediction for George Airy, the Astronomer Royal. Airy wrote back with a technical question. Adams did not reply. No immediate discovery followed.
+
+Meanwhile, in France, Urbain Le Verrier was working independently on the same puzzle. In 1846 he published a prediction. When Airy saw how closely the two astronomers agreed about where to look, he urged Challis to search.
+
+Challis began recording the positions of faint stars. He planned to compare his lists to see whether one point moved. He actually recorded the planet twice before the discovery was announced, but he had not yet recognized it.
+
+Le Verrier sent his prediction to Johann Galle in Berlin. On September 23, 1846, Galle and Heinrich d’Arrest began a search. D’Arrest suggested comparing the telescopic view with a recently prepared star chart. One point of light was missing from the chart. It lay less than a degree from the predicted place. The next night it had changed position against the backdrop of stars.
+
+Even Galileo had recorded Neptune more than two centuries earlier. What made the Berlin observation different? The observers knew what they were looking for and checked that it moved. The discovery sparked a dispute over credit. Today we can distinguish the work of the two mathematicians from the observations that confirmed the prediction.
+
+Neptune became known as the pen-and-paper planet. Astronomers had worked out where to point a telescope before they recognized the planet in the sky. Their estimated distance was less accurate. Neptune is about 30 times as far from the Sun as Earth is, well short of twice Uranus’s distance.
+
+Neptune takes its name from the Roman god of the sea. The name seems particularly fitting for a blue-green world. You cannot see it with your eyes alone. However, it can be spotted in even a small telescope.
+
+[Image description: Voyager 2 recorded a dark oval and bright streaks of cloud on Neptune. The oval was called the Great Dark Spot.]
+
+Look for the dark oval in the photograph. Voyager 2 saw this enormous storm in 1989. By the time the Hubble Space Telescope looked for it a few years later, it had disappeared. Other dark storms have appeared since.
+
+Neptune takes 165 years to orbit the Sun once. From the time of its discovery in 1846 until the time that a space probe, Voyager 2, first flew by it in 1989, the planet had not made a complete orbit of the Sun. Neptune finally returned to its discovery position relative to the Sun in 2011. Think of all the changes in astronomy during that one Neptune year! By 1989 spacecraft had visited all eight planets, including both ice giants.
+
+On October 10, 1846, just 17 days after the discovery of Neptune, William Lassell discovered its largest moon. It was named Triton. At about 1,680 miles across, Triton is smaller than Earth’s Moon but large enough for astronomers to follow its motion and estimate Neptune’s mass.
+
+[Image description: In Webb’s infrared view, narrow rings surround Neptune below and to the right of the bright spiked point. That point is Triton. The spikes come from the telescope.]
+
+Why does Triton shine so brightly in this picture? Webb observes infrared light. Methane in Neptune’s atmosphere absorbs much of the incoming light at these wavelengths. Triton’s icy surface reflects a great deal of it. In ordinary visible light the planet easily outshines its moon.
+
+Triton travels around Neptune in the opposite direction to Neptune’s spin. This backward, or retrograde, orbit suggests that Triton once traveled around the Sun independently and was captured by Neptune’s gravity.
+
+[Image description: A relatively smooth plain borders rougher terrain on Triton. Scattered pits interrupt the surface.]
+
+[Image description: Ridges and rounded depressions on Triton give the ground the texture of a melon rind.]
+
+Voyager 2 showed us smooth plains, a strange region nicknamed cantaloupe terrain and dark plumes rising above the frozen surface. Even this far from the Sun a moon can be active.
+
+Put the four giants side by side. The pictures compare their diameters. If the distances were on the same scale, the page would need to be much wider.
+
+[Image description: The four small inner planets are followed by Jupiter, Saturn, Uranus and Neptune. The row compares sizes. The spaces between worlds are compressed.]
+
+Read each row in the same order, from the Sun outward. The figures are rounded. One astronomical unit, or AU, is the average distance from Earth to the Sun.
+
+Jupiter  /  Saturn  /  Uranus  /  Neptune
+Average distance in AU — 5.2  /  9.6  /  19.2  /  30.1
+Eccentricity — 0.048  /  0.054  /  0.047  /  0.011
+Orbital inclination in degrees — 1.31  /  2.49  /  0.77  /  1.77
+Year in Earth years — 11.9  /  29.5  /  84  /  165
+Rotation in hours — 9.93  /  10.7  /  17.24  /  16.11
+
+Eccentricity tells how far an ellipse departs from a circle. Zero means a perfect circle. Of these four, Neptune has the roundest orbit. Inclination tells how far the orbit tips from the plane of Earth’s orbit. Uranus has the least inclined orbit of the four, even though the planet itself spins almost on its side.
+
+[Image description: Each bar starts at the same point. Neptune’s 165-year orbit takes nearly twice as long as Uranus’s 84-year orbit and almost fourteen times as long as Jupiter’s.]
+
+The length of the year, or the time to travel around the Sun once, gets longer with distance from the Sun. The outer planet, Neptune, not only has a greater distance to go, but it does so at a slower speed. But a day depends on spin. All four turn faster than Earth. Jupiter finishes a turn in less than ten hours.
+
+Keep the same order for the rest of the comparison. For a giant planet we use a reference level in the atmosphere where the pressure is about the same as at sea level on Earth.
+
+Jupiter  /  Saturn  /  Uranus  /  Neptune
+Equatorial diameter in miles — 88,846  /  74,898  /  31,763  /  30,775
+Diameter in Earth diameters — 11.2  /  9.45  /  4.01  /  3.88
+Axial tilt in degrees — 3.1  /  26.7  /  97.8  /  28.3
+Mass in Earth masses — 318  /  95  /  14.5  /  17.1
+Gravity compared with Earth — 2.53  /  1.06  /  0.91  /  1.14
+Average density in g/cm³ — 1.32  /  0.69  /  1.27  /  1.64
+
+Jupiter has 318 times Earth’s mass. Why is its gravity only about 2½ times as strong near the cloud tops? At that level you are more than eleven Earth radii from its center. Gravity weakens with the square of distance. Divide 318 by 11.2 twice and you get about 2.5.
+
+Earth’s average density is about 5.5 grams per cubic centimeter. All four giants are less dense than Earth, but only Saturn is less dense than water. Compare the two ice giants. Neptune packs more mass into a smaller volume than Uranus.
+
+Albedo describes how well a world reflects light. In our book the albedo row reads 0.52, 0.47, 0.51 and 0.41. These figures let us compare the four worlds within that table. Different ways of measuring reflected light give different values. A distant world receives less sunlight and we see it from farther away, so even a good reflector can look faint. All four giants have magnetic fields and rings. Saturn’s rings are easily the most conspicuous.
+
+Discover (answers to Explore)
+
+1. William Herschel, a working musician when he discovered Uranus.
+2. Astronomers calculated where to look before observers recognized Neptune as a planet.
+3. Neptune, named for the Roman god of the sea.
+
+Questions
+
+1. All four giant planets have atmospheres rich in _____ and helium.
+
+2. True or false? William Herschel earned his living as a mathematics professor before discovering Uranus.
+
+3. How did William obtain a small reflector before building telescopes?
+   A. A friend lent it
+   B. Caroline gave it to him
+   C. He visited a public observatory
+   D. He rented it
+
+4. What was Herschel surveying when he found Uranus?
+   A. Saturn’s rings
+   B. Stars
+
+5. Which evidence helped establish that Herschel had found a planet?
+   A. It showed a disk
+   B. Its position changed among the stars
+   C. It followed a nearly circular orbit beyond Saturn
+   D. All three observations
+
+6. True or false? William wanted to name the planet in honor of George III.
+
+7. Which is the largest moon of Uranus?
+   A. Ariel
+   B. Miranda
+   C. Oberon
+   D. Titania
+
+8. Caroline Herschel discovered eight _____.
+
+9. What title did John Couch Adams earn at Cambridge for finishing first in mathematics?
+   A. Astronomer Royal
+   B. Senior Wrangler
+   C. Chief Wrangler
+   D. Royal Observer
+
+10. Which assumption simplified Adams’s early calculations?
+   A. The planet had no mass
+   B. Uranus had no moons
+   C. The unseen planet followed a circular orbit
+   D. The planet stood still
+
+11. True or false? Urbain Le Verrier independently predicted where to look for the planet beyond Uranus.
+
+12. Who recognized Neptune together in Berlin in 1846?
+   A. Airy and Challis
+   B. Adams and Le Verrier
+   C. Galle and d’Arrest
+
+13. True or false? By the end of Voyager 2’s Neptune encounter, spacecraft had visited all eight planets.
+
+14. Of the eight planets, _____ takes the longest to orbit the Sun.
+
+15. The average density of each giant planet is _____ than Earth’s.
+   A. lower
+   B. higher
+
+Explore More
+
+Research the life of John Couch Adams or Urbain Le Verrier and write a two-page report that summarizes his main astronomical achievements.
+
+Do all four of the Jovian planets have a ring system? Which planet has the most prominent rings? What are the rings made of? What causes gaps between rings?
+
+William Herschel made his own telescopes. What metal was used to construct the mirror? What dangers did he face when working with molten metal? What role did his sister Caroline Herschel have in his telescope making? How do his telescopes and mountings differ from small, amateur telescopes today?

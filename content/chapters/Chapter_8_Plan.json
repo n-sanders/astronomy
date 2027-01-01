@@ -1,0 +1,858 @@
+{
+  "title": "Chapter 8 - Telescopes",
+  "source": "Chapter_8_Telescopes_Reading_Edition.txt",
+  "sourceSHA256": "b3bc779658b2ded71473a91516b9d4e2e772082295d3f94f488d0e8b4c92633f",
+  "chunks": [
+    {
+      "id": "telescopes-01",
+      "title": "From the printed page to the sky",
+      "keyIdeas": [
+        "Describe how a convex lens helps a reader.",
+        "Connect the spread of printed books with the craft of making spectacles.",
+        "Explain why two lenses in a tube interested sailors."
+      ],
+      "content": [
+        {
+          "file": "Chapter_8_Telescope.png",
+          "caption": "The narrow eyepiece and large front lens lie along the same straight tube.",
+          "credit": "AI illustration reused from Chapter 1"
+        },
+        {
+          "text": "Explore"
+        },
+        {
+          "text": "1. How did the spread of printing help prepare the way for the telescope?\n2. How did Yerkes, Carnegie, Hooker and Rockefeller funds help astronomers build great telescopes?\n3. Why do astronomers put telescopes on mountains?"
+        },
+        {
+          "text": "Some of the first telescopes grew out of an everyday problem. A reader who once could see every letter in a book had to hold it farther and farther away. A magnifying glass is an example of a convex lens. It is thicker in the middle than at the edges. A suitable convex lens helped bring nearby writing into focus."
+        },
+        {
+          "file": "Chapter_8_Spectacles.png",
+          "caption": "A reader peers through two round lenses in a detail from Friedrich Herlin’s 1466 altarpiece. The artist pictured Saint Peter using spectacles familiar in the artist’s own time.",
+          "credit": "Telescopes, p. 93 (supplied PDF)"
+        },
+        {
+          "text": "By the 1300s some European readers were already wearing spectacles. At that time books were handwritten, few in number, and very expensive. In the middle of the 1400s Johannes Gutenberg developed a way to print books in Europe using movable metal type. As printed books became more plentiful, demand for reading glasses grew. Lens making became a respected profession."
+        },
+        {
+          "text": "In 1608 a Dutch spectacle maker named Hans Lipperhey applied for a patent on a remarkable instrument. One story tells of someone in his shop looking through two lenses. To his astonishment, a church steeple in the distance appeared closer. We do not know just how the idea occurred to him. But put the right pair of lenses the right distance apart in a tube and you have a spyglass. Imagine how useful that would be to a sailor trying to make out the flag of a distant ship."
+        }
+      ]
+    },
+    {
+      "id": "telescopes-02",
+      "title": "Galileo’s narrow window",
+      "keyIdeas": [
+        "Explain what three-power magnification means.",
+        "Distinguish magnification from field of view.",
+        "Describe the role of the eyepiece in Galileo’s telescope."
+      ],
+      "content": [
+        {
+          "text": "News of the Dutch spyglass traveled quickly. In 1609 Galileo heard about it in Italy. Without visiting Lipperhey, he worked out how to make one. It magnified three times. A distant tower appeared about as tall as it would to the unaided eye from one-third the distance."
+        },
+        {
+          "text": "The large lens facing the tower is called the objective. It bends the incoming rays toward one another. The smaller lens near the observer’s eye is the eyepiece. Galileo used a convex objective and a concave eyepiece. A concave lens is scooped out in the middle. It is thinner in the middle than at the edges. With that combination the tower looked right side up."
+        },
+        {
+          "text": "Galileo learned to grind and polish better lenses. Some of his later instruments magnified about thirty times. He saw mountains and craters on the Moon, the phases of Venus and four moons traveling around Jupiter."
+        },
+        {
+          "text": "For our observing sessions, never point a telescope or binoculars at the Sun. Concentrated sunlight can permanently damage your eyes. Eclipse glasses do not make it safe to look through an unfiltered telescope."
+        },
+        {
+          "text": "Galileo’s telescope had a small field of view. That is the amount of sky visible at once. It was like looking down a long and narrow tunnel. A large object did not fit in the field of view. Only a part of the object could be seen at any one time. A larger-looking Moon could mean seeing less of it at a time!"
+        }
+      ]
+    },
+    {
+      "id": "telescopes-03",
+      "title": "Why did the stars have colored edges?",
+      "keyIdeas": [
+        "Explain why a lens can separate the colors in white light.",
+        "Relate different focal distances to a colored fringe.",
+        "Compare Kepler’s wider view with the upright view in a spyglass."
+      ],
+      "content": [
+        {
+          "text": "A bright star should look like a tiny point of light. In an early spyglass it might wear a little halo of color. Had the lens maker made a mistake? Even a perfectly polished piece of ordinary glass can produce this effect."
+        },
+        {
+          "text": "A telescope that uses a lens to form its image is called a refractor. Refract means to bend. A glass prism spreads white light into colors because different colors bend by different amounts. A simple convex lens does much the same thing. Each color was brought to a slightly different focus."
+        },
+        {
+          "file": "Chapter_8_Color.png",
+          "caption": "Parallel rays enter from the left. A simple convex lens brings blue light to a focus nearer the lens than red light. The colors cannot both be sharp on one screen.",
+          "credit": "Original ray diagram, distances exaggerated"
+        },
+        {
+          "text": "Imagine sliding a screen back and forth behind the lens. Stop at the blue focus and the red rays are still coming together. Move to the red focus and the blue rays have already crossed and begun to spread apart. This color blur is called chromatic aberration."
+        },
+        {
+          "text": "In 1611 Johannes Kepler described a telescope with a convex eyepiece. It could give the observer a wider view. The image was upside down. That would be awkward for reading a ship’s name, but it bothered astronomers very little. They still had the problem of the colored fringe."
+        }
+      ]
+    },
+    {
+      "id": "telescopes-04",
+      "title": "Two ways to tame a rainbow",
+      "keyIdeas": [
+        "Explain the compromise involved in making a long refractor.",
+        "Describe how two kinds of glass can reduce color blur.",
+        "Explain why a compound objective was difficult to make."
+      ],
+      "content": [
+        {
+          "text": "For a given lens diameter, one way to make the colored fringe less troublesome was to use a more gently curved objective with a longer focal length. Focal length tells us how far from the lens parallel rays come to a focus. A longer focal length meant a longer instrument."
+        },
+        {
+          "text": "Christiaan Huygens and his brother Constantijn made excellent lenses. With a telescope Christiaan discovered Titan and worked out the shape of Saturn’s ring. Later experimenters tried such enormous distances between objective and eyepiece that they sometimes left out the tube altogether. Imagine trying to keep both lenses lined up in a breeze!"
+        },
+        {
+          "text": "Could an optician bend light without spreading the colors so far apart? In the 1700s Chester Moor Hall tried combining different kinds of glass. John Dollond later developed and patented an achromatic objective in 1758."
+        },
+        {
+          "text": "A convex lens of crown glass brings rays together. A concave lens of flint glass spreads them apart. Flint glass separates colors more strongly for a given amount of bending. With carefully chosen curves, the pair can bring two colors to the same focus while still forming an image. Making a telescope with the improved design proved expensive. Light had to travel through two lenses, so the glass had to be especially pure and free of bubbles. Four surfaces — front and back of each of two lenses — had to be ground and polished."
+        }
+      ]
+    },
+    {
+      "id": "telescopes-05",
+      "title": "A telescope with a mirror",
+      "keyIdeas": [
+        "Trace the path of light through a Newtonian telescope.",
+        "Explain why reflection avoids the main lens’s color problem.",
+        "Distinguish the direction of a reflected ray from the fraction of light reflected."
+      ],
+      "content": [
+        {
+          "text": "Nearly a century before Dollond’s patent, Isaac Newton had found another way around the problem. His experiments with prisms showed that ordinary sunlight already contains the colors we see in a rainbow. What if the telescope could gather the rays without sending them through a large piece of glass?"
+        },
+        {
+          "text": "In 1668 Newton built a small working reflector. Isaac Newton used a mirror to form an image. In his telescope, the main mirror was at the bottom of the tube. Light rays traveled the length of the tube to a concave mirror."
+        },
+        {
+          "file": "Chapter_8_Newton.png",
+          "caption": "Newton’s short tube rests on a spherical pivot. A small eyepiece projects from the side near the open end.",
+          "credit": "Telescopes, p. 94 (supplied PDF)"
+        },
+        {
+          "text": "Imagine putting your head at the focus in front of the great curved mirror. You would block much of the light you wanted to see! Newton placed a small flat mirror at a 45-degree angle in the returning beam. It turned the light through a right angle. He could stand beside the tube and look through an eyepiece there."
+        },
+        {
+          "file": "Chapter_8_Light_Path.png",
+          "caption": "Light enters from the left. The curved primary mirror sends it back toward the smaller diagonal mirror. That mirror turns the converging beam upward to a focus beside the tube.",
+          "credit": "Original ray diagram, distances exaggerated"
+        },
+        {
+          "text": "Red and blue rays following the same path to a mirror bounce away together. The curved mirror can bring them to the same focus. Its surface may still reflect a larger fraction of one color than another."
+        },
+        {
+          "text": "For early reflectors the price of this advantage was extra work. The metal used to make the mirror tarnished rapidly. It needed frequent polishing to keep it bright because a tarnished mirror gave a dim image."
+        }
+      ]
+    },
+    {
+      "id": "telescopes-06",
+      "title": "The Leviathan of Ireland",
+      "keyIdeas": [
+        "Distinguish the diameter of a mirror from the length of a telescope.",
+        "Explain why temperature matters during polishing.",
+        "Describe how the walls of the Leviathan helped and hindered observation."
+      ],
+      "content": [
+        {
+          "text": "William Herschel discovered Uranus with a reflector whose mirror measured a little over six inches across. Later he built one with a mirror four feet across. People called it the 40-foot telescope. How could both measurements be right? Forty feet was its focal length."
+        },
+        {
+          "file": "Chapter_8_Herschel.png",
+          "caption": "Ropes, ladders and tall supports surround Herschel’s great telescope. Its 40-foot designation refers to focal length.",
+          "credit": "Telescopes, p. 95 (supplied PDF)"
+        },
+        {
+          "text": "In Ireland, William Parsons, the Third Earl of Rosse, set himself an even bigger task. At Birr Castle he and his workers made a metal mirror six feet in diameter. They harnessed steam power to help grind and polish it. During the polishing stage, the heat generated could cause a mirror to change shape. If the mirror grew warm in one place, the surface might look right while being polished and then change shape as it cooled."
+        },
+        {
+          "text": "The mirror alone did not make a complete telescope. He made the tube of wooden planks held together by iron hoops. It was 56 feet long and eight feet in diameter. It looked like a gigantic, long barrel. In 1845 his huge reflector began observing. It was nicknamed the Leviathan."
+        },
+        {
+          "file": "Chapter_8_Leviathan.png",
+          "caption": "The broad barrel of the Leviathan hangs between two masonry walls. Platforms let observers reach the upper end.",
+          "credit": "Telescopes, p. 96 (supplied PDF)"
+        },
+        {
+          "text": "Tall stone walls sheltered the tube and supported its lifting gear. The telescope could swing up and down but had little room to move sideways. Lord Rosse could wait for Earth’s rotation to carry an object into reach. Then he had only a limited time to follow it before it slipped away."
+        }
+      ]
+    },
+    {
+      "id": "telescopes-07",
+      "title": "Two mysteries in the eyepiece",
+      "keyIdeas": [
+        "Compare the spiral structure of the Whirlpool with the filaments of the Crab.",
+        "Explain why early observers called both objects nebulae.",
+        "Describe the extra evidence a modern image can provide."
+      ],
+      "content": [
+        {
+          "text": "Among the most puzzling sights in a telescope were patches of light that looked like little clouds. Astronomers called them nebulae. Were they really clouds? Or might some be made of stars so far away that their light blended together?"
+        },
+        {
+          "text": "In 1845 Lord Rosse turned the Leviathan toward an object now called M51. He saw a spiral. Follow one arm from the center of the sketch. Now try the same thing in the Hubble picture."
+        },
+        {
+          "file": "Chapter_8_Whirlpool_Sketch.png",
+          "caption": "The sketch of the Whirlpool shows two curving arms and a small bright companion.",
+          "credit": "Telescopes, p. 97 (supplied PDF)"
+        },
+        {
+          "file": "Chapter_8_Full_Disk_Whirlpool.jpg",
+          "caption": "Hubble separates dark dust lanes, bright pink knots and blue stars along the spiral arms of the Whirlpool Galaxy. Its smaller companion lies at upper right.",
+          "credit": "NASA, ESA, S. Beckwith (STScI) and the Hubble Heritage Team (STScI/AURA)",
+          "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-51/"
+        },
+        {
+          "text": "We call it the Whirlpool Galaxy. It is an enormous collection of stars, gas and dust far beyond our Milky Way. Notice the bright little companion beside it. The early observer caught the shape of the whirlpool long before anyone knew how far away it was."
+        },
+        {
+          "text": "One nebula in the constellation of Taurus the Bull had glowing filaments running all through it. An early drawing by Lord Rosse suggested a crab with its legs stretched out. The name Crab Nebula stuck."
+        },
+        {
+          "file": "Chapter_8_Crab_Sketch.png",
+          "caption": "Thin projections reach from the luminous patch in this early drawing of the Crab Nebula.",
+          "credit": "Telescopes, p. 97 (supplied PDF)"
+        },
+        {
+          "file": "Chapter_8_Crab.jpg",
+          "caption": "In this Hubble mosaic a web of orange filaments encloses a blue glow. The colors distinguish different parts of the expanding remnant.",
+          "credit": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+          "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/"
+        },
+        {
+          "text": "This time the object really is made of expanding material from a star that exploded. People on Earth saw the brilliant outburst in 1054. One old term, nebula, covered two very different kinds of objects."
+        }
+      ]
+    },
+    {
+      "id": "telescopes-08",
+      "title": "Why go up a mountain?",
+      "keyIdeas": [
+        "Distinguish steady air from clear air and a dark sky.",
+        "Explain why an observatory needs a rigid mount that can also move.",
+        "Predict the effect of magnification on an unsteady view."
+      ],
+      "content": [
+        {
+          "text": "Lord Rosse could build a telescope powerful enough to see spiral arms, but he could do nothing about a cloud passing in front of them. Ireland’s weather cost him valuable observing time. As new telescopes were planned, selecting an appropriate site for the instrument became important."
+        },
+        {
+          "text": "An astronomer wants clear air so that light reaches the telescope. A dark sky helps faint objects stand out. Nearby city lights scatter in the air, brightening the background. This is light pollution."
+        },
+        {
+          "text": "A third requirement is steady air. Think how a distant object seems to dance when seen across a hot road. Moving pockets of air bend the light in changing directions. Astronomers call the steadiness of the view the seeing. A high, dry mountain can put a telescope above much of the disturbed air. Teams test a site because height alone guarantees none of these advantages."
+        },
+        {
+          "text": "Even amateur telescopes of small size need mounts that keep the tube rock steady. Try to imagine a tiny shake magnified two hundred times. Even after you stop touching the telescope, the star will drift across the view as Earth turns. A good mounting must do two seemingly opposite things. It must hold the tube steady and move it very smoothly to follow the star."
+        }
+      ]
+    },
+    {
+      "id": "telescopes-09",
+      "title": "How much light can you catch?",
+      "keyIdeas": [
+        "Interpret the two numbers on binoculars.",
+        "Use the square of the diameter ratio to compare light collection.",
+        "Explain why a more powerful eyepiece may reveal no new detail."
+      ],
+      "content": [
+        {
+          "text": "Why build such a large instrument if a small eyepiece can make an object look big? Another purpose of a telescope is to gather light to make dim objects bright enough to see. For instance, when Galileo turned his telescope to a group of stars called the Pleiades, he was stunned at what he saw. Most people can pick out six or seven on a clear night. Rather than 6 or 7 stars, Galileo saw a beehive of stars. Instead, his telescope gathered light and made dim stars bright enough to see."
+        },
+        {
+          "file": "Chapter_8_Pleiades.png",
+          "caption": "A few brilliant stars dominate the Pleiades. Many faint points and a veil of reflected light appear between them.",
+          "credit": "Telescopes, p. 98 (supplied PDF)"
+        },
+        {
+          "text": "The diameter of the opening that admits light is called the aperture. Light-gathering power of a telescope depends on the area of the objective. Area, in turn, depends on the square of the diameter. Double the diameter and you collect four times the light. Triple it and you collect nine times as much."
+        },
+        {
+          "text": "Look for a pair of binoculars marked 7×35. The 7 means they magnify seven times. Each objective measures 35 millimeters across. Suppose the pupil of your eye opens to 6 millimeters in the dark. Compare one objective with one pupil. Divide 35 by 6 and multiply the result by itself. That gives about 34 times the collecting area, before losses in the glass."
+        },
+        {
+          "text": "A larger aperture can also separate finer details. A telescope user can switch to a different eyepiece to increase magnification. But if the air or the telescope has blurred two stars into one spot, a stronger eyepiece may simply give you a bigger blur. Observers sometimes estimate 50 times per inch of aperture as an upper guide. For a three-inch telescope that works out to 150 times. On a night of poor seeing even that may be too much. The magnification printed on a box tells only part of the story."
+        }
+      ]
+    },
+    {
+      "id": "telescopes-10",
+      "title": "The great lens at Yerkes",
+      "keyIdeas": [
+        "Explain how Hale and Yerkes contributed in different ways.",
+        "Describe the difficulties of supporting a large objective lens.",
+        "Explain why a reflecting telescope can have supports behind its mirror."
+      ],
+      "content": [
+        {
+          "text": "Asaph Hall discovered the moons of Mars with a 26-inch telescope. The main lens was 26 inches in diameter. How much larger could an optician make a lens? Much of the progress in building large telescopes came because of the vision of George Ellery Hale."
+        },
+        {
+          "text": "Hale studied the Sun. He later used changes in the spectrum of sunlight to show that sunspots contain strong magnetic fields. He also had a gift for persuading people to pay for instruments that could answer new questions."
+        },
+        {
+          "text": "Hale learned that glass disks were available for a pair of lenses 40 inches across. The firm of Alvan Clark & Sons could turn the disks into an objective. Charles Tyson Yerkes, a Chicago transit businessman, agreed to finance the telescope and its observatory at Williams Bay, Wisconsin."
+        },
+        {
+          "file": "Chapter_8_Yerkes.png",
+          "caption": "The long white tube of the Yerkes refractor reaches toward the slit in the dome. Its eyepiece is at the lower end.",
+          "credit": "Telescopes, p. 99 (supplied PDF)"
+        },
+        {
+          "text": "The great refractor went into use in 1897. As the long tube swung, the eyepiece could end up far above an observer’s head. The floor could be raised and lowered to put the observer at the proper height, regardless of the telescope’s position."
+        },
+        {
+          "text": "A giant lens can be held around its rim, but any support behind the middle would get in the way of the light. Heavy glass can sag and spoil the focus. The glass must also be clear all the way through. A telescope mirror reflects light from its front surface. The mirror could be supported from the back so it was less likely to sag. Hale’s next great telescope would be a reflector."
+        }
+      ]
+    },
+    {
+      "id": "telescopes-11",
+      "title": "From glass disk to working mirror",
+      "keyIdeas": [
+        "Distinguish a mirror blank from a finished optical surface.",
+        "Explain why recoating a glass mirror can preserve its figure.",
+        "Describe how funding, transport and engineering contributed to the Mount Wilson telescope."
+      ],
+      "content": [
+        {
+          "text": "Hale’s father bought a thick disk of glass made in France. It measured 60 inches across. A disk like this is called a blank. It was a fine present, but nobody could see a galaxy in it yet."
+        },
+        {
+          "text": "First the workers had to grind the curve. Then they had to polish the surface smooth. The final stage of polishing a mirror is known as figuring. In this step an optician tests the curve and removes tiny amounts of glass where needed. A surface can shine like a mirror and still have the wrong shape. For example, in a simple Newtonian telescope a parabolic mirror brings parallel rays along its axis to one focus. A spherical mirror can leave the outer rays focusing too soon."
+        },
+        {
+          "text": "Unlike Newton’s solid metal mirror, this one depended on glass for its shape and a thin metal coating for its shine. After being properly shaped, an extremely thin layer of silver was deposited on the glass. When the silver tarnished, it could be chemically dissolved and replaced with a new layer. The carefully polished glass underneath kept its shape. Aluminum later became a common coating."
+        },
+        {
+          "text": "The Carnegie Institution, supported by the fortune Andrew Carnegie made in steel, helped Hale establish an observatory on Mount Wilson in California. George Ritchey led the optical work. Teams of mules hauled heavy parts up a winding mountain road. In 1908 the 60-inch reflector began its work. Hale was already planning the next one."
+        }
+      ]
+    },
+    {
+      "id": "telescopes-12",
+      "title": "A blurry first night",
+      "keyIdeas": [
+        "Explain why a buried bubble and a strain in the glass pose different problems.",
+        "Describe why a large mirror must cool slowly.",
+        "Use the change during the night to evaluate an explanation for a blurry image."
+      ],
+      "content": [
+        {
+          "text": "The next reflector would stand on Mount Wilson too. In 1906 Los Angeles businessman John D. Hooker agreed to help pay for a 100-inch mirror. The glassmakers at Saint-Gobain in France faced a problem. They had to pour the glass in batches. Molten glass pours like taffy, and the two pours produced folds, swirls, and a multitude of small bubbles in the glass."
+        },
+        {
+          "text": "The glass had to be carefully cooled, a process called annealing. The outside cools faster than the inside. If one part contracts while another is still hot, stresses can remain locked in the glass. Improper annealing sets up strains in the glass that can cause it to crack or even shatter."
+        },
+        {
+          "text": "Ritchey was troubled by the first blank. The swirls and folds might be evidence of strains in the glass. Later attempts to make a better disk ran into trouble too. Could the original one work after all? A bubble buried deep in the glass would be behind the reflecting coating. A strain that distorted the face would be far more serious. After tests, work went ahead on the original blank."
+        },
+        {
+          "file": "Chapter_8_Hooker.png",
+          "caption": "The open framework of the Hooker telescope holds its mirrors in alignment as the mounting turns.",
+          "credit": "Telescopes, p. 100 (supplied PDF)"
+        },
+        {
+          "text": "In November 1917 the observers tried the Hooker telescope on Jupiter. The view was a terrible blur. Was the great mirror a failure? The dome had been warm during the day. They waited for the instrument and the air around it to cool."
+        },
+        {
+          "file": "Chapter_8_Postcard.png",
+          "caption": "A vintage postcard shows the tall lattice tube of the 100-inch telescope tilted toward the opening overhead.",
+          "credit": "Telescopes, p. 101 (supplied PDF)"
+        },
+        {
+          "text": "Later that night a star came into sharp focus. The mirror had not been replaced or polished again. Uneven heating and restless air could explain the earlier blur. The night’s second test gave the observers good reason to keep the mirror."
+        }
+      ]
+    },
+    {
+      "id": "telescopes-13",
+      "title": "Measuring the universe",
+      "keyIdeas": [
+        "Explain how a changing star helped establish the distance to Andromeda.",
+        "Distinguish an angular diameter from a physical diameter.",
+        "Compare a wide survey with a detailed observation of one object."
+      ],
+      "content": [
+        {
+          "text": "The Hooker telescope helped answer the question raised by Lord Rosse’s drawing. Were the spiral nebulae separate island universes? In the 1920s Edwin Hubble photographed a star in the Andromeda spiral that grew brighter and dimmer in a regular rhythm."
+        },
+        {
+          "text": "It was a Cepheid variable. Henrietta Leavitt had discovered a connection between a Cepheid’s period and its true brightness. Once astronomers had calibrated that relationship, they could compare how bright the star really was with how faint it looked. Andromeda was far outside our Milky Way."
+        },
+        {
+          "text": "In 1920 Albert Michelson and Francis Pease used an instrument called an interferometer on the 100-inch telescope. By combining light from separated mirrors they measured how wide Betelgeuse appears in the sky. To turn that tiny angle into an actual diameter, they also needed the distance to the star."
+        },
+        {
+          "file": "Chapter_8_Survey.png",
+          "caption": "A person beside the broad body of the Palomar Schmidt camera gives a sense of the instrument’s size.",
+          "credit": "Telescopes, p. 100 (supplied PDF)"
+        },
+        {
+          "text": "Sometimes a smaller instrument is better suited to a job. A Schmidt camera like the one at Palomar can photograph a wide area of sky at once. A survey can turn up a faint patch that deserves a closer look. A large telescope can then spend a whole night studying that one patch."
+        },
+        {
+          "text": "Astronomers were also comparing the temperatures of stars with their true brightness. When they plotted the two on a graph, most stars fell along a band called the main sequence. Red giants like Betelgeuse are cool on the outside but very luminous. White dwarfs can be hot but faint because they are small."
+        },
+        {
+          "text": "As Los Angeles grew, scattered city light made faint objects harder to see from Mount Wilson. The 100-inch was taken out of regular service for a time in the 1980s. It later returned to use, including nights when visitors could look through it themselves."
+        }
+      ]
+    },
+    {
+      "id": "telescopes-14",
+      "title": "A seat inside the telescope",
+      "keyIdeas": [
+        "Explain how glass choice and a ribbed back helped the Hale mirror.",
+        "Trace two routes to instruments at different positions.",
+        "Explain how several mirror segments can work as one large mirror."
+      ],
+      "content": [
+        {
+          "text": "Hale wanted a darker site and a mirror 200 inches across. Compared with the Hooker telescope that meant twice the diameter. How many times the collecting area? A Rockefeller grant in 1928 helped turn the idea into the Palomar Observatory project in California."
+        },
+        {
+          "text": "Corning made the giant blank from Pyrex glass, which changes size less with temperature than ordinary glass. The successful pour came in December 1934. The back had deep recesses separated by ribs. The ribs helped keep the disk stiff without the weight of a solid slab of the same thickness."
+        },
+        {
+          "file": "Chapter_8_Hale.png",
+          "caption": "The huge telescope tube fits within a heavy curved mounting that lets it swing toward different parts of the sky.",
+          "credit": "Telescopes, p. 102 (supplied PDF)"
+        },
+        {
+          "text": "Russell W. Porter was an engineer, artist and amateur astronomer. His cutaway drawings let readers look right through the dome and machinery. A horseshoe-shaped mounting left room for the tube to point toward the north celestial pole."
+        },
+        {
+          "file": "Chapter_8_Porter.png",
+          "caption": "Russell Porter’s cutaway shows the observing station inside the upper end of the Hale telescope.",
+          "credit": "Telescopes, p. 103 (supplied PDF)"
+        },
+        {
+          "text": "The place where light first comes to a focus after bouncing off the main mirror is called the prime focus. The primary mirror was so huge that the astronomer could actually sit inside the tube at the prime focus and operate the camera or other instruments in an observer’s cage. Other mirrors could direct the light back through a hole in the center of the mirror to other instruments. Picture how different the ride in the observing cage would have been from sitting at a desk below the mirror!"
+        },
+        {
+          "file": "Chapter_8_Mount.png",
+          "caption": "The cutaway reveals the supports and open space around the long tube of the 200-inch telescope.",
+          "credit": "Telescopes, p. 103 (supplied PDF)"
+        },
+        {
+          "text": "Hale died in 1938. The telescope named in his honor was dedicated in 1948 and took its first astronomical photographs in 1949."
+        },
+        {
+          "file": "Chapter_8_Hawaii.png",
+          "caption": "Observatory domes stand on a bare ridge on Mauna Kea in Hawaii.",
+          "credit": "Telescopes, p. 103 (supplied PDF)"
+        },
+        {
+          "text": "The two Keck telescopes on Mauna Kea in Hawaii began scientific observations in the 1990s. Each has a primary mirror about 10 meters across. Instead of pouring one enormous disk, builders fitted together 36 hexagonal pieces. Tiny adjustments keep their surfaces aligned so that the pieces act as one mirror. The W. M. Keck Foundation helped pay for both telescopes."
+        }
+      ]
+    },
+    {
+      "id": "telescopes-15",
+      "title": "A repair above the atmosphere",
+      "keyIdeas": [
+        "Explain why a telescope in orbit can reveal details lost from the ground.",
+        "Describe how corrective optics compensated for Hubble’s mirror error.",
+        "Compare Hubble and Webb by the light they observe and their mirror designs."
+      ],
+      "content": [
+        {
+          "text": "What if you could put a telescope above all the clouds and moving air? In 1990 the space shuttle Discovery carried the Hubble Space Telescope into orbit. Its main mirror is 2.4 meters, or about eight feet, across. Hubble circles Earth only a few hundred miles above us."
+        },
+        {
+          "file": "Chapter_8_Hubble.png",
+          "caption": "Hubble orbits above the curved edge of Earth. Solar panels extend from opposite sides of its cylindrical body.",
+          "credit": "Telescopes, p. 104 (supplied PDF)"
+        },
+        {
+          "text": "Imagine the disappointment when the first images looked fuzzy. The mirror was beautifully smooth. Unfortunately, a device used to test it during manufacture had been set up incorrectly. The mirror was polished to the wrong curve. Rays from the edge and rays from near the center did not meet at the same focus. This is called spherical aberration."
+        },
+        {
+          "file": "Chapter_8_Mirror.jpg",
+          "caption": "Workers stand around the broad circular primary mirror during manufacture. The tiny error in its curve was invisible to the eye.",
+          "credit": "NASA",
+          "source": "https://science.nasa.gov/mission/hubble/observatory/design/optics/hubbles-mirror-flaw/"
+        },
+        {
+          "text": "The error was measured so precisely that engineers could design optics to cancel it. In December 1993 astronauts installed a new camera with its own correction and a device called COSTAR for other instruments. They left the great mirror in place."
+        },
+        {
+          "file": "Chapter_8_Repair.png",
+          "caption": "At left, the bright center of galaxy M100 is lost in a blur. At right, after correction, individual points of light and curved lanes stand out.",
+          "credit": "NASA / STScI",
+          "source": "https://science.nasa.gov/image-detail/m100/"
+        },
+        {
+          "text": "The last shuttle servicing visit came in 2009. Professional astronomers used Hubble to photograph southern lights (aurora) on Saturn, carefully measure how variable stars change in brightness, and investigate black holes in distant galaxies. The Whirlpool and Crab pictures earlier in this chapter are two examples of Hubble’s work."
+        },
+        {
+          "file": "Chapter_8_Webb.jpg",
+          "caption": "The Webb diagram labels the gold-colored segmented primary mirror, the smaller secondary, the layered sunshield and the spacecraft beneath it.",
+          "credit": "NASA / Webb",
+          "source": "https://science.nasa.gov/mission/webb/fact-sheet/"
+        },
+        {
+          "text": "The James Webb Space Telescope uses 18 gold-coated segments to make a mirror about 6.5 meters across. It folded for launch and opened in space. Hubble observes ultraviolet, visible and some infrared light. Webb specializes in infrared light. To choose a telescope, an astronomer has to decide what kind of light will carry the answer."
+        }
+      ]
+    }
+  ],
+  "appendix": [
+    "Discover (answers to Explore)",
+    "1. More books encouraged demand for spectacles. Lens makers had the materials and skills to experiment with combinations of lenses.\n2. Their gifts or the institutions they supported helped pay for the Yerkes refractor, Mount Wilson reflectors and Palomar project.\n3. A well-chosen mountain can offer dark skies and clear, steady air.",
+    "Questions",
+    "1. True or false? Galileo visited Hans Lipperhey to learn how to build a telescope.",
+    "2. A simple lens separates colors much as a glass _____ does.",
+    "3. Which type of telescope did Galileo make?\n   A. Reflector\n   B. Refractor",
+    "4. For a given aperture, which focal length helped early single-lens objectives reduce visible color fringes?\n   A. Longer\n   B. Shorter",
+    "5. True or false? A suitable pair of crown and flint glass lenses can reduce color fringes.",
+    "6. Who built the Leviathan at Birr Castle?\n   A. George Ellery Hale\n   B. William Herschel\n   C. William Parsons, Lord Rosse\n   D. Russell W. Porter",
+    "7. True or false? Red and blue rays arriving together at the same angle reflect from a mirror in the same direction.",
+    "8. Besides magnifying, a telescope can _____ light to reveal faint stars.",
+    "9. True or false? The 40-inch Yerkes telescope uses a curved primary mirror to form its image.",
+    "10. Why did Ritchey hesitate to use the first 100-inch blank?\n   A. Bubbles and possible strains in the glass\n   B. The disk was too thin to polish",
+    "11. Where did Hale install the 60-inch reflector and the 100-inch Hooker telescope?\n   A. Birr Castle\n   B. Palomar Mountain\n   C. Williams Bay\n   D. Mount Wilson",
+    "12. What made faint galaxies harder to observe as Los Angeles grew?\n   A. A change in the mirror’s diameter\n   B. Light pollution",
+    "13. True or false? The 200-inch Hale telescope has a larger aperture than either Keck telescope.",
+    "14. What blurred Hubble’s early photographs?\n   A. An incorrectly shaped primary mirror\n   B. Turbulence in Earth’s lower atmosphere",
+    "Explore More",
+    "Some of the modern observatories include McDonald Observatory in Texas, Kitt Peak National Observatory in Arizona, and the W.M. Keck Observatory in Hawaii. Choose one of these observatories, or another that interests you, and learn about the telescopes in use at the observatory. Describe some of their observing programs.",
+    "What is a radio telescope? Read about the early history of radio astronomy. Investigate the former Arecibo dish in Puerto Rico, the Very Large Array in New Mexico or the Green Bank Telescope in West Virginia. How did astronomers use the instrument? Describe one discovery.",
+    "What is a Schmidt camera? What is a rich-field telescope? How does a Cassegrain reflector work? What is a coudé focus? Investigate how charge-coupled devices (CCDs) and computers help astronomers record and study faint objects.",
+    "The f-number is the focal length divided by the aperture, with both measured in the same units. The 40-inch Yerkes refractor operates at about f/19. Estimate its focal length in feet. Compare it with a hypothetical 40-inch f/4 reflector. What makes a short focal ratio useful for imaging? What difficulties does it create for the optical designer?"
+  ],
+  "chapterReview": {
+    "discoverAnswers": [
+      {
+        "number": 1,
+        "text": "More books encouraged demand for spectacles. Lens makers had the materials and skills to experiment with combinations of lenses."
+      },
+      {
+        "number": 2,
+        "text": "Their gifts or the institutions they supported helped pay for the Yerkes refractor, Mount Wilson reflectors and Palomar project."
+      },
+      {
+        "number": 3,
+        "text": "A well-chosen mountain can offer dark skies and clear, steady air."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ch8-q1",
+        "number": 1,
+        "prompt": "Galileo visited Hans Lipperhey to learn how to build a telescope.",
+        "answer": "False",
+        "explanation": "Galileo heard about the Dutch instrument and worked out a design himself.",
+        "relatedChunkId": "telescopes-02",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch8-q2",
+        "number": 2,
+        "prompt": "A simple lens separates colors much as a glass _____ does.",
+        "answer": "prism",
+        "explanation": "Glass bends blue and red light by different amounts.",
+        "relatedChunkId": "telescopes-03",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "prism",
+          "prism.",
+          "a prism",
+          "glass prism"
+        ]
+      },
+      {
+        "id": "ch8-q3",
+        "number": 3,
+        "prompt": "Which type of telescope did Galileo make?",
+        "answer": "B",
+        "explanation": "Its objective was a lens.",
+        "relatedChunkId": "telescopes-02",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Reflector"
+          },
+          {
+            "key": "B",
+            "label": "Refractor"
+          }
+        ]
+      },
+      {
+        "id": "ch8-q4",
+        "number": 4,
+        "prompt": "For a given aperture, which focal length helped early single-lens objectives reduce visible color fringes?",
+        "answer": "A",
+        "explanation": "A gently curved lens gave a longer focal length and made the fringe less troublesome.",
+        "relatedChunkId": "telescopes-04",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Longer"
+          },
+          {
+            "key": "B",
+            "label": "Shorter"
+          }
+        ]
+      },
+      {
+        "id": "ch8-q5",
+        "number": 5,
+        "prompt": "A suitable pair of crown and flint glass lenses can reduce color fringes.",
+        "answer": "True",
+        "explanation": "The two glasses spread the colors differently.",
+        "relatedChunkId": "telescopes-04",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch8-q6",
+        "number": 6,
+        "prompt": "Who built the Leviathan at Birr Castle?",
+        "answer": "C",
+        "explanation": "William Parsons was the Third Earl of Rosse.",
+        "relatedChunkId": "telescopes-06",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "George Ellery Hale"
+          },
+          {
+            "key": "B",
+            "label": "William Herschel"
+          },
+          {
+            "key": "C",
+            "label": "William Parsons, Lord Rosse"
+          },
+          {
+            "key": "D",
+            "label": "Russell W. Porter"
+          }
+        ]
+      },
+      {
+        "id": "ch8-q7",
+        "number": 7,
+        "prompt": "Red and blue rays arriving together at the same angle reflect from a mirror in the same direction.",
+        "answer": "True",
+        "explanation": "The law of reflection governs direction even when the coating reflects different amounts of each color.",
+        "relatedChunkId": "telescopes-05",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch8-q8",
+        "number": 8,
+        "prompt": "Besides magnifying, a telescope can _____ light to reveal faint stars.",
+        "answer": "gather",
+        "explanation": "A larger objective collects more light.",
+        "relatedChunkId": "telescopes-09",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "gather",
+          "gather.",
+          "collect",
+          "capture",
+          "gather more",
+          "collect more"
+        ]
+      },
+      {
+        "id": "ch8-q9",
+        "number": 9,
+        "prompt": "The 40-inch Yerkes telescope uses a curved primary mirror to form its image.",
+        "answer": "False",
+        "explanation": "It is a refractor with a large objective lens.",
+        "relatedChunkId": "telescopes-10",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch8-q10",
+        "number": 10,
+        "prompt": "Why did Ritchey hesitate to use the first 100-inch blank?",
+        "answer": "A",
+        "explanation": "A buried bubble might be harmless, but internal stress could change the curve or crack the glass.",
+        "relatedChunkId": "telescopes-12",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Bubbles and possible strains in the glass"
+          },
+          {
+            "key": "B",
+            "label": "The disk was too thin to polish"
+          }
+        ]
+      },
+      {
+        "id": "ch8-q11",
+        "number": 11,
+        "prompt": "Where did Hale install the 60-inch reflector and the 100-inch Hooker telescope?",
+        "answer": "D",
+        "explanation": "Both stood on Mount Wilson in California.",
+        "relatedChunkId": "telescopes-11",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Birr Castle"
+          },
+          {
+            "key": "B",
+            "label": "Palomar Mountain"
+          },
+          {
+            "key": "C",
+            "label": "Williams Bay"
+          },
+          {
+            "key": "D",
+            "label": "Mount Wilson"
+          }
+        ]
+      },
+      {
+        "id": "ch8-q12",
+        "number": 12,
+        "prompt": "What made faint galaxies harder to observe as Los Angeles grew?",
+        "answer": "B",
+        "explanation": "City lights scattered in the air brighten the sky behind faint objects.",
+        "relatedChunkId": "telescopes-13",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "A change in the mirror’s diameter"
+          },
+          {
+            "key": "B",
+            "label": "Light pollution"
+          }
+        ]
+      },
+      {
+        "id": "ch8-q13",
+        "number": 13,
+        "prompt": "The 200-inch Hale telescope has a larger aperture than either Keck telescope.",
+        "answer": "False",
+        "explanation": "A 200-inch diameter is about 5 meters. Each Keck primary is about 10 meters across.",
+        "relatedChunkId": "telescopes-14",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch8-q14",
+        "number": 14,
+        "prompt": "What blurred Hubble’s early photographs?",
+        "answer": "A",
+        "explanation": "A testing error during manufacture left the mirror with the wrong curve.",
+        "relatedChunkId": "telescopes-15",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "An incorrectly shaped primary mirror"
+          },
+          {
+            "key": "B",
+            "label": "Turbulence in Earth’s lower atmosphere"
+          }
+        ]
+      }
+    ],
+    "exploreMore": [
+      {
+        "index": 0,
+        "text": "Some of the modern observatories include McDonald Observatory in Texas, Kitt Peak National Observatory in Arizona, and the W.M. Keck Observatory in Hawaii. Choose one of these observatories, or another that interests you, and learn about the telescopes in use at the observatory. Describe some of their observing programs."
+      },
+      {
+        "index": 1,
+        "text": "What is a radio telescope? Read about the early history of radio astronomy. Investigate the former Arecibo dish in Puerto Rico, the Very Large Array in New Mexico or the Green Bank Telescope in West Virginia. How did astronomers use the instrument? Describe one discovery."
+      },
+      {
+        "index": 2,
+        "text": "What is a Schmidt camera? What is a rich-field telescope? How does a Cassegrain reflector work? What is a coudé focus? Investigate how charge-coupled devices (CCDs) and computers help astronomers record and study faint objects."
+      },
+      {
+        "index": 3,
+        "text": "The f-number is the focal length divided by the aperture, with both measured in the same units. The 40-inch Yerkes refractor operates at about f/19. Estimate its focal length in feet. Compare it with a hypothetical 40-inch f/4 reflector. What makes a short focal ratio useful for imaging? What difficulties does it create for the optical designer?"
+      }
+    ]
+  },
+  "reviewPolicy": {
+    "method": "socratic",
+    "scope": "Use only completed chunks from this sitting. Use their key ideas as goals and their content as context. Exclude the appendix and preview questions.",
+    "modes": [
+      "recall",
+      "understanding",
+      "application",
+      "explanation"
+    ],
+    "guidance": "Invite the learner to explain in their own words. Ask one short follow-up at a time, choosing it from what the learner has already said. Accept evidence across multiple ideas in one response. Probe gaps with hints or a new example. Do not require exact wording, visual identification, or a separate question for every idea.",
+    "assessment": "For each idea, use evidence from the learner alone. Distinguish demonstrated, partial, misconception and not yet evidenced. A missing answer is not evidence of a misconception. Record a brief reason for each judgment."
+  }
+}

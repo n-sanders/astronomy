@@ -175,6 +175,11 @@ export function ReaderPage() {
       ? Math.round((completedSet.size / chapterMeta.chunks.length) * 100)
       : 0;
 
+  const nextChunk =
+    chapterMeta && progress?.nextChunkId
+      ? chapterMeta.chunks.find((c) => c.id === progress.nextChunkId) ?? null
+      : null;
+
   return (
     <>
       <AppHeader
@@ -232,20 +237,36 @@ export function ReaderPage() {
                 ? 'You finished the chapter!'
                 : 'Keep reading or stop for today’s review?'}
             </h1>
-            <p style={{ fontSize: 17, marginTop: 0 }}>
+            <p style={{ fontSize: 17, marginTop: 0, marginBottom: nextChunk ? 18 : 0 }}>
               You have completed <strong>{sittingCount}</strong>{' '}
               {sittingCount === 1 ? 'part' : 'parts'} in this sitting.
-              {progress.nextChunkId && (
-                <>
-                  {' '}
-                  Up next:{' '}
-                  <strong>
-                    {chapterMeta.chunks.find((c) => c.id === progress.nextChunkId)?.title}
-                  </strong>
-                  .
-                </>
-              )}
             </p>
+
+            {nextChunk && (
+              <div className="next-section-preview">
+                <div className="row-between" style={{ gap: 8 }}>
+                  <span className="eyebrow">
+                    Up next · Part {nextChunk.index + 1} of {chapterMeta.chunks.length}
+                  </span>
+                  <span className="badge badge-accent">
+                    ~{nextChunk.estimatedMinutes} min read
+                  </span>
+                </div>
+                <h2 className="next-section-title">{nextChunk.title}</h2>
+                {nextChunk.keyConcepts && nextChunk.keyConcepts.length > 0 && (
+                  <div className="next-section-concepts">
+                    <div className="next-section-concepts-label">Key concepts you’ll cover</div>
+                    <ul className="concept-list">
+                      {nextChunk.keyConcepts.map((concept) => (
+                        <li key={concept} className="concept-chip">
+                          {concept}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+              </div>
+            )}
 
             <div className="row" style={{ marginTop: 24, gap: 12 }}>
               {progress.nextChunkId && (

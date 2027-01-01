@@ -1,0 +1,353 @@
+{
+  "chapter": 7,
+  "title": "Chapter 7 - Plutoids and Denizens of Space",
+  "placement": "Slots follow the order of image descriptions in the reading edition.",
+  "images": [
+    {
+      "slot": 1,
+      "file": "images/Chapter_7_Telescope.png",
+      "title": "The spyglass",
+      "description": "The narrow eyepiece and large front lens lie along the same straight tube.",
+      "width": 1536,
+      "height": 1024,
+      "sources": [
+        {
+          "credit": "AI illustration reused from Chapter 1"
+        }
+      ],
+      "chunkId": "plutoids-01"
+    },
+    {
+      "slot": 2,
+      "file": "images/Chapter_7_Full_Disk_Pluto.jpg",
+      "title": "Pluto up close",
+      "description": "New Horizons revealed a bright heart-shaped region beside much darker terrain. Enhanced colors make surface differences easier to see.",
+      "width": 1280,
+      "height": 1280,
+      "sources": [
+        {
+          "credit": "NASA/JHUAPL/SwRI",
+          "url": "https://science.nasa.gov/photojournal/the-rich-color-variations-of-pluto/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia19/pia19952/PIA19952.jpg"
+        }
+      ],
+      "chunkId": "plutoids-01"
+    },
+    {
+      "slot": 3,
+      "file": "images/Chapter_7_Tombaugh.png",
+      "title": "A Kansas telescope maker",
+      "description": "Young Clyde Tombaugh stands beside a long telescope he built himself.",
+      "width": 217,
+      "height": 284,
+      "sources": [
+        {
+          "credit": "Plutoids and Denizens of Space, p. 79 (supplied PDF)"
+        }
+      ],
+      "chunkId": "plutoids-03"
+    },
+    {
+      "slot": 4,
+      "file": "images/Chapter_7_Plates.png",
+      "title": "Six nights apart",
+      "description": "The arrows mark Pluto on January 23 and January 29, 1930. Compare its position with the same nearby stars in both photographs.",
+      "width": 1288,
+      "height": 654,
+      "sources": [
+        {
+          "credit": "Plutoids and Denizens of Space, p. 80 (supplied PDF)"
+        }
+      ],
+      "chunkId": "plutoids-03"
+    },
+    {
+      "slot": 5,
+      "file": "images/Chapter_7_Venetia.png",
+      "title": "A name from Oxford",
+      "description": "A childhood portrait of Venetia Burney, who suggested the name Pluto at age eleven.",
+      "width": 186,
+      "height": 240,
+      "sources": [
+        {
+          "credit": "Plutoids and Denizens of Space, p. 80 (supplied PDF)"
+        }
+      ],
+      "chunkId": "plutoids-03"
+    },
+    {
+      "slot": 6,
+      "file": "images/Chapter_7_Orbits.png",
+      "title": "Two tilted paths",
+      "description": "The book’s sketch shows Pluto’s orbital plane tilted about 17 degrees. The two paths appear to cross when flattened onto a page. The dots are schematic, not measured positions.",
+      "width": 853,
+      "height": 450,
+      "sources": [
+        {
+          "credit": "Plutoids and Denizens of Space, p. 81 (supplied PDF)"
+        }
+      ],
+      "chunkId": "plutoids-04"
+    },
+    {
+      "slot": 7,
+      "file": "images/Chapter_7_Early.png",
+      "title": "Before the flyby",
+      "description": "An early view reduces Pluto to a small disk of blurred light and dark patches. Individual mountains cannot be distinguished.",
+      "width": 547,
+      "height": 301,
+      "sources": [
+        {
+          "credit": "Plutoids and Denizens of Space, p. 81 (supplied PDF)"
+        }
+      ],
+      "chunkId": "plutoids-05"
+    },
+    {
+      "slot": 8,
+      "file": "images/Chapter_7_Moons.png",
+      "title": "A family portrait",
+      "description": "Charon appears next to bright Pluto. Nix and Hydra are marked farther away. The picture shows only three of the five known moons.",
+      "width": 547,
+      "height": 507,
+      "sources": [
+        {
+          "credit": "Plutoids and Denizens of Space, p. 81 (supplied PDF)"
+        }
+      ],
+      "chunkId": "plutoids-05"
+    },
+    {
+      "slot": 9,
+      "file": "images/Chapter_7_Eris.jpg",
+      "title": "Eris and Dysnomia",
+      "description": "A faint point next to Eris is its moon Dysnomia. The marked orbit helps show how astronomers can use a moon to weigh a distant world.",
+      "width": 1280,
+      "height": 1280,
+      "sources": [
+        {
+          "credit": "NASA/ESA/STScI",
+          "url": "https://science.nasa.gov/dwarf-planets/eris/",
+          "asset": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/h/HubbleviewErisDysnomia-1.jpg"
+        }
+      ],
+      "chunkId": "plutoids-06"
+    },
+    {
+      "slot": 10,
+      "file": "images/Chapter_7_Ceres.jpg",
+      "title": "A world in the asteroid belt",
+      "description": "Bright deposits stand out on the cratered disk of Ceres in this color view from Dawn.",
+      "width": 640,
+      "height": 350,
+      "sources": [
+        {
+          "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+          "url": "https://science.nasa.gov/mission/dawn/science/ceres/",
+          "asset": "https://assets.science.nasa.gov/content/dam/science/psd/solar/internal_resources/2948/Image_of_Ceres_with_bright_spot.jpeg"
+        }
+      ],
+      "chunkId": "plutoids-08"
+    },
+    {
+      "slot": 11,
+      "file": "images/Chapter_7_Vesta.png",
+      "title": "The snowman on Vesta",
+      "description": "A white oval marks three neighboring impact craters on the irregular face of Vesta.",
+      "width": 354,
+      "height": 262,
+      "sources": [
+        {
+          "credit": "Plutoids and Denizens of Space, p. 84 (supplied PDF)"
+        }
+      ],
+      "chunkId": "plutoids-09"
+    },
+    {
+      "slot": 12,
+      "file": "images/Chapter_7_Snowman.png",
+      "title": "Three impacts",
+      "description": "In close-up, three bowls of decreasing size form a chain. The largest is called Marcia.",
+      "width": 544,
+      "height": 490,
+      "sources": [
+        {
+          "credit": "Plutoids and Denizens of Space, p. 84 (supplied PDF)"
+        }
+      ],
+      "chunkId": "plutoids-09"
+    },
+    {
+      "slot": 13,
+      "file": "images/Chapter_7_Eros.png",
+      "title": "A spacecraft destination",
+      "description": "Deep hollows and craters interrupt the long, curved outline of the asteroid Eros.",
+      "width": 436,
+      "height": 481,
+      "sources": [
+        {
+          "credit": "Plutoids and Denizens of Space, p. 85 (supplied PDF)"
+        }
+      ],
+      "chunkId": "plutoids-10"
+    },
+    {
+      "slot": 14,
+      "file": "images/Chapter_7_Bennu.png",
+      "title": "A surface of boulders",
+      "description": "Sunlight catches the rough ridges and scattered boulders of Bennu. One side of the asteroid lies in shadow.",
+      "width": 1190,
+      "height": 1125,
+      "sources": [
+        {
+          "credit": "NASA/Goddard/University of Arizona",
+          "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+          "asset": "https://assets.science.nasa.gov/content/dam/science/cds/general/images/2016/05/bennu-twelve-image-mosaic.png"
+        }
+      ],
+      "chunkId": "plutoids-10"
+    },
+    {
+      "slot": 15,
+      "file": "images/Chapter_7_Leonids.png",
+      "title": "The sky in 1833",
+      "description": "An illustration of the Leonid storm shows streaks seeming to fan out from one part of the sky above a crowd.",
+      "width": 540,
+      "height": 849,
+      "sources": [
+        {
+          "credit": "Plutoids and Denizens of Space, p. 86 (supplied PDF)"
+        }
+      ],
+      "chunkId": "plutoids-12"
+    },
+    {
+      "slot": 16,
+      "file": "images/Chapter_7_Perseids.png",
+      "title": "Trails in the night",
+      "description": "Several thin meteor trails cross the stars above a dark tree line during the 2012 Perseids.",
+      "width": 546,
+      "height": 460,
+      "sources": [
+        {
+          "credit": "Plutoids and Denizens of Space, p. 87 (supplied PDF)"
+        }
+      ],
+      "chunkId": "plutoids-12"
+    },
+    {
+      "slot": 17,
+      "file": "images/Chapter_7_Willamette.png",
+      "title": "An iron meteorite",
+      "description": "Large hollows pit the dark surface of the Willamette meteorite. A railing gives a sense of scale.",
+      "width": 537,
+      "height": 716,
+      "sources": [
+        {
+          "credit": "Plutoids and Denizens of Space, p. 89 (supplied PDF)"
+        }
+      ],
+      "chunkId": "plutoids-13"
+    },
+    {
+      "slot": 18,
+      "file": "images/Chapter_7_Tektites.png",
+      "title": "Glass made by an impact",
+      "description": "The upper piece of impact glass has a narrow waist like a dumbbell. The lower piece tapers like a teardrop.",
+      "width": 1120,
+      "height": 580,
+      "sources": [
+        {
+          "credit": "Plutoids and Denizens of Space, p. 86 (supplied PDF)"
+        }
+      ],
+      "chunkId": "plutoids-13"
+    },
+    {
+      "slot": 19,
+      "file": "images/Chapter_7_Tunguska.png",
+      "title": "A forest flattened",
+      "description": "Fallen tree trunks lie side by side after the 1908 Tunguska airburst in Siberia.",
+      "width": 786,
+      "height": 598,
+      "sources": [
+        {
+          "credit": "Plutoids and Denizens of Space, p. 88 (supplied PDF)"
+        }
+      ],
+      "chunkId": "plutoids-14"
+    },
+    {
+      "slot": 20,
+      "file": "images/Chapter_7_Chelyabinsk.png",
+      "title": "A daylight fireball",
+      "description": "The Chelyabinsk object left a brilliant line above rooftops and utility poles in 2013.",
+      "width": 521,
+      "height": 327,
+      "sources": [
+        {
+          "credit": "Plutoids and Denizens of Space, p. 88 (supplied PDF)"
+        }
+      ],
+      "chunkId": "plutoids-14"
+    },
+    {
+      "slot": 21,
+      "file": "images/Chapter_7_Trail.png",
+      "title": "After the flash",
+      "description": "A broad, uneven trail hangs in the sky after the object broke apart.",
+      "width": 521,
+      "height": 327,
+      "sources": [
+        {
+          "credit": "Plutoids and Denizens of Space, p. 88 (supplied PDF)"
+        }
+      ],
+      "chunkId": "plutoids-14"
+    },
+    {
+      "slot": 22,
+      "file": "images/Chapter_7_Nucleus.jpg",
+      "title": "Comet 67P",
+      "description": "Rosetta photographed two rugged lobes joined by a narrow neck. Jets of material stream into the darkness.",
+      "width": 1280,
+      "height": 1199,
+      "sources": [
+        {
+          "credit": "ESA/Rosetta/NAVCAM, CC BY-SA 3.0 IGO (https://creativecommons.org/licenses/by-sa/3.0/igo/)",
+          "url": "https://science.nasa.gov/solar-system/comets/facts/",
+          "asset": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/07/ESA_Rosetta_NavCam_20150131_Mosaic.jpg"
+        }
+      ],
+      "chunkId": "plutoids-15"
+    },
+    {
+      "slot": 23,
+      "file": "images/Chapter_7_Great_Comet.png",
+      "title": "The Great Comet of 1882",
+      "description": "A tiny bright head at the right opens into a broad, much fainter tail extending to the left.",
+      "width": 460,
+      "height": 295,
+      "sources": [
+        {
+          "credit": "Plutoids and Denizens of Space, p. 87 (supplied PDF)"
+        }
+      ],
+      "chunkId": "plutoids-15"
+    },
+    {
+      "slot": 24,
+      "file": "images/Chapter_7_Evening.png",
+      "title": "A visitor above the trees",
+      "description": "A bright comet with a short fan of light appears above bare branches in a starry sky.",
+      "width": 546,
+      "height": 739,
+      "sources": [
+        {
+          "credit": "Plutoids and Denizens of Space, p. 90 (supplied PDF)"
+        }
+      ],
+      "chunkId": "plutoids-16"
+    }
+  ]
+}

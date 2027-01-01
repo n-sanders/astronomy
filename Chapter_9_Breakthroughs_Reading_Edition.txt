@@ -1,0 +1,255 @@
+Chapter 9 - Breakthroughs in Astronomy
+
+[Image description: The narrow eyepiece and large front lens lie along the same straight tube.]
+
+Explore
+
+1. Which two scientists in this chapter helped Newton see farther?
+2. Who became known as the Tycho of the South?
+3. Why did astronomers work so hard to measure the parallax of a star?
+
+A breakthrough in astronomy can be a discovery that turns scientific thinking in a new direction. Think of the four large moons Galileo saw traveling around Jupiter. Some people had objected that if Earth moved, it would run away from its Moon. Yet here was a moving planet with four moons keeping it company!
+
+That sight took much of the force out of the objection. It did not settle the whole argument over whether Earth traveled around the Sun. A breakthrough can also be a scientific law that summarizes a vast number of observations. Isaac Newton’s three laws of motion and his law of universal gravitation are breakthroughs. They still help us calculate how everything from a rolling ball to a spacecraft will move.
+
+Seldom is an important discovery the work of a single person acting alone. Most scientific advances are steppingstones. The work of one scientist builds on the work of others. Isaac Newton recognized this fact. In a letter to Robert Hooke he described himself as standing on the shoulders of giants. Two of the giants in our story are Johannes Kepler, who studied the planets, and Galileo, who studied motion here on Earth. Kepler in turn owed a great deal to a man who never looked through a telescope.
+
+Tycho Brahe is best known by his first name alone. He was born into a Danish noble family and was expected to study law. In 1560 he witnessed a solar eclipse. What impressed him most was that astronomers had predicted it. He quickly learned that predictions of celestial events were not always as accurate as the eclipse he had observed.
+
+In 1563 Tycho watched Jupiter and Saturn pass close together in the sky. Different tables disagreed about the date. If astronomers wanted better predictions, Tycho reasoned, they needed better measurements.
+
+[Image description: Tycho’s mural quadrant fills a wall. An observer sights along the instrument while assistants record the time and angle.]
+
+On the island of Hven, then part of Denmark, Tycho built an observatory. Large instruments with finely divided scales let him measure angles. He could record how high a star stood above the horizon and how far apart two objects appeared. He used the stars as reference marks for following the planets.
+
+In 1572, a new star burst into view in the constellation of Cassiopeia. The star grew brighter than Venus and could be seen in the daytime. Tycho looked for a shift in its position against the stars as his viewpoint changed. A nearby object should have shifted noticeably. He found no such shift. He wrote about the object in a book often called De Nova Stella, or On the New Star. Today we know he had seen a supernova, an exploding star.
+
+[Image description: In this Chandra X-ray image, a mottled shell marks the expanding remains of the star that exploded. The colors represent different X-ray energies.]
+
+In 1577, a great comet appeared. Was it a disturbance in our air? Observations from different places showed far less apparent shift than the Moon would show. Tycho concluded that the comet was beyond the Moon. We’ll meet this way of judging distance again.
+
+[Image description: A woodcut shows observers pointing toward a sweeping comet tail above the rooftops.]
+
+Despite his observations of the new star and the great comet of 1577, Tycho’s main goal was to predict where a planet would be at some date in the future. He kept particularly valuable records of Mars. In 1599 Tycho settled near Prague, in the kingdom of Bohemia. Johannes Kepler came to work with him in 1600. One of Kepler’s jobs was to work out the orbit of Mars. When Tycho died in 1601, Kepler continued the work.
+
+For years Kepler tried to fit the observations using combinations of circular motion. At one stage a promising model missed the observed direction of Mars by just eight minutes of arc.
+
+These minutes measure angles. Divide one degree into sixty equal parts and each part is one minute of arc. The full Moon appears about thirty minutes of arc across. Kepler’s error was only about a quarter of that width. He knew Tycho’s best observations were better than that. He could change the model or ignore the evidence.
+
+Kepler changed the model. The path that fit was an ellipse. Imagine putting a loose loop of string around two pins. Pull the loop tight with a pencil and move the pencil around, keeping the string taut. The curve you trace is an ellipse. The pins mark its two foci. Kepler’s first law states that planetary orbits are elliptical with the Sun at one of the foci.
+
+The first law tells us the shape of the track. Does Mars go around the track at a steady speed? Mars did not travel at constant speed. Mars traveled more quickly when near the Sun than it did when farther from the Sun.
+
+Suppose a line connects the planet to the Sun. Imagine that the line paints a strip of color as the planet moves. Let it paint for a month when Mars is near the Sun. Then let it paint for the same number of days when Mars is far away.
+
+[Image description: The Sun sits at the right focus of an exaggerated ellipse. The broad sector near the Sun and the narrow one far away have equal areas. The nearer arc is longer.]
+
+Kepler’s second law states that in the same period of time a line connecting a planet to the Sun will sweep out the same area. Trace the two curved edges in the drawing. On the far side the line is long. A short stretch of the orbit gives a tall, narrow slice. On the near side the line is short. The planet must cover a longer stretch in the same time to paint as much area.
+
+The drawing stretches the orbit to make the difference easy to see. Mars’s real orbit looks much more nearly circular. The change in speed is real all the same.
+
+Kepler’s third law connects the size of an orbit with the time it takes to go around once. The farther planets have farther to travel and move more slowly on average. Kepler found a rule precise enough to turn a calendar into a measuring stick.
+
+Call the length of the planet’s year P, measured in Earth years. Call the size of the orbit a, measured in astronomical units. This size is the semimajor axis, half the longest distance across the ellipse. One astronomical unit, or AU, is about 93 million miles.
+
+For planets orbiting our Sun, a very close approximation is P² = a³. Earth makes the arithmetic easy. One squared equals one cubed. What about Mars?
+
+Mars takes about 687 days to complete an orbit. Divide 687 by 365 to get about 1.88 Earth years. Multiply 1.88 by itself and you get about 3.53. Now find the number that gives 3.53 when three copies of it are multiplied together. That is the cube root, about 1.52.
+
+So Mars’s orbit is about 1.52 times the size of Earth’s. Astronomers could work out that ratio before they knew how many miles were in an AU. Check the rule with an imaginary planet at 4 AU. Its year would last 8 Earth years because 4 × 4 × 4 and 8 × 8 both equal 64.
+
+While Kepler was developing his laws of planetary motion, Galileo studied motions of objects on Earth. Let a ball roll across a rug. Now try the same thing on a smooth floor. Why does the ball travel farther on the floor? Less energy is lost to resistance along the way. Galileo used rolling balls and inclined ramps to think about what would happen if resistance could be made smaller and smaller.
+
+Newton expressed the idea in his first law of motion. If the forces on an object balance, an object at rest stays at rest. A moving object keeps going in a straight line at constant speed. This tendency to resist changes in motion is called inertia.
+
+A ramp also made it easier for Galileo to study speeding up. A ball rolling down a gentle slope takes longer to cover a measured distance than a ball dropped straight down. That gave him time to compare distances and times.
+
+Near Earth’s surface, ignore air resistance and drop a ball from rest. After one second its speed is about 32 feet per second. After two seconds it is about 64 feet per second. After three, about 96. The speed changes, but the gain in speed each second stays nearly the same. That rate of change is its acceleration.
+
+Imagine giving an empty wagon a steady push. Now load it with books and give it the same push. Which wagon picks up speed more quickly?
+
+Newton’s second law relates the net force, the mass and the acceleration. The net force is what you get when you combine all the pushes and pulls, taking account of their directions. For an object of constant mass we can write F = m × a.
+
+Keep the wagon’s mass the same and double the net force. Its acceleration doubles. Keep the net force the same and double the mass. Its acceleration is cut in half. A change of direction also counts as acceleration, even if the speed stays the same.
+
+Newton’s third law of motion states that forces always come in pairs acting in opposite directions on two different objects. As the Earth’s force of gravity acts on the moon, the moon also acts on the Earth. Earth pulls the Moon toward Earth. The Moon pulls Earth toward the Moon just as hard. Why don’t the forces cancel? One acts on Earth and the other on the Moon.
+
+Now use the second law. Earth has much more mass, so the same size force gives Earth a much smaller acceleration. Both travel around their common center of mass. That point lies inside Earth.
+
+What keeps the Moon from traveling away in a straight line? Newton saw a connection between the fall of an apple and the curve of the Moon’s path. Both respond to Earth’s gravity. The Moon also has enough sideways speed to keep missing Earth as it falls.
+
+Every pair of masses attracts. Increase either mass and the attraction grows. Now leave both masses alone and change only their separation. Double the distance and the force is divided by 2 × 2. Triple the distance and it is divided by 3 × 3. This is the inverse-square law.
+
+[Image description: Each row keeps the masses fixed. At twice the distance the bar for gravitational force is one-quarter as long. At three times it is one-ninth as long.]
+
+For an object outside our nearly spherical Earth, measure the distance from Earth’s center. A falling apple near the surface is about 4,000 miles from that center. The Moon is about 240,000 miles away on average, roughly 60 times as far.
+
+What acceleration would Earth give the Moon at that distance? Divide the acceleration at the surface by 60 × 60, or 3,600. That is about 0.009 foot per second each second. The result agrees closely with the inward acceleration needed to keep the Moon in its orbit. One rule works in the orchard and in the sky. The same law also explains why a planet speeds up as it falls closer to the Sun and slows as it travels away.
+
+How did Newton’s ideas get from his papers into the hands of other scientists? To answer that, we need to meet a young English astronomer named Edmond Halley.
+
+Born in 1656, Halley studied at Oxford. John Flamsteed, the Astronomer Royal, was measuring star positions from England. But some of the southern sky never rises above the horizon there. Halley decided to do for the southern sky what Tycho had done for the northern sky.
+
+[Image description: The map places Saint Helena in the South Atlantic, between South America and Africa and south of the equator.]
+
+In 1676 he set out for Saint Helena, an island in the South Atlantic. From there he could see far into the constellation Centaurus. He recorded positions for 341 southern stars. That work earned him the nickname Tycho of the South.
+
+One object in Centaurus looked peculiar. Omega Centauri appeared to be a misty ball of light. It looked like the head of a comet, but it didn’t move. Instead, it stayed fixed in place like a star.
+
+[Image description: Omega Centauri looks almost solid at the center. Toward the edges, more and more points of light stand out.]
+
+A more powerful telescope separates that patch of light into stars. Omega Centauri is a globular cluster. The word globular means shaped like a globe. Gravity holds millions of stars together in this vast swarm.
+
+[Image description: Hubble separates a dense patch of Omega Centauri into individual stars. Some look blue-white and others yellow or orange.]
+
+Two other patches of light caught Halley’s interest. The clouds looked as if they had broken away from the Milky Way. They are called the Large and Small Magellanic Clouds. Their familiar English names recall Ferdinand Magellan’s expedition. People living under southern skies knew these sights long before European sailors described them.
+
+[Image description: The two Magellanic Clouds look like uneven islands of light surrounded by foreground stars.]
+
+Watch a cloud in our atmosphere and it changes shape or drifts past the stars. These two patches keep their places among the constellations from night to night. They can serve as landmarks in the southern sky.
+
+[Image description: A closer view of the Large Magellanic Cloud reveals crowded groups of stars and dark gaps among glowing clouds.]
+
+Each is a small galaxy with stars, star clusters, gas and dust of its own. The Large Magellanic Cloud lies about 160,000 light-years away. The Small Magellanic Cloud is farther away, about 200,000 light-years.
+
+[Image description: Stars shine through arcs of luminous gas in a region of the Small Magellanic Cloud.]
+
+Compare the Clouds with Omega Centauri. The globular cluster belongs to our Milky Way. The two Clouds are neighboring galaxies. All three can look like hazy patches to our eyes. We need more than their outlines to tell what they are.
+
+[Image description: The Milky Way arches over the horizon. The two smaller patches at left are separate galaxies.]
+
+Back in England, Halley joined other scientists in discussions at the Royal Society. In 1684 he talked with Robert Hooke and Christopher Wren about gravity. Wren was an astronomer as well as the architect who helped rebuild London after the Great Fire. Hooke was a gifted experimenter.
+
+Imagine light spreading out from a lamp. Twice as far away, the same light spreads over four times the area. Could gravity weaken in the same way? The hard part was showing what path a planet would follow if the Sun’s pull obeyed that rule.
+
+Halley went to Cambridge to ask Isaac Newton. Newton had already worked on the problem. For a planet bound to the Sun, the inverse-square pull could produce just the kind of ellipse Kepler had found in Tycho’s observations. Halley wanted to see the mathematics.
+
+Newton sent him a short account. With Halley’s encouragement the work grew into a book. Halley supervised the printing and paid the expense of publication. In 1687 the book we call the Principia appeared. Kepler had described how planets move. Newton’s laws explained why those patterns emerge.
+
+To many observers the most mysterious visitors in the solar system were comets. They could appear from any direction. They grew bright, developed tails and faded into the distance. Was each one a stranger? Halley wondered whether Newton’s law could help him recognize an old friend.
+
+Halley had seen a comet in 1682. He compared its orbit with records of comets seen in 1531 and 1607. Try subtracting the dates. The first interval is 76 years and the second is 75. More striking still, the three paths had much the same shape, tilt and direction.
+
+Suppose all three sightings were of the same comet. Why the difference in time? As the comet crossed the planetary system, the gravity of Jupiter and other planets could change its motion a little. In 1705 Halley predicted another appearance around 1758.
+
+Halley died in 1742. On Christmas night in 1758 Johann Georg Palitzsch spotted the returning comet. It reached its closest point to the Sun in 1759. We know it today as Halley’s Comet.
+
+[Image description: The Giotto spacecraft photographed the dark nucleus of Halley’s Comet in 1986. Bright jets stream away from the sunlit side.]
+
+In 1986 the European spacecraft Giotto flew past its nucleus. Think of the difference between knowing where to point a telescope and knowing where to send a spacecraft!
+
+For centuries astronomers called the stars fixed. They knew that stars appeared to travel across the sky each night as Earth turned. What seemed fixed was the pattern. The same stars made up the same constellations year after year.
+
+In 1718 Halley reported a surprise. Comparing old star positions with newer measurements, he found that several bright stars, including Sirius, had shifted. Over the long interval since ancient observations the change for Sirius was roughly the width of the full Moon.
+
+The slow change in a star’s direction across the sky relative to the solar system is called proper motion. It is measured as an angle per year. A fast-moving star very far away may show less proper motion than a slower star close by.
+
+[Image description: In the upper row the gold point drifts steadily right against the white reference stars. In the lower row it alternates between two positions and repeats after one year.]
+
+William Herschel later compared the directions in which stars seemed to be moving. Imagine walking toward a group of trees. The gaps between the trunks appear to open out as you approach. Herschel found evidence that the Sun itself was moving roughly toward the constellation Hercules, carrying the planets along with it.
+
+Hold a thumb out at arm’s length and line it up with something across the room. Close one eye, then switch eyes without moving your hand. Your thumb seems to jump. Bring it closer and try again. Parallax is the apparent shift of a nearby object against the background due to a changing viewpoint. The distance between the two viewpoints is the baseline.
+
+For stars, the distance between your eyes is much too small. Earth’s orbit around the Sun was the largest baseline available to Herschel. The radius of Earth’s orbit is about 93 million miles. When Herschel viewed stars six months apart, it was like seeing them with eyes separated by 186 million miles.
+
+[Image description: The green and peach sight lines from opposite sides of Earth’s orbit cross at the same nearby star. Extended farther, they point to different places among distant stars.]
+
+Observe a nearby star against much more distant ones. Six months later look again. After a full year the shift caused by Earth’s orbit repeats. That repetition helps separate parallax from steady proper motion.
+
+To improve his chances to detect the slight shift, Herschel looked for pairs of stars that were close together. He hoped one star in a pair would be nearby and the other far beyond it. The nearer star should show the larger annual shift. But many pairs slowly changed their angle in quite a different way. Their motion continued over years instead of repeating each year.
+
+[Image description: A still from a NASA illustration traces the paths of Alpha Centauri A and B around their shared center of mass.]
+
+Herschel had found evidence of true binary stars. The members of each pair orbit a shared center of mass. They are nearly the same distance from us, so their annual shifts are nearly equal. What spoiled the distance experiment gave him evidence that gravity operates among the stars too.
+
+Friedrich Wilhelm Bessel was born in 1784. At fourteen he left school for a commercial apprenticeship. But he continued to study languages, mathematics, navigation, and astronomy. He used old observations to calculate the orbit of Halley’s Comet. His skill brought him to the attention of astronomers. He eventually directed the observatory at Königsberg.
+
+Bessel chose a faint double star in Cygnus the Swan. Its name was 61 Cygni. Why choose it over a brilliant star? Its unusually large proper motion suggested it might be close. Brightness by itself could be misleading.
+
+[Image description: The same field in Cygnus appears twice. White lines on the right trace the Northern Cross. The pattern locates the constellation, not 61 Cygni itself.]
+
+Bessel’s instrument was a heliometer of Joseph von Fraunhofer’s design. Its objective was split into two halves. Each half made its own image. By sliding the halves past each other, Bessel could line up a star in one image with a reference star in the other. A fine scale measured the adjustment.
+
+[Image description: Each half of the lens produces a copy of a pair of stars. As the copies slide apart, one point from each copy lines up. The instrument measures how far the lens halves moved.]
+
+In 1838 Bessel published a convincing stellar parallax. The angle was only about 0.31 arcsecond. One arcsecond is 1/3,600 of a degree. The quoted parallax angle uses the radius of Earth’s orbit. It is half the largest apparent swing between opposite viewpoints.
+
+His result put 61 Cygni a little over ten light-years away. Light travels about 186,000 miles each second. A light-year is the distance it travels in one year, nearly six trillion miles. The modern value for the distance to 61 Cygni is 11.4 light-years. The light reaching us tonight left those stars more than eleven years ago.
+
+Compare two stars with different parallaxes. The nearer one appears to shift more, just as your thumb did. If one star has twice the annual parallax of another, it is half as far away.
+
+Other stars are closer. The nearest of all is our Sun. Beyond the Sun, the closest known star is Proxima Centauri, about 4.2 light-years away. It belongs to a system of three stars in the constellation Centaurus. Its two companions are Alpha Centauri A and B.
+
+[Image description: The two brilliant points are Alpha Centauri on the left and Beta Centauri on the right. A tiny circle below them marks the direction of faint Proxima Centauri.]
+
+The bright point we call Alpha Centauri combines the light of A and B in this picture. The other bright star, Beta Centauri, is far beyond them. Proxima is too faint for the unaided eye. Being nearest does not make it brightest.
+
+Barnard’s Star lies about six light-years away. It has the largest known proper motion of any star beyond the Sun. Sirius is about 8.6 light-years away. Procyon, at about 11.4 light-years, is almost as far away as 61 Cygni.
+
+When Copernicus described a moving Earth, his readers faced a puzzle. If our viewpoint changes as we travel around the Sun, why don’t the stars shift? Copernicus argued that the stars must be enormously far away. Nearly three centuries later, astronomers finally measured how small the shift really was.
+
+Discover (answers to Explore)
+
+1. Johannes Kepler and Galileo Galilei are the two examples in this chapter.
+2. Edmond Halley, for his measurements of southern stars.
+3. Annual parallax gives astronomers a way to measure the distance to nearby stars.
+
+Questions
+
+1. Who wrote about standing on the shoulders of giants?
+   A. Tycho Brahe
+   B. Johannes Kepler
+   C. Galileo Galilei
+   D. Isaac Newton
+
+2. True or false? Tycho owed his accurate observations to a telescope made for him by Kepler.
+
+3. Which planet’s orbit challenged Kepler with an eight-arcminute discrepancy?
+   A. Mars
+   B. Venus
+
+4. True or false? Kepler’s first law describes the shape of a planet’s orbit.
+
+5. Who studied motion by rolling balls down inclined ramps?
+   A. Kepler
+   B. Galileo
+   C. Halley
+   D. Herschel
+
+6. True or false? With both masses unchanged, doubling their separation reduces their gravitational attraction to one-quarter.
+
+7. Who discussed gravity with Edmond Halley and Robert Hooke in 1684?
+   A. Robert Boyle
+   B. Christopher Wren
+
+8. Why did Halley travel to Saint Helena?
+   A. To search for a site for a future observatory
+   B. To measure positions of southern stars
+
+9. Whose expedition is remembered in the English names of two galaxies in the southern sky?
+   A. Christopher Columbus
+   B. Erik the Red
+   C. Henry the Navigator
+   D. Ferdinand Magellan
+
+10. Halley compared observations from 1531, 1607 and 1682 to see whether three reported _____ were one returning visitor.
+
+11. True or false? Polaris was the star in this chapter that Halley found had shifted roughly a full Moon’s width since ancient times.
+
+12. Who published the convincing 1838 parallax measurement of 61 Cygni?
+   A. Friedrich Bessel
+   B. Joseph von Fraunhofer
+   C. William Herschel
+   D. Edmond Halley
+
+13. The nearest known star beyond the Sun is Proxima _____.
+
+Explore More
+
+Research the life of Edmond Halley and write a two-page report that summarizes his main astronomical achievements.
+
+What did Tycho Brahe do that helped Johannes Kepler? What did Johannes Kepler do that helped Isaac Newton? What did Edmond Halley do to help Isaac Newton publish Principia Mathematica? What did Joseph von Fraunhofer do that helped Friedrich Bessel measure the parallax of 61 Cygni?
+
+How does the mass of an object differ from its weight? What is inertia? How do astronauts on the International Space Station “weigh” themselves?
+
+Read about Galileo’s experiments with motion on Earth. How did he manage to time events when he did not have an accurate clock? How did he reduce friction as balls rolled down his ramp? Did he drop two balls of different sizes from the Leaning Tower of Pisa? What did Galileo notice about the timing of small pendulum swings? Who used that principle to make the first pendulum clock?

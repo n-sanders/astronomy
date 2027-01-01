@@ -1,0 +1,364 @@
+{
+  "chapter": 10,
+  "title": "Chapter 10 - Deep Sky Wonders",
+  "placement": "Slots follow the order of image descriptions in the reading edition.",
+  "images": [
+    {
+      "slot": 1,
+      "file": "images/Chapter_10_Telescope.png",
+      "title": "The spyglass",
+      "description": "The narrow eyepiece and large front lens lie along the same straight tube.",
+      "width": 1536,
+      "height": 1024,
+      "sources": [
+        {
+          "credit": "AI illustration reused from Chapter 1"
+        }
+      ],
+      "chunkId": "deep-sky-01"
+    },
+    {
+      "slot": 2,
+      "file": "images/Chapter_10_Pointers.png",
+      "title": "Using the Pointers",
+      "description": "The Big Dipper is at left. From Merak follow the outer edge of its bowl through Dubhe. The dashed line continues toward Polaris at the tip of the Little Dipper’s handle.",
+      "width": 1480,
+      "height": 886,
+      "sources": [
+        {
+          "credit": "Original teaching diagram, not to scale"
+        }
+      ],
+      "chunkId": "deep-sky-01"
+    },
+    {
+      "slot": 3,
+      "file": "images/Chapter_10_Mizar.png",
+      "title": "A closer look at the bend",
+      "description": "The pair near the upper right of the photograph is enlarged in the sketch. Mizar itself splits in two. Alcor is farther away, with a dim star off to one side.",
+      "width": 1540,
+      "height": 670,
+      "sources": [
+        {
+          "credit": "Deep Sky Wonders, p. 119 (supplied PDF)"
+        },
+        {
+          "credit": "Original schematic based on the book’s inset"
+        }
+      ],
+      "chunkId": "deep-sky-02"
+    },
+    {
+      "slot": 4,
+      "file": "images/Chapter_10_Angles.png",
+      "title": "One scale for three angles",
+      "description": "The Moon’s apparent width is about 30 arcminutes. Mizar and Alcor are about 12 arcminutes apart. At the same scale the 14-arcsecond separation within Mizar is a tiny sliver.",
+      "width": 1400,
+      "height": 540,
+      "sources": [
+        {
+          "credit": "Original teaching diagram, not to scale"
+        }
+      ],
+      "chunkId": "deep-sky-02"
+    },
+    {
+      "slot": 5,
+      "file": "images/Chapter_10_Magnitude.png",
+      "title": "The scale runs backward",
+      "description": "A magnitude 1 star delivers 100 times as much light as a magnitude 6 star. Each step toward a smaller magnitude number multiplies the light by about 2.512.",
+      "width": 1400,
+      "height": 616,
+      "sources": [
+        {
+          "credit": "Original teaching diagram, not to scale"
+        }
+      ],
+      "chunkId": "deep-sky-04"
+    },
+    {
+      "slot": 6,
+      "file": "images/Chapter_10_Pleiades.png",
+      "title": "The Seven Sisters",
+      "description": "Several bright stars in the Pleiades shine through faint wisps of reflected light. Look between them for many fainter stars.",
+      "width": 767,
+      "height": 577,
+      "sources": [
+        {
+          "credit": "Chapter 8, p. 98 (supplied PDF)"
+        }
+      ],
+      "chunkId": "deep-sky-06"
+    },
+    {
+      "slot": 7,
+      "file": "images/Chapter_10_Merope.jpg",
+      "title": "A close look at reflected light",
+      "description": "Light from Merope enters from the top of this Hubble image. It illuminates wisps of dust near one star in the Pleiades.",
+      "width": 1514,
+      "height": 1700,
+      "sources": [
+        {
+          "credit": "NASA / Hubble Heritage Team (STScI/AURA), G. Herbig and T. Simon",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-45/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2023/04/interstellar_cloud_in_pleiades-jpg.webp"
+        }
+      ],
+      "chunkId": "deep-sky-06"
+    },
+    {
+      "slot": 8,
+      "file": "images/Chapter_10_Beehive.png",
+      "title": "M44 in Cancer",
+      "description": "Bright stars are scattered loosely across the Beehive Cluster. The wide field shows much more space between them than in a globular cluster.",
+      "width": 545,
+      "height": 513,
+      "sources": [
+        {
+          "credit": "Deep Sky Wonders, p. 122 (supplied PDF)"
+        }
+      ],
+      "chunkId": "deep-sky-07"
+    },
+    {
+      "slot": 9,
+      "file": "images/Chapter_10_Hercules.png",
+      "title": "The Hercules cluster",
+      "description": "M13 forms a round glow with a bright center and scattered outer stars.",
+      "width": 546,
+      "height": 430,
+      "sources": [
+        {
+          "credit": "Deep Sky Wonders, p. 123 (supplied PDF)"
+        }
+      ],
+      "chunkId": "deep-sky-08"
+    },
+    {
+      "slot": 10,
+      "file": "images/Chapter_10_M13.jpg",
+      "title": "Inside the glow",
+      "description": "Hubble resolves a crowded field of pale blue, orange and white stars in M13. Many more stars overlap along our line of sight near the center.",
+      "width": 1024,
+      "height": 1024,
+      "sources": [
+        {
+          "credit": "NASA, ESA, Hubble Heritage Team (STScI/AURA), C. Bailyn, W. Lewin, A. Sarajedini and W. van Altena",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-13/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/globular-clusters/Hubble_M13_2010_potw1011a.jpg?w=1024&h=1024&fit=clip"
+        }
+      ],
+      "chunkId": "deep-sky-08"
+    },
+    {
+      "slot": 11,
+      "file": "images/Chapter_10_Coalsack.png",
+      "title": "The southern Coalsack",
+      "description": "A dark, irregular patch interrupts a rich stretch of the southern Milky Way. Dust blocks the light of stars farther away.",
+      "width": 381,
+      "height": 580,
+      "sources": [
+        {
+          "credit": "Deep Sky Wonders, p. 123 (supplied PDF)"
+        }
+      ],
+      "chunkId": "deep-sky-09"
+    },
+    {
+      "slot": 12,
+      "file": "images/Chapter_10_Sombrero.jpg",
+      "title": "Dust seen from outside",
+      "description": "A dark band cuts across the bright bulge of M104, the Sombrero Galaxy. Its disk appears nearly edge-on.",
+      "width": 1700,
+      "height": 944,
+      "sources": [
+        {
+          "credit": "NASA and the Hubble Heritage Team (STScI/AURA)",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-104/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2023/04/sombrero-galaxy-hubble-jpg.webp"
+        }
+      ],
+      "chunkId": "deep-sky-09"
+    },
+    {
+      "slot": 13,
+      "file": "images/Chapter_10_Shapley.png",
+      "title": "Mapping the halo",
+      "description": "In this invented side view, clusters surround the center of the galaxy above and below its disk. The Sun lies off to the right. The clusters are not centered on the Sun.",
+      "width": 1400,
+      "height": 700,
+      "sources": [
+        {
+          "credit": "Original teaching diagram, not to scale"
+        }
+      ],
+      "chunkId": "deep-sky-10"
+    },
+    {
+      "slot": 14,
+      "file": "images/Chapter_10_Andromeda.png",
+      "title": "The tilted disk of M31",
+      "description": "The bright center of the Andromeda Galaxy lies inside a long oval crossed by curving dark dust lanes.",
+      "width": 546,
+      "height": 392,
+      "sources": [
+        {
+          "credit": "Deep Sky Wonders, p. 124 (supplied PDF)"
+        }
+      ],
+      "chunkId": "deep-sky-11"
+    },
+    {
+      "slot": 15,
+      "file": "images/Chapter_10_M31.jpg",
+      "title": "Part of Andromeda in detail",
+      "description": "A Hubble panorama stretches from the bright inner region of Andromeda toward blue star-forming regions in the disk.",
+      "width": 1700,
+      "height": 543,
+      "sources": [
+        {
+          "credit": "NASA, ESA, B. F. Williams, Z. Chen, L. C. Johnson and J. DePasquale (STScI)",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2023/04/hs-2015-02-a-hires_jpg-jpg.webp"
+        }
+      ],
+      "chunkId": "deep-sky-11"
+    },
+    {
+      "slot": 16,
+      "file": "images/Chapter_10_M33.png",
+      "title": "The Triangulum Galaxy",
+      "description": "In this ultraviolet view, scattered bright knots outline the loose spiral pattern of M33. Its disk faces us more directly than Andromeda’s.",
+      "width": 547,
+      "height": 550,
+      "sources": [
+        {
+          "credit": "Deep Sky Wonders, p. 125 (supplied PDF)"
+        }
+      ],
+      "chunkId": "deep-sky-11"
+    },
+    {
+      "slot": 17,
+      "file": "images/Chapter_10_Deep_Field.jpg",
+      "title": "Beyond our neighborhood",
+      "description": "Hubble’s deep field shows an extraordinary number of tiny ellipses, disks and irregular patches. Most are distant galaxies.",
+      "width": 1200,
+      "height": 1096,
+      "sources": [
+        {
+          "credit": "NASA, ESA, H. Teplitz, M. Rafelski, A. Koekemoer, R. Windhorst and Z. Levay",
+          "url": "https://science.nasa.gov/image-detail/hubble-ultra-deep-field/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2023/04/hubble-ultra-deep-field-jpg.webp"
+        }
+      ],
+      "chunkId": "deep-sky-12"
+    },
+    {
+      "slot": 18,
+      "file": "images/Chapter_10_Sketch.png",
+      "title": "Messier draws Orion",
+      "description": "Messier drew a bright, uneven patch within a circular field, recording the positions of stars around the Orion Nebula.",
+      "width": 349,
+      "height": 343,
+      "sources": [
+        {
+          "credit": "Deep Sky Wonders, p. 127 (supplied PDF)"
+        }
+      ],
+      "chunkId": "deep-sky-13"
+    },
+    {
+      "slot": 19,
+      "file": "images/Chapter_10_Orion1883.png",
+      "title": "An early photograph",
+      "description": "An 1883 exposure of Orion brings out faint outer wisps but merges much of the bright central region into white.",
+      "width": 410,
+      "height": 376,
+      "sources": [
+        {
+          "credit": "Deep Sky Wonders, p. 127 (supplied PDF)"
+        }
+      ],
+      "chunkId": "deep-sky-13"
+    },
+    {
+      "slot": 20,
+      "file": "images/Chapter_10_Full_Disk_Orion.jpg",
+      "title": "A stellar nursery",
+      "description": "In Hubble’s mosaic of M42, bright young stars shine in a luminous cavity bordered by dark dust and curving clouds of gas.",
+      "width": 1280,
+      "height": 1280,
+      "sources": [
+        {
+          "credit": "NASA, ESA, M. Robberto and Hubble Orion Treasury Project Team",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-42/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2023/04/orion-nebula-xlarge_web-jpg.webp"
+        }
+      ],
+      "chunkId": "deep-sky-13"
+    },
+    {
+      "slot": 21,
+      "file": "images/Chapter_10_Ring.jpg",
+      "title": "M57 in Lyra",
+      "description": "An orange oval surrounds a blue interior. A tiny hot central star lights up the expanding gas of the Ring Nebula.",
+      "width": 1700,
+      "height": 1700,
+      "sources": [
+        {
+          "credit": "NASA, ESA and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-57/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2023/04/ring-nebula-full_jpg-jpg.webp"
+        }
+      ],
+      "chunkId": "deep-sky-14"
+    },
+    {
+      "slot": 22,
+      "file": "images/Chapter_10_Dumbbell.jpg",
+      "title": "Inside the Dumbbell",
+      "description": "This close-up shows a small part of M27. Dark knots stand out against luminous gas. The full two-lobed outline lies outside the frame.",
+      "width": 1262,
+      "height": 750,
+      "sources": [
+        {
+          "credit": "NASA/ESA and the Hubble Heritage Team (STScI/AURA)",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-27/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2023/04/opo0306a-jpg.webp"
+        }
+      ],
+      "chunkId": "deep-sky-14"
+    },
+    {
+      "slot": 23,
+      "file": "images/Chapter_10_Crab.png",
+      "title": "The Crab in grayscale",
+      "description": "The book’s view of M1 shows a tangle of pale filaments across a diffuse glow.",
+      "width": 544,
+      "height": 531,
+      "sources": [
+        {
+          "credit": "Deep Sky Wonders, p. 128 (supplied PDF)"
+        }
+      ],
+      "chunkId": "deep-sky-15"
+    },
+    {
+      "slot": 24,
+      "file": "images/Chapter_10_Crab_Color.jpg",
+      "title": "The remains of an exploded star",
+      "description": "Hubble’s color image separates the branching orange filaments of the Crab from the blue glow powered by a rapidly spinning neutron star.",
+      "width": 1700,
+      "height": 1700,
+      "sources": [
+        {
+          "credit": "NASA, ESA, J. Hester and A. Loll (ASU)",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2023/04/crab-nebula-mosaic-jpg.webp"
+        }
+      ],
+      "chunkId": "deep-sky-15"
+    }
+  ]
+}

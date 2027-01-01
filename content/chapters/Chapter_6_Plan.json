@@ -1,0 +1,807 @@
+{
+  "title": "Chapter 6 - Jovian Planets",
+  "source": "Chapter_6_Ice_Giants_Reading_Edition.txt",
+  "sourceSHA256": "55a88e29178e5fb99725fde7a17a3e0d591f69d6a1b78db697471fd89c2efcb5",
+  "chunks": [
+    {
+      "id": "jovian-01",
+      "title": "Four giants beyond Mars",
+      "keyIdeas": [
+        "Group the four Jovian planets by shared features.",
+        "Distinguish gas giants from ice giants by their interiors.",
+        "Explain why an ancient list of wandering lights differs from a modern planet list."
+      ],
+      "content": [
+        {
+          "file": "Chapter_6_Telescope.png",
+          "caption": "The narrow eyepiece and large front lens lie along the same straight tube.",
+          "credit": "AI illustration reused from Chapter 1"
+        },
+        {
+          "text": "Explore"
+        },
+        {
+          "text": "1. Who was the musician who discovered a planet?\n2. Why is Neptune called a pen-and-paper planet?\n3. Which planet shares its name with the Roman god of the sea?"
+        },
+        {
+          "text": "The four planets beyond Mars are sometimes called the Jovian planets. The word “Jovian” is from Jove, another name for Jupiter. In order from the Sun they are Jupiter, Saturn, Uranus and Neptune. All four are enormous compared with Earth. They spin quickly and have deep atmospheres rich in hydrogen and helium."
+        },
+        {
+          "text": "You may have heard all four called gas giants. They certainly look like a family from the outside. But hydrogen and helium make up most of Jupiter and Saturn. In Uranus and Neptune a much larger share of the mass is in heavier materials, including water, ammonia and methane. Astronomers call these substances ices because they can freeze in the cold outer solar system. Deep inside a planet they can be hot and under enormous pressure. That is why the name ice giant can be misleading if you picture a giant snowball."
+        },
+        {
+          "file": "Chapter_6_Full_Disk_Uranus.png",
+          "caption": "Webb sees bright, nested rings around Uranus. Infrared light is shown in visible colors, bringing out a bright polar cap.",
+          "credit": "NASA, ESA, CSA, STScI / Joseph DePasquale",
+          "source": "https://science.nasa.gov/asset/webb/uranus-nircam-image/"
+        },
+        {
+          "text": "Ancient observers counted seven lights that wandered among the stars. They included the Sun and Moon along with Mercury, Venus, Mars, Jupiter and Saturn. Earth was their observing place. Even after astronomers came to count Earth as a planet, Saturn marked the outer edge of the known planetary family. For someone used to that familiar list, imagining another world might have felt as odd as adding an eighth day to the week."
+        }
+      ]
+    },
+    {
+      "id": "jovian-02",
+      "title": "Music by day, astronomy by night",
+      "keyIdeas": [
+        "Describe how music supported William Herschel while he pursued astronomy.",
+        "Explain how access to a rented instrument led to telescope making."
+      ],
+      "content": [
+        {
+          "text": "Amateurs have a long history of making important discoveries in science. In astronomy, one of the greatest amateurs was William Herschel. Born in Hanover in 1738, Herschel moved to England as a young musician. He earned a living by teaching music. In Bath he played the organ at the Octagon Chapel and directed concerts. His sister Caroline joined him there and became an accomplished singer."
+        },
+        {
+          "text": "William read about the dazzling clouds of Venus, the red surface of Mars, the four large moons of Jupiter and the mysterious rings of Saturn. He longed to see them for himself. He checked the price of a telescope. One powerful enough to reveal planetary detail was far more than he could afford. He rented a small reflecting telescope."
+        },
+        {
+          "text": "One story about his enthusiasm tells how he fitted observations into the interval of a concert. While the audience waited, William hurried home. Still dressed in his conductor’s clothes, he would peer into the telescope set up in his garden. After a few minutes, he would hurry back to finish the concert."
+        },
+        {
+          "text": "Eventually he had to return the instrument. His goal was to have a telescope of his own. He wanted a bigger and better one than the instrument he had rented. He could not afford to buy one, but maybe he could make one."
+        },
+        {
+          "file": "Chapter_6_Reflector.png",
+          "caption": "The long tube tilts on a wooden stand. An observer looks in from the side near the upper end of this reflector.",
+          "credit": "Jovian Planets, p. 67 (supplied PDF)"
+        }
+      ]
+    },
+    {
+      "id": "jovian-03",
+      "title": "A mirror that collects light",
+      "keyIdeas": [
+        "Describe the light path in a Newtonian reflector.",
+        "Explain why the shape and finish of the mirror both matter.",
+        "Distinguish aperture from magnification."
+      ],
+      "content": [
+        {
+          "text": "Isaac Newton had built a working reflecting telescope more than a century earlier. A curved metal mirror collected light and brought it to a focus to form an image. In Newton’s design a small flat mirror tilted near the open end of the tube turns the converging light sideways. The observer looks through an eyepiece there."
+        },
+        {
+          "file": "Chapter_6_Newton.png",
+          "caption": "An early drawing shows Newton’s short reflecting telescope on a ball-shaped pivot with its parts sketched below.",
+          "credit": "Jovian Planets, p. 68 (supplied PDF)"
+        },
+        {
+          "text": "Herschel made mirrors from speculum metal, an alloy of copper and tin. A fine polish made the surface shine, but the metal tarnished. In addition to the extra labor, polishing the mirror had to be done carefully. Otherwise, the polishing changed the shape of the mirror and spoiled its ability to form a sharp image. William Herschel did not mind the extra effort if it meant he could have a telescope of his own."
+        },
+        {
+          "text": "The first telescope he built was better than none at all, but not as good as he had hoped. So he made another, and another. Each attempt taught him more about grinding just the right curve."
+        },
+        {
+          "text": "When an astronomer describes a telescope as a six-inch reflector, the six inches measure the diameter of the main mirror. This is its aperture. A wider mirror gathers more light. To change the magnification, William could put a different eyepiece in the same instrument. That simple change was to help him discover a planet."
+        }
+      ]
+    },
+    {
+      "id": "jovian-04",
+      "title": "The star that grew",
+      "keyIdeas": [
+        "Explain why a planet can look like a disk while nearby stars remain points.",
+        "Combine motion and orbit evidence to distinguish a planet from a comet.",
+        "Explain why more than one observation was needed."
+      ],
+      "content": [
+        {
+          "text": "William wanted to survey the stars. He was especially interested in pairs that appeared very close together. He pointed his telescope to the sky and let the rotation of the Earth bring new stars into view. As the stars drifted across his eyepiece, he examined each one. Some were very bright. Others were extremely dim. They came in pairs, triplets, and in sprays of stars clustered together. Caroline became a skilled observing partner, recording observations and helping organize the results."
+        },
+        {
+          "text": "On March 13, 1781, in Bath, William noticed a curious object near the border of Taurus and Gemini. He used a more powerful eyepiece. Instead of a star-like point of light, it showed a fuzzy disk. As he increased the power, the disk grew more obvious. The nearby stars stayed tiny. Had he found a comet?"
+        },
+        {
+          "file": "Chapter_6_Motion.png",
+          "caption": "The white stars keep their pattern. The turquoise point moves left between observations. Color and displacement are exaggerated for comparison.",
+          "credit": "Original teaching diagram • schematic"
+        },
+        {
+          "text": "When he checked again a few nights later, the object had moved among the stars. That was a strong clue that it belonged to our solar system. But both comets and planets move. Herschel reported the object as a possible comet."
+        },
+        {
+          "text": "Other observers followed it. Month by month, the positions began to trace out a nearly circular orbit far beyond Saturn. The object showed a distinct disk without a comet’s usual fuzzy surroundings. Taken together, the evidence convinced astronomers that William had found a new planet."
+        }
+      ]
+    },
+    {
+      "id": "jovian-05",
+      "title": "A name and a new career",
+      "keyIdeas": [
+        "Connect the name Uranus to Jupiter and Saturn in mythology.",
+        "Describe how royal support changed William’s work.",
+        "Describe Caroline Herschel’s independent contributions."
+      ],
+      "content": [
+        {
+          "text": "What about a name? Herschel proposed Georgium Sidus, or George’s Star, in honor of King George III. Few people outside of England thought that was a good idea. Johann Bode, a German astronomer, suggested the name Uranus. Once again, Greek mythology supplied the name. Going outward, Zeus (Jupiter) was the son of Kronos (Saturn) and Kronos was the son of Uranus. The name Uranus gradually won out."
+        },
+        {
+          "text": "In 1782 the king gave William a paid position as his astronomer. William could give up his musical duties and devote his nights to the sky. He built ever larger instruments. He built one with a mirror 48 inches across. The tube and mounting towered over his house."
+        },
+        {
+          "text": "Caroline helped prepare observations for publication and searched the sky with a telescope of her own. She made discoveries of her own including eight comets. She also corrected and indexed star observations so that other astronomers could find them again. She received a salary for her astronomical work, an unusual distinction for a woman at that time."
+        },
+        {
+          "text": "William died in 1822 at the age of 83. His son John Herschel became a great astronomer and scientist, too. Caroline returned to Hanover and continued working on astronomical catalogs. She lived to be 97."
+        }
+      ]
+    },
+    {
+      "id": "jovian-06",
+      "title": "A planet on its side",
+      "keyIdeas": [
+        "Relate the orientation of moons and rings to Uranus’s equator.",
+        "Use the tilt and orbital period to explain decades of polar daylight.",
+        "Distinguish a change in viewing angle from a change in the rings."
+      ],
+      "content": [
+        {
+          "text": "William kept coming back to his new planet. In 1787 he noted two satellites circling it. They circled Uranus in a curious direction. Imagine looking down on the flat sheet on which the planets travel around the Sun. Instead of keeping close to that sheet, the moons go well above and below it."
+        },
+        {
+          "file": "Chapter_6_Rings.png",
+          "caption": "A ring appears as a steep oval around Uranus. Bright points nearby are moons.",
+          "credit": "Jovian Planets, p. 69 (supplied PDF)"
+        },
+        {
+          "text": "The major moons and narrow rings go around close to Uranus’s equatorial plane. Its spin axis is tipped about 98 degrees from a line perpendicular to its orbit. Uranus spins almost on its side. A tremendous collision early in its history is one possible explanation."
+        },
+        {
+          "text": "Imagine being at the north pole of Uranus and above the clouds. The Sun would be nearly directly overhead on the first day of summer. As the weeks and months pass, it would neither rise nor set, but would instead spiral around and around going ever closer to the horizon. Finally, it would disappear below the horizon. A trip around the Sun takes 84 Earth years. Each pole spends about half that time in daylight and the other half in darkness. That makes a polar night about 42 Earth years long!"
+        },
+        {
+          "file": "Chapter_6_Seasons.png",
+          "caption": "From 2001 at left to 2007 at right the apparent oval of the rings narrows to a line as Uranus approaches equinox.",
+          "credit": "Jovian Planets, p. 71 (supplied PDF)"
+        },
+        {
+          "text": "Think back to Saturn. As we move into the plane of a set of rings, the wide oval narrows almost to a line. Here you can watch that happen to the rings of Uranus."
+        }
+      ]
+    },
+    {
+      "id": "jovian-07",
+      "title": "Literary moons and a passing visitor",
+      "keyIdeas": [
+        "Explain how a moon’s motion can reveal the mass of its planet.",
+        "Distinguish Uranus’s visible clouds from a solid surface.",
+        "Explain why different parts of the atmosphere can give different rotation times."
+      ],
+      "content": [
+        {
+          "text": "The two moons William discovered were later named Titania and Oberon after the fairy queen and king in Shakespeare’s A Midsummer Night’s Dream. In 1851, William Lassell, another English astronomer, discovered two more moons. They became Ariel and Umbriel. John Herschel suggested names drawn from Shakespeare and the poet Alexander Pope. The fifth major moon, named Miranda, was discovered in 1948. Titania, in keeping with its name, is the largest."
+        },
+        {
+          "file": "Chapter_6_Moons.png",
+          "caption": "From left to right are Umbriel, Titania, Ariel, Oberon and Miranda. The portraits are enlarged to similar widths for comparing surface features, not sizes.",
+          "credit": "Jovian Planets, p. 72 (supplied PDF)"
+        },
+        {
+          "text": "Remember how Titan helped us weigh Saturn? The same method works here. Measure the size of a moon’s orbit and time one trip around it. Uranus turns out to have about 14½ times the mass of Earth."
+        },
+        {
+          "file": "Chapter_6_Miranda.png",
+          "caption": "Parallel ridges cross Miranda’s bright face. Deep grooves interrupt the curve of the horizon.",
+          "credit": "Jovian Planets, p. 73 (supplied PDF)"
+        },
+        {
+          "text": "Miranda is the smallest of the five major moons. We had no idea how complicated its surface was until Voyager 2 flew by in January 1986. The spacecraft passed about 50,000 miles above Uranus’s cloud tops."
+        },
+        {
+          "file": "Chapter_6_Voyager_Uranus.png",
+          "caption": "Uranus looks nearly featureless in this view. Other wavelengths reveal far more detail in the clouds.",
+          "credit": "Jovian Planets, p. 70 (supplied PDF)"
+        },
+        {
+          "text": "The planet itself looked surprisingly smooth. Methane in its atmosphere absorbs red light, helping give Uranus a blue-green appearance. High in the atmosphere temperatures can fall below −350°F. There is no solid surface to stand on. Clouds at different latitudes blow at different speeds, so timing one cloud won’t necessarily give the planet’s rotation period. A commonly used estimate is about 17 hours."
+        }
+      ]
+    },
+    {
+      "id": "jovian-08",
+      "title": "A planet misses its appointment",
+      "keyIdeas": [
+        "Explain how an old star chart can extend the record of an orbit.",
+        "Distinguish a persistent prediction error from one mistaken observation.",
+        "Describe how an unseen planet can affect a visible one."
+      ],
+      "content": [
+        {
+          "text": "After William Herschel found Uranus, astronomers searched older star charts thinking the planet might have been seen before. They found several old observations. Earlier observers had marked Uranus down as a star. One mark on a single night gave them little reason to suspect anything unusual."
+        },
+        {
+          "text": "Now those marks were precious. Astronomers could follow Uranus back along its path to years before Herschel was born. They could also try a test. Could one orbit explain both the old positions and the new ones?"
+        },
+        {
+          "text": "In 1821 the French astronomer Alexis Bouvard published tables predicting where Uranus would appear. The old and new measurements refused to fit together perfectly. Even after astronomers allowed for the pulls of Jupiter and Saturn, differences persisted."
+        },
+        {
+          "file": "Chapter_6_Prediction.png",
+          "caption": "The two rows line up at first. Later the observed points fall farther to the right of their predictions. This invented example shows how a pattern can emerge from small errors.",
+          "credit": "Original teaching diagram • schematic"
+        },
+        {
+          "text": "Imagine keeping a record of a clock that seems a little fast. One reading could be a mistake. If it gains another minute every day, you have a pattern to explain. Could a planet beyond Uranus be tugging it a little ahead of or behind its predicted position?"
+        }
+      ]
+    },
+    {
+      "id": "jovian-09",
+      "title": "Working backward from gravity",
+      "keyIdeas": [
+        "Distinguish predicting an orbit from inferring an unknown cause.",
+        "Explain why Adams needed simplifying assumptions.",
+        "Describe how a prediction can guide a telescope search."
+      ],
+      "content": [
+        {
+          "text": "Usually an astronomer starts with the positions and masses of planets and works out their pulls on one another. This time the pull was the clue. Where was the planet doing the pulling? How much mass did it have? How fast was it moving? Calculating its location would be a real challenge."
+        },
+        {
+          "text": "In 1841 John Couch Adams, a student at Cambridge University in England, made a note to try the problem after graduation. He had grown up on a farm in Cornwall. In 1843 he finished first in the university’s mathematics examinations, earning the title Senior Wrangler."
+        },
+        {
+          "text": "To begin, Adams tried a circular orbit at roughly twice the distance of Uranus from the Sun. That gave him fewer unknowns to juggle. He could try a position for the planet, calculate how its gravity would change the motion of Uranus and compare the result with the observations. All this had to be done by hand."
+        },
+        {
+          "text": "By 1845 Adams had a direction in which to look. He shared his results with James Challis at Cambridge and left a written prediction for George Airy, the Astronomer Royal. Airy wrote back with a technical question. Adams did not reply. No immediate discovery followed."
+        }
+      ]
+    },
+    {
+      "id": "jovian-10",
+      "title": "A race between observatories",
+      "keyIdeas": [
+        "Explain why independent predictions were encouraging.",
+        "Describe how a star chart helped the Berlin observers.",
+        "Distinguish recording a point of light from recognizing a new planet."
+      ],
+      "content": [
+        {
+          "text": "Meanwhile, in France, Urbain Le Verrier was working independently on the same puzzle. In 1846 he published a prediction. When Airy saw how closely the two astronomers agreed about where to look, he urged Challis to search."
+        },
+        {
+          "text": "Challis began recording the positions of faint stars. He planned to compare his lists to see whether one point moved. He actually recorded the planet twice before the discovery was announced, but he had not yet recognized it."
+        },
+        {
+          "text": "Le Verrier sent his prediction to Johann Galle in Berlin. On September 23, 1846, Galle and Heinrich d’Arrest began a search. D’Arrest suggested comparing the telescopic view with a recently prepared star chart. One point of light was missing from the chart. It lay less than a degree from the predicted place. The next night it had changed position against the backdrop of stars."
+        },
+        {
+          "text": "Even Galileo had recorded Neptune more than two centuries earlier. What made the Berlin observation different? The observers knew what they were looking for and checked that it moved. The discovery sparked a dispute over credit. Today we can distinguish the work of the two mathematicians from the observations that confirmed the prediction."
+        }
+      ]
+    },
+    {
+      "id": "jovian-11",
+      "title": "The pen-and-paper planet",
+      "keyIdeas": [
+        "Explain what made Neptune’s discovery a prediction.",
+        "Separate the origin of Neptune’s name from its apparent color.",
+        "Relate distance from the Sun to the length of a year."
+      ],
+      "content": [
+        {
+          "text": "Neptune became known as the pen-and-paper planet. Astronomers had worked out where to point a telescope before they recognized the planet in the sky. Their estimated distance was less accurate. Neptune is about 30 times as far from the Sun as Earth is, well short of twice Uranus’s distance."
+        },
+        {
+          "text": "Neptune takes its name from the Roman god of the sea. The name seems particularly fitting for a blue-green world. You cannot see it with your eyes alone. However, it can be spotted in even a small telescope."
+        },
+        {
+          "file": "Chapter_6_Neptune.png",
+          "caption": "Voyager 2 recorded a dark oval and bright streaks of cloud on Neptune. The oval was called the Great Dark Spot.",
+          "credit": "Jovian Planets, p. 74 (supplied PDF)"
+        },
+        {
+          "text": "Look for the dark oval in the photograph. Voyager 2 saw this enormous storm in 1989. By the time the Hubble Space Telescope looked for it a few years later, it had disappeared. Other dark storms have appeared since."
+        },
+        {
+          "text": "Neptune takes 165 years to orbit the Sun once. From the time of its discovery in 1846 until the time that a space probe, Voyager 2, first flew by it in 1989, the planet had not made a complete orbit of the Sun. Neptune finally returned to its discovery position relative to the Sun in 2011. Think of all the changes in astronomy during that one Neptune year! By 1989 spacecraft had visited all eight planets, including both ice giants."
+        }
+      ]
+    },
+    {
+      "id": "jovian-12",
+      "title": "A moon going the wrong way",
+      "keyIdeas": [
+        "Use Triton’s backward orbit as evidence for capture.",
+        "Describe two kinds of terrain on Triton.",
+        "Explain why a bright feature in infrared can look different in visible light."
+      ],
+      "content": [
+        {
+          "text": "On October 10, 1846, just 17 days after the discovery of Neptune, William Lassell discovered its largest moon. It was named Triton. At about 1,680 miles across, Triton is smaller than Earth’s Moon but large enough for astronomers to follow its motion and estimate Neptune’s mass."
+        },
+        {
+          "file": "Chapter_6_Webb_Neptune.png",
+          "caption": "In Webb’s infrared view, narrow rings surround Neptune below and to the right of the bright spiked point. That point is Triton. The spikes come from the telescope.",
+          "credit": "NASA, ESA, CSA, STScI / Joseph DePasquale and Naomi Rowe-Gurney",
+          "source": "https://science.nasa.gov/asset/webb/neptune-nircam/"
+        },
+        {
+          "text": "Why does Triton shine so brightly in this picture? Webb observes infrared light. Methane in Neptune’s atmosphere absorbs much of the incoming light at these wavelengths. Triton’s icy surface reflects a great deal of it. In ordinary visible light the planet easily outshines its moon."
+        },
+        {
+          "text": "Triton travels around Neptune in the opposite direction to Neptune’s spin. This backward, or retrograde, orbit suggests that Triton once traveled around the Sun independently and was captured by Neptune’s gravity."
+        },
+        {
+          "file": "Chapter_6_Plains.png",
+          "caption": "A relatively smooth plain borders rougher terrain on Triton. Scattered pits interrupt the surface.",
+          "credit": "Jovian Planets, p. 75 (supplied PDF)"
+        },
+        {
+          "file": "Chapter_6_Melon.png",
+          "caption": "Ridges and rounded depressions on Triton give the ground the texture of a melon rind.",
+          "credit": "Jovian Planets, p. 75 (supplied PDF)"
+        },
+        {
+          "text": "Voyager 2 showed us smooth plains, a strange region nicknamed cantaloupe terrain and dark plumes rising above the frozen surface. Even this far from the Sun a moon can be active."
+        }
+      ]
+    },
+    {
+      "id": "jovian-13",
+      "title": "Comparing four journeys",
+      "keyIdeas": [
+        "Read the four planets’ orbital data in a consistent order.",
+        "Distinguish eccentricity from inclination.",
+        "Explain why long years can go with short days."
+      ],
+      "content": [
+        {
+          "text": "Put the four giants side by side. The pictures compare their diameters. If the distances were on the same scale, the page would need to be much wider."
+        },
+        {
+          "file": "Chapter_6_Scale.png",
+          "caption": "The four small inner planets are followed by Jupiter, Saturn, Uranus and Neptune. The row compares sizes. The spaces between worlds are compressed.",
+          "credit": "Jovian Planets, p. 75 (supplied PDF)"
+        },
+        {
+          "text": "Read each row in the same order, from the Sun outward. The figures are rounded. One astronomical unit, or AU, is the average distance from Earth to the Sun."
+        },
+        {
+          "text": "Jupiter  /  Saturn  /  Uranus  /  Neptune\nAverage distance in AU — 5.2  /  9.6  /  19.2  /  30.1\nEccentricity — 0.048  /  0.054  /  0.047  /  0.011\nOrbital inclination in degrees — 1.31  /  2.49  /  0.77  /  1.77\nYear in Earth years — 11.9  /  29.5  /  84  /  165\nRotation in hours — 9.93  /  10.7  /  17.24  /  16.11"
+        },
+        {
+          "text": "Eccentricity tells how far an ellipse departs from a circle. Zero means a perfect circle. Of these four, Neptune has the roundest orbit. Inclination tells how far the orbit tips from the plane of Earth’s orbit. Uranus has the least inclined orbit of the four, even though the planet itself spins almost on its side."
+        },
+        {
+          "file": "Chapter_6_Years.png",
+          "caption": "Each bar starts at the same point. Neptune’s 165-year orbit takes nearly twice as long as Uranus’s 84-year orbit and almost fourteen times as long as Jupiter’s.",
+          "credit": "Original teaching diagram • schematic"
+        },
+        {
+          "text": "The length of the year, or the time to travel around the Sun once, gets longer with distance from the Sun. The outer planet, Neptune, not only has a greater distance to go, but it does so at a slower speed. But a day depends on spin. All four turn faster than Earth. Jupiter finishes a turn in less than ten hours."
+        }
+      ]
+    },
+    {
+      "id": "jovian-14",
+      "title": "Size, weight and reflected light",
+      "keyIdeas": [
+        "Use mass and radius together to explain gravity near the cloud tops.",
+        "Compare average densities with Earth and water.",
+        "Distinguish reflectivity from apparent brightness."
+      ],
+      "content": [
+        {
+          "text": "Keep the same order for the rest of the comparison. For a giant planet we use a reference level in the atmosphere where the pressure is about the same as at sea level on Earth."
+        },
+        {
+          "text": "Jupiter  /  Saturn  /  Uranus  /  Neptune\nEquatorial diameter in miles — 88,846  /  74,898  /  31,763  /  30,775\nDiameter in Earth diameters — 11.2  /  9.45  /  4.01  /  3.88\nAxial tilt in degrees — 3.1  /  26.7  /  97.8  /  28.3\nMass in Earth masses — 318  /  95  /  14.5  /  17.1\nGravity compared with Earth — 2.53  /  1.06  /  0.91  /  1.14\nAverage density in g/cm³ — 1.32  /  0.69  /  1.27  /  1.64"
+        },
+        {
+          "text": "Jupiter has 318 times Earth’s mass. Why is its gravity only about 2½ times as strong near the cloud tops? At that level you are more than eleven Earth radii from its center. Gravity weakens with the square of distance. Divide 318 by 11.2 twice and you get about 2.5."
+        },
+        {
+          "text": "Earth’s average density is about 5.5 grams per cubic centimeter. All four giants are less dense than Earth, but only Saturn is less dense than water. Compare the two ice giants. Neptune packs more mass into a smaller volume than Uranus."
+        },
+        {
+          "text": "Albedo describes how well a world reflects light. In our book the albedo row reads 0.52, 0.47, 0.51 and 0.41. These figures let us compare the four worlds within that table. Different ways of measuring reflected light give different values. A distant world receives less sunlight and we see it from farther away, so even a good reflector can look faint. All four giants have magnetic fields and rings. Saturn’s rings are easily the most conspicuous."
+        }
+      ]
+    }
+  ],
+  "appendix": [
+    "Discover (answers to Explore)",
+    "1. William Herschel, a working musician when he discovered Uranus.\n2. Astronomers calculated where to look before observers recognized Neptune as a planet.\n3. Neptune, named for the Roman god of the sea.",
+    "Questions",
+    "1. All four giant planets have atmospheres rich in _____ and helium.",
+    "2. True or false? William Herschel earned his living as a mathematics professor before discovering Uranus.",
+    "3. How did William obtain a small reflector before building telescopes?\n   A. A friend lent it\n   B. Caroline gave it to him\n   C. He visited a public observatory\n   D. He rented it",
+    "4. What was Herschel surveying when he found Uranus?\n   A. Saturn’s rings\n   B. Stars",
+    "5. Which evidence helped establish that Herschel had found a planet?\n   A. It showed a disk\n   B. Its position changed among the stars\n   C. It followed a nearly circular orbit beyond Saturn\n   D. All three observations",
+    "6. True or false? William wanted to name the planet in honor of George III.",
+    "7. Which is the largest moon of Uranus?\n   A. Ariel\n   B. Miranda\n   C. Oberon\n   D. Titania",
+    "8. Caroline Herschel discovered eight _____.",
+    "9. What title did John Couch Adams earn at Cambridge for finishing first in mathematics?\n   A. Astronomer Royal\n   B. Senior Wrangler\n   C. Chief Wrangler\n   D. Royal Observer",
+    "10. Which assumption simplified Adams’s early calculations?\n   A. The planet had no mass\n   B. Uranus had no moons\n   C. The unseen planet followed a circular orbit\n   D. The planet stood still",
+    "11. True or false? Urbain Le Verrier independently predicted where to look for the planet beyond Uranus.",
+    "12. Who recognized Neptune together in Berlin in 1846?\n   A. Airy and Challis\n   B. Adams and Le Verrier\n   C. Galle and d’Arrest",
+    "13. True or false? By the end of Voyager 2’s Neptune encounter, spacecraft had visited all eight planets.",
+    "14. Of the eight planets, _____ takes the longest to orbit the Sun.",
+    "15. The average density of each giant planet is _____ than Earth’s.\n   A. lower\n   B. higher",
+    "Explore More",
+    "Research the life of John Couch Adams or Urbain Le Verrier and write a two-page report that summarizes his main astronomical achievements.",
+    "Do all four of the Jovian planets have a ring system? Which planet has the most prominent rings? What are the rings made of? What causes gaps between rings?",
+    "William Herschel made his own telescopes. What metal was used to construct the mirror? What dangers did he face when working with molten metal? What role did his sister Caroline Herschel have in his telescope making? How do his telescopes and mountings differ from small, amateur telescopes today?"
+  ],
+  "chapterReview": {
+    "discoverAnswers": [
+      {
+        "number": 1,
+        "text": "William Herschel, a working musician when he discovered Uranus."
+      },
+      {
+        "number": 2,
+        "text": "Astronomers calculated where to look before observers recognized Neptune as a planet."
+      },
+      {
+        "number": 3,
+        "text": "Neptune, named for the Roman god of the sea."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ch6-q1",
+        "number": 1,
+        "prompt": "All four giant planets have atmospheres rich in _____ and helium.",
+        "answer": "hydrogen",
+        "explanation": "Hydrogen and helium are abundant even in the atmospheres of the ice giants.",
+        "relatedChunkId": "jovian-01",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "hydrogen",
+          "hydrogen.",
+          "H",
+          "H2",
+          "H₂"
+        ]
+      },
+      {
+        "id": "ch6-q2",
+        "number": 2,
+        "prompt": "William Herschel earned his living as a mathematics professor before discovering Uranus.",
+        "answer": "False",
+        "explanation": "He worked as a musician and music teacher.",
+        "relatedChunkId": "jovian-02",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch6-q3",
+        "number": 3,
+        "prompt": "How did William obtain a small reflector before building telescopes?",
+        "answer": "D",
+        "explanation": "He rented one and later had to return it.",
+        "relatedChunkId": "jovian-02",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "A friend lent it"
+          },
+          {
+            "key": "B",
+            "label": "Caroline gave it to him"
+          },
+          {
+            "key": "C",
+            "label": "He visited a public observatory"
+          },
+          {
+            "key": "D",
+            "label": "He rented it"
+          }
+        ]
+      },
+      {
+        "id": "ch6-q4",
+        "number": 4,
+        "prompt": "What was Herschel surveying when he found Uranus?",
+        "answer": "B",
+        "explanation": "A search among stars led him to an unexpected disk.",
+        "relatedChunkId": "jovian-04",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Saturn’s rings"
+          },
+          {
+            "key": "B",
+            "label": "Stars"
+          }
+        ]
+      },
+      {
+        "id": "ch6-q5",
+        "number": 5,
+        "prompt": "Which evidence helped establish that Herschel had found a planet?",
+        "answer": "D",
+        "explanation": "The observations fit together. Motion alone could also suggest a comet.",
+        "relatedChunkId": "jovian-04",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "It showed a disk"
+          },
+          {
+            "key": "B",
+            "label": "Its position changed among the stars"
+          },
+          {
+            "key": "C",
+            "label": "It followed a nearly circular orbit beyond Saturn"
+          },
+          {
+            "key": "D",
+            "label": "All three observations"
+          }
+        ]
+      },
+      {
+        "id": "ch6-q6",
+        "number": 6,
+        "prompt": "William wanted to name the planet in honor of George III.",
+        "answer": "True",
+        "explanation": "He proposed George’s Star.",
+        "relatedChunkId": "jovian-05",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch6-q7",
+        "number": 7,
+        "prompt": "Which is the largest moon of Uranus?",
+        "answer": "D",
+        "explanation": "Titania is the largest of the five major moons.",
+        "relatedChunkId": "jovian-07",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Ariel"
+          },
+          {
+            "key": "B",
+            "label": "Miranda"
+          },
+          {
+            "key": "C",
+            "label": "Oberon"
+          },
+          {
+            "key": "D",
+            "label": "Titania"
+          }
+        ]
+      },
+      {
+        "id": "ch6-q8",
+        "number": 8,
+        "prompt": "Caroline Herschel discovered eight _____.",
+        "answer": "comets",
+        "explanation": "She conducted her own searches in addition to helping William.",
+        "relatedChunkId": "jovian-05",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "comets",
+          "comets.",
+          "comet"
+        ]
+      },
+      {
+        "id": "ch6-q9",
+        "number": 9,
+        "prompt": "What title did John Couch Adams earn at Cambridge for finishing first in mathematics?",
+        "answer": "B",
+        "explanation": "The highest-ranked mathematics graduate was Senior Wrangler.",
+        "relatedChunkId": "jovian-09",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Astronomer Royal"
+          },
+          {
+            "key": "B",
+            "label": "Senior Wrangler"
+          },
+          {
+            "key": "C",
+            "label": "Chief Wrangler"
+          },
+          {
+            "key": "D",
+            "label": "Royal Observer"
+          }
+        ]
+      },
+      {
+        "id": "ch6-q10",
+        "number": 10,
+        "prompt": "Which assumption simplified Adams’s early calculations?",
+        "answer": "C",
+        "explanation": "A circular path reduced the number of unknowns.",
+        "relatedChunkId": "jovian-09",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "The planet had no mass"
+          },
+          {
+            "key": "B",
+            "label": "Uranus had no moons"
+          },
+          {
+            "key": "C",
+            "label": "The unseen planet followed a circular orbit"
+          },
+          {
+            "key": "D",
+            "label": "The planet stood still"
+          }
+        ]
+      },
+      {
+        "id": "ch6-q11",
+        "number": 11,
+        "prompt": "Urbain Le Verrier independently predicted where to look for the planet beyond Uranus.",
+        "answer": "True",
+        "explanation": "His published work led to the Berlin search.",
+        "relatedChunkId": "jovian-10",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch6-q12",
+        "number": 12,
+        "prompt": "Who recognized Neptune together in Berlin in 1846?",
+        "answer": "C",
+        "explanation": "Galle and d’Arrest compared the sky with a recent chart.",
+        "relatedChunkId": "jovian-10",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Airy and Challis"
+          },
+          {
+            "key": "B",
+            "label": "Adams and Le Verrier"
+          },
+          {
+            "key": "C",
+            "label": "Galle and d’Arrest"
+          }
+        ]
+      },
+      {
+        "id": "ch6-q13",
+        "number": 13,
+        "prompt": "By the end of Voyager 2’s Neptune encounter, spacecraft had visited all eight planets.",
+        "answer": "True",
+        "explanation": "Neptune was the last of the eight to receive a spacecraft visit.",
+        "relatedChunkId": "jovian-11",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch6-q14",
+        "number": 14,
+        "prompt": "Of the eight planets, _____ takes the longest to orbit the Sun.",
+        "answer": "Neptune",
+        "explanation": "Its year lasts about 165 Earth years.",
+        "relatedChunkId": "jovian-13",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "Neptune",
+          "Neptune."
+        ]
+      },
+      {
+        "id": "ch6-q15",
+        "number": 15,
+        "prompt": "The average density of each giant planet is _____ than Earth’s.",
+        "answer": "A",
+        "explanation": "Even Neptune is much less dense than Earth.",
+        "relatedChunkId": "jovian-14",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "lower"
+          },
+          {
+            "key": "B",
+            "label": "higher"
+          }
+        ]
+      }
+    ],
+    "exploreMore": [
+      {
+        "index": 0,
+        "text": "Research the life of John Couch Adams or Urbain Le Verrier and write a two-page report that summarizes his main astronomical achievements."
+      },
+      {
+        "index": 1,
+        "text": "Do all four of the Jovian planets have a ring system? Which planet has the most prominent rings? What are the rings made of? What causes gaps between rings?"
+      },
+      {
+        "index": 2,
+        "text": "William Herschel made his own telescopes. What metal was used to construct the mirror? What dangers did he face when working with molten metal? What role did his sister Caroline Herschel have in his telescope making? How do his telescopes and mountings differ from small, amateur telescopes today?"
+      }
+    ]
+  },
+  "reviewPolicy": {
+    "method": "socratic",
+    "scope": "Use only completed chunks from this sitting. Use their key ideas as goals and their content as context. Exclude the appendix and preview questions.",
+    "modes": [
+      "recall",
+      "understanding",
+      "application",
+      "explanation"
+    ],
+    "guidance": "Invite the learner to explain in their own words. Ask one short follow-up at a time, choosing it from what the learner has already said. Accept evidence across multiple ideas in one response. Probe gaps with hints or a new example. Do not require exact wording, visual identification, or a separate question for every idea.",
+    "assessment": "For each idea, use evidence from the learner alone. Distinguish demonstrated, partial, misconception and not yet evidenced. A missing answer is not evidence of a misconception. Record a brief reason for each judgment."
+  }
+}

@@ -1,0 +1,896 @@
+{
+  "title": "Chapter 7 - Plutoids and Denizens of Space",
+  "source": "Chapter_7_Plutoids_Reading_Edition.txt",
+  "sourceSHA256": "d4f2fad05ba5e9cc556ca11ce5d5652fbefd85516949a64364bdec7ac2f0d57d",
+  "chunks": [
+    {
+      "id": "plutoids-01",
+      "title": "What happened to Pluto?",
+      "keyIdeas": [
+        "Explain why a change of classification left Pluto itself unchanged.",
+        "Distinguish a dwarf planet from a moon and from one of the eight planets.",
+        "Use orbital size to distinguish plutoids from other dwarf planets."
+      ],
+      "content": [
+        {
+          "file": "Chapter_7_Telescope.png",
+          "caption": "The narrow eyepiece and large front lens lie along the same straight tube.",
+          "credit": "AI illustration reused from Chapter 1"
+        },
+        {
+          "text": "Explore"
+        },
+        {
+          "text": "1. Which world did an eleven-year-old girl name?\n2. What discovery seemed to fill a gap in the Titius–Bode sequence?\n3. Which sights in the sky were once thought to be weather events?\n4. What objects in space get their name from a word meaning long-haired?"
+        },
+        {
+          "text": "For more than 75 years, schoolchildren learned that Pluto was the ninth planet. In 2006 the International Astronomical Union put Pluto in a new class called dwarf planets. What happened to Pluto that year? Nothing at all! What changed was how much we knew about its neighbors."
+        },
+        {
+          "file": "Chapter_7_Full_Disk_Pluto.jpg",
+          "caption": "New Horizons revealed a bright heart-shaped region beside much darker terrain. Enhanced colors make surface differences easier to see.",
+          "credit": "NASA/JHUAPL/SwRI",
+          "source": "https://science.nasa.gov/photojournal/the-rich-color-variations-of-pluto/"
+        },
+        {
+          "text": "Like Earth, Pluto orbits the Sun. Its own gravity has drawn it into a nearly round shape. It is no other world’s moon. But the eight planets have become the dominant bodies in their orbital neighborhoods. Pluto shares its region with a great many other icy objects. Astronomers say it has not cleared its neighborhood. Even a planet that has cleared its neighborhood can have moons and nearby asteroids."
+        },
+        {
+          "text": "In 2008 astronomers gave a name to dwarf planets whose orbits are larger than Neptune’s. They called them plutoids. We’ll see why the size of the whole orbit matters more than where a world happens to be today."
+        }
+      ]
+    },
+    {
+      "id": "plutoids-02",
+      "title": "Looking for Planet X",
+      "keyIdeas": [
+        "Explain why the discovery of Neptune encouraged another search.",
+        "Describe why a distant world would be difficult to pick out among stars."
+      ],
+      "content": [
+        {
+          "text": "Remember how the slight difference between the predicted and observed positions of Uranus led to the discovery of Neptune? When astronomers included Neptune’s gravity in their calculations, some small differences remained. Could there be still another planet?"
+        },
+        {
+          "text": "Percival Lowell had built an observatory in Flagstaff, Arizona, to study Mars. His inquisitive mind also turned to the question of whether a lonely planet orbited at the very fringes of the solar system. He called his unknown world Planet X. In 1905 he began a search. Lowell’s prediction showed that the planet would be far out in space and very dim. His best telescope would show it as a small, dim point of light. He directed his staff to use the telescope to photograph the sky in the target region."
+        },
+        {
+          "text": "Imagine a photograph sprinkled with thousands of tiny points of light. Which one is a planet? A single photograph might give you no clue at all. A second photograph of the same field a few nights later could give away the answer."
+        },
+        {
+          "text": "Lowell died in 1916 without recognizing Planet X. Years later, with a new telescope able to photograph a wide area of the sky, the observatory renewed the search."
+        }
+      ]
+    },
+    {
+      "id": "plutoids-03",
+      "title": "The dot that jumped",
+      "keyIdeas": [
+        "Explain how a blink comparator makes movement stand out.",
+        "Use the positions of background stars as a reference.",
+        "Connect Tombaugh’s discovery with Venetia Burney’s naming suggestion."
+      ],
+      "content": [
+        {
+          "text": "Clyde Tombaugh grew up on a farm in Kansas. A hailstorm spoiled the family’s crops and put college out of reach for the time being. But Clyde built telescopes of his own. He sent drawings of Mars and Jupiter to Lowell Observatory. The director, Vesto Slipher, offered him a job."
+        },
+        {
+          "file": "Chapter_7_Tombaugh.png",
+          "caption": "Young Clyde Tombaugh stands beside a long telescope he built himself.",
+          "credit": "Plutoids and Denizens of Space, p. 79 (supplied PDF)"
+        },
+        {
+          "text": "In 1929 Clyde left the farm for Flagstaff. His duties included taking photographs with a wide-field telescope called an astrograph. It was tedious and eye-straining work. He put two glass negatives of the same field into an instrument called a blink comparator. It had an eyepiece that could show first one negative and quickly switch to the other."
+        },
+        {
+          "text": "Over a few nights the distant stars appeared to stay in the same places. An object moving against that background would seem to jump back and forth. For hours he sat with his eye to the blink comparator and searched for the elusive dot that moved."
+        },
+        {
+          "file": "Chapter_7_Plates.png",
+          "caption": "The arrows mark Pluto on January 23 and January 29, 1930. Compare its position with the same nearby stars in both photographs.",
+          "credit": "Plutoids and Denizens of Space, p. 80 (supplied PDF)"
+        },
+        {
+          "text": "On February 18, 1930, Clyde compared photographs taken six nights apart in January. A tiny, dim dot blinked back and forth. He checked the position against another photograph. The discovery was announced on March 13. Newspapers carried headlines not only about the planet but also about the farm boy who discovered it. He eventually earned a master’s degree and taught astronomy at New Mexico State University."
+        },
+        {
+          "text": "In Oxford, England, eleven-year-old Venetia Burney heard the news from her grandfather. She’d been studying mythology and suggested the name Pluto. In Roman mythology, Pluto ruled the underworld. Her grandfather passed the idea to an astronomer who sent it on to Flagstaff. The first two letters, P and L, were also Percival Lowell’s initials."
+        },
+        {
+          "file": "Chapter_7_Venetia.png",
+          "caption": "A childhood portrait of Venetia Burney, who suggested the name Pluto at age eleven.",
+          "credit": "Plutoids and Denizens of Space, p. 80 (supplied PDF)"
+        }
+      ]
+    },
+    {
+      "id": "plutoids-04",
+      "title": "A tilted racetrack",
+      "keyIdeas": [
+        "Distinguish orbital inclination from eccentricity.",
+        "Explain how Pluto can come closer to the Sun than Neptune and still be a plutoid.",
+        "Describe the timing that keeps the two worlds apart."
+      ],
+      "content": [
+        {
+          "text": "An orbit can be unusual in two quite different ways. Imagine a hoop resting on a table. Lift one side and you change its inclination. Squeeze a flexible hoop into a long oval and you change its eccentricity."
+        },
+        {
+          "text": "Pluto’s orbit tilts about 17 degrees from the plane of Earth’s orbit. Pluto went around the Sun as if on a tilted racetrack, first above the other planets and then below them. The orbit is also noticeably oval. Pluto’s distance from the Sun varies from about 30 to 49 astronomical units. One astronomical unit, or AU, is the average Earth–Sun distance."
+        },
+        {
+          "file": "Chapter_7_Orbits.png",
+          "caption": "The book’s sketch shows Pluto’s orbital plane tilted about 17 degrees. The two paths appear to cross when flattened onto a page. The dots are schematic, not measured positions.",
+          "credit": "Plutoids and Denizens of Space, p. 81 (supplied PDF)"
+        },
+        {
+          "text": "Between 1979 and 1999, Pluto was closer to the Sun than Neptune. Yet Pluto’s orbit still measured about 39½ AU from its center to the far end of its long axis. That measurement is called the semimajor axis. Neptune’s is about 30 AU."
+        },
+        {
+          "text": "Could the two planets of the old schoolbooks collide? During the time Pluto makes two trips around the Sun, Neptune makes three. This regular timing, called resonance, keeps the two far apart when Pluto comes closest to the Sun. One Pluto year lasts about 248 Earth years."
+        }
+      ]
+    },
+    {
+      "id": "plutoids-05",
+      "title": "Weighing a world with a moon",
+      "keyIdeas": [
+        "Explain how Charon’s orbit helped reveal Pluto’s mass.",
+        "Distinguish the discovery of Pluto from proof of Lowell’s prediction.",
+        "Describe what New Horizons added to our picture of Pluto."
+      ],
+      "content": [
+        {
+          "text": "Pluto was so far away that even measuring its diameter was a challenge. A bright little object and a larger, darker one can reflect the same amount of light."
+        },
+        {
+          "file": "Chapter_7_Early.png",
+          "caption": "An early view reduces Pluto to a small disk of blurred light and dark patches. Individual mountains cannot be distinguished.",
+          "credit": "Plutoids and Denizens of Space, p. 81 (supplied PDF)"
+        },
+        {
+          "text": "In 1978, astronomers discovered a moon of Pluto. James Christy noticed a bulge that seemed to move from one side of Pluto’s image to the other. It turned out to be Charon. Knowing the size and period of the orbit gave astronomers a way to calculate the combined mass of Pluto and Charon."
+        },
+        {
+          "file": "Chapter_7_Moons.png",
+          "caption": "Charon appears next to bright Pluto. Nix and Hydra are marked farther away. The picture shows only three of the five known moons.",
+          "credit": "Plutoids and Denizens of Space, p. 81 (supplied PDF)"
+        },
+        {
+          "text": "Charon is about half as wide as Pluto. The two circle a common balance point outside Pluto itself. Four smaller moons also orbit the pair. Their names are Styx, Nix, Kerberos and Hydra."
+        },
+        {
+          "text": "It would take roughly 460 Plutos to equal Earth’s mass. Pluto was much too small to explain the trouble with Uranus. Voyager 2’s 1989 encounter with Neptune helped astronomers refine Neptune’s mass. The old discrepancies largely disappeared when the calculations were revised. The search was a success, but Pluto was not Lowell’s massive Planet X."
+        },
+        {
+          "text": "On July 14, 2015, New Horizons flew past Pluto. Look back at the heart in the opening photograph. Part of it is a great plain of nitrogen ice bordered by mountains of water ice. Beneath the surface Pluto contains both rock and ice. At about 1,477 miles across, Pluto is smaller than Earth’s Moon."
+        }
+      ]
+    },
+    {
+      "id": "plutoids-06",
+      "title": "The company Pluto keeps",
+      "keyIdeas": [
+        "Describe the Kuiper Belt and its inhabitants.",
+        "Explain how Eris can be more massive than Pluto but slightly smaller.",
+        "Distinguish a candidate from a confirmed dwarf planet."
+      ],
+      "content": [
+        {
+          "text": "Pluto lies in an outer region of the solar system called the Kuiper Belt. The belt takes its name from astronomer Gerard Kuiper. Picture a broad band of icy bodies extending from around Neptune’s orbit out to roughly 50 AU. Some are small enough to become comets. Others are worlds with moons of their own."
+        },
+        {
+          "text": "The discovery of another distant world, Eris, brought a question into sharp focus. If Pluto was a planet, should Eris be one too? And what if astronomers found many more?"
+        },
+        {
+          "file": "Chapter_7_Eris.jpg",
+          "caption": "A faint point next to Eris is its moon Dysnomia. The marked orbit helps show how astronomers can use a moon to weigh a distant world.",
+          "credit": "NASA/ESA/STScI",
+          "source": "https://science.nasa.gov/dwarf-planets/eris/"
+        },
+        {
+          "text": "Eris has more mass than Pluto, yet it is slightly smaller in diameter. It packs more material into less space. Its average density must be higher. The orbit of its moon Dysnomia helped astronomers work out its mass."
+        },
+        {
+          "text": "Pluto, Eris, Haumea and Makemake are examples of plutoids. There are other candidates. A distant dot may be bright because it is large or because its surface reflects light very well. Finding the dot is only the first step in deciding whether gravity has made it nearly round."
+        }
+      ]
+    },
+    {
+      "id": "plutoids-07",
+      "title": "A missing number between Mars and Jupiter",
+      "keyIdeas": [
+        "Generate the Titius–Bode sequence.",
+        "Locate the predicted gap and compare it with Ceres.",
+        "Use Neptune to test the limits of the pattern."
+      ],
+      "content": [
+        {
+          "text": "Long before anyone had heard of Pluto, astronomers were puzzling over a gap much closer to home. Why was there so much room between Mars and Jupiter?"
+        },
+        {
+          "text": "In 1766 Johann Daniel Titius described a curious pattern. Start with zero and three. Keep doubling the three. Add four to every entry. Then divide by ten to get distances in AU."
+        },
+        {
+          "text": "Start — 0, 3, 6, 12, 24, 48, 96, 192, 384\nAdd four — 4, 7, 10, 16, 28, 52, 100, 196, 388\nDivide by ten — 0.4, 0.7, 1.0, 1.6, 2.8, 5.2, 10.0, 19.6, 38.8"
+        },
+        {
+          "text": "The first four entries come close to the distances of Mercury, Venus, Earth and Mars. Skip 2.8 and the next two fit Jupiter and Saturn quite well. Johann Bode helped make the sequence famous. Then William Herschel discovered Uranus. Its distance of 19.2 AU was remarkably close to 19.6!"
+        },
+        {
+          "text": "What belonged at 2.8 AU? The gap encouraged a search. We can also test the pattern with a planet the early observers didn’t know about. Neptune is about 30 AU from the Sun. The next prediction, 38.8 AU, misses badly. A pattern can suggest a useful place to look without being a law of nature."
+        }
+      ]
+    },
+    {
+      "id": "plutoids-08",
+      "title": "Lost in the sunlight",
+      "keyIdeas": [
+        "Explain how Gauss used a short series of observations to recover Ceres.",
+        "Explain why Ceres is a dwarf planet but not a plutoid.",
+        "Relate weak gravity to weight without changing mass."
+      ],
+      "content": [
+        {
+          "text": "A group of astronomers organized a hunt for the missing planet. But the man who first saw it was busy making a star catalog. On January 1, 1801, Giuseppe Piazzi noticed a faint object in Palermo, Sicily. On following nights it moved."
+        },
+        {
+          "text": "Piazzi tracked the object for only a few weeks before illness interrupted his observations. Soon it was too close to the Sun in our sky to see. How could anyone find it again among all those stars?"
+        },
+        {
+          "text": "The young mathematician Carl Friedrich Gauss used the short arc of observations to calculate an orbit. Near the end of 1801 astronomers recovered the object close to his predicted position. Piazzi named the object Ceres. Its average distance from the Sun is about 2.77 AU. Compare that with the missing entry in the sequence."
+        },
+        {
+          "file": "Chapter_7_Ceres.jpg",
+          "caption": "Bright deposits stand out on the cratered disk of Ceres in this color view from Dawn.",
+          "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+          "source": "https://science.nasa.gov/mission/dawn/science/ceres/"
+        },
+        {
+          "text": "Ceres is about 590 miles across. Its gravity is strong enough to make it nearly round. A person who weighs 100 pounds on Earth would weigh only 3 pounds on Ceres. That person would still have the same mass. Ceres is the largest object in the main asteroid belt and is classified as a dwarf planet. Its orbit is much smaller than Neptune’s, so it is not a plutoid."
+        }
+      ]
+    },
+    {
+      "id": "plutoids-09",
+      "title": "A belt of little worlds",
+      "keyIdeas": [
+        "Explain why the word asteroid originally meant star-like.",
+        "Compare the shapes and materials of asteroids.",
+        "Connect weak gravity to escape speed."
+      ],
+      "content": [
+        {
+          "text": "A year later, in 1802, a second asteroid, Pallas, was discovered, followed by Juno in 1804, and Vesta in 1807. All three turned out to be smaller than Ceres, although Vesta proved to have a surface that reflected light better. At first, even the best telescopes showed little more than points of light. William Herschel suggested the name asteroid, meaning star-like. The light is reflected sunlight."
+        },
+        {
+          "file": "Chapter_7_Vesta.png",
+          "caption": "A white oval marks three neighboring impact craters on the irregular face of Vesta.",
+          "credit": "Plutoids and Denizens of Space, p. 84 (supplied PDF)"
+        },
+        {
+          "file": "Chapter_7_Snowman.png",
+          "caption": "In close-up, three bowls of decreasing size form a chain. The largest is called Marcia.",
+          "credit": "Plutoids and Denizens of Space, p. 84 (supplied PDF)"
+        },
+        {
+          "text": "After Vesta, almost four decades went by before another asteroid was discovered. Then came Astraea in 1845. Today automated searches compare pictures for moving dots much as Clyde Tombaugh did. Most known asteroids travel between Mars and Jupiter, although some take other paths."
+        },
+        {
+          "text": "Many small asteroids look more like potatoes than balls. Their gravity is too weak to pull them into spheres. Some contain dark, carbon-rich material. Others contain silicate rock or a great deal of metal. Silicates are familiar here on Earth too. They contain silicon and oxygen, often with elements such as magnesium."
+        },
+        {
+          "text": "Imagine playing baseball on a tiny asteroid. Escape speed is the speed needed to leave a world without falling back under its gravity. On a small enough asteroid, a ball thrown by hand could escape. You might never get your baseball back!"
+        }
+      ]
+    },
+    {
+      "id": "plutoids-10",
+      "title": "Orbit, land or bring a sample home?",
+      "keyIdeas": [
+        "Distinguish an orbiting survey from a landing and a sample return.",
+        "Compare what Dawn and Hayabusa could tell us.",
+        "Explain why scientists value samples with a known origin."
+      ],
+      "content": [
+        {
+          "text": "A passing spacecraft can photograph one side of an asteroid. A spacecraft in orbit can watch the asteroid turn and map it from many angles. Can a spacecraft actually land on one?"
+        },
+        {
+          "file": "Chapter_7_Eros.png",
+          "caption": "Deep hollows and craters interrupt the long, curved outline of the asteroid Eros.",
+          "credit": "Plutoids and Denizens of Space, p. 85 (supplied PDF)"
+        },
+        {
+          "text": "In 2000 NASA’s NEAR Shoemaker went into orbit around Eros. NEAR stands for Near Earth Asteroid Rendezvous. In 2001 the spacecraft touched down on Eros and continued to send signals from the surface."
+        },
+        {
+          "text": "Japan’s Hayabusa, whose name means falcon, touched the asteroid Itokawa in 2005. Itokawa is only about half a kilometer long. It collected tiny grains. In June 2010, the sample pod landed in a desert in Australia. Scientists could examine the grains in laboratories on Earth and know exactly which asteroid they came from."
+        },
+        {
+          "text": "NASA’s Dawn went into orbit around Vesta in 2011. Then it left Vesta and went into orbit around Ceres in 2015. One spacecraft let us compare two very different worlds in the same belt. The bright patches on Ceres include deposits of salt."
+        },
+        {
+          "file": "Chapter_7_Bennu.png",
+          "caption": "Sunlight catches the rough ridges and scattered boulders of Bennu. One side of the asteroid lies in shadow.",
+          "credit": "NASA/Goddard/University of Arizona",
+          "source": "https://science.nasa.gov/solar-system/asteroids/facts/"
+        },
+        {
+          "text": "In 2023 a capsule from OSIRIS-REx delivered pieces of Bennu to Earth. Now scientists could compare what they had seen in photographs with the actual grains and stones."
+        }
+      ]
+    },
+    {
+      "id": "plutoids-11",
+      "title": "When stones fall from the sky",
+      "keyIdeas": [
+        "Distinguish a meteoroid, a meteor and a meteorite.",
+        "Explain why an event in the atmosphere can have a cause in space.",
+        "Describe evidence that helped convince scientists that stones fall from space."
+      ],
+      "content": [
+        {
+          "text": "A little piece of rock is traveling around the Sun. It crosses Earth’s path and plunges into the atmosphere. For a second a bright streak crosses the sky. Later someone finds a dark stone on the ground. Where in that story would you use the words meteoroid, meteor and meteorite?"
+        },
+        {
+          "text": "In space the small object is a meteoroid. As it rushes through the atmosphere, the air and material stripped from the object glow. The streak of light is a meteor, often called a shooting star. Any piece that survives the trip and reaches the ground is a meteorite."
+        },
+        {
+          "text": "The word meteor comes from a Greek word for something high in the air. It is the same word found in meteorology, the study of weather. People once grouped shooting stars with weather events. The light really does appear in our atmosphere. The puzzle was where the stones came from."
+        },
+        {
+          "text": "In December 1807 a fireball crossed the sky over Connecticut. Benjamin Silliman and James Kingsley of Yale investigated. They interviewed witnesses and collected pieces from the fall near Weston. Reports of a light in the sky could now be compared with stones gathered from the ground."
+        }
+      ]
+    },
+    {
+      "id": "plutoids-12",
+      "title": "A storm of shooting stars",
+      "keyIdeas": [
+        "Explain why a shower returns at a particular season.",
+        "Use perspective to explain the apparent origin of a shower.",
+        "Distinguish a shower from a storm and a sporadic meteor."
+      ],
+      "content": [
+        {
+          "text": "Before dawn on November 13, 1833, people across North America saw an astonishing display. People who noticed the display awoke their neighbors, and everyone hurried outside to see the event. At first, many people feared some sort of calamity was taking place. The next day, newspapers described the outbreak of shooting stars for those who missed it."
+        },
+        {
+          "file": "Chapter_7_Leonids.png",
+          "caption": "An illustration of the Leonid storm shows streaks seeming to fan out from one part of the sky above a crowd.",
+          "credit": "Plutoids and Denizens of Space, p. 86 (supplied PDF)"
+        },
+        {
+          "text": "Trace the streaks backward in your imagination. They seem to come from one place in the constellation Leo, the Lion. That is why the shower is called the Leonids. The stars of Leo are far behind the meteors."
+        },
+        {
+          "text": "Think of two straight railroad tracks stretching into the distance. The rails seem to meet even though they are parallel. Meteoroids in a stream approach us along nearly parallel paths. Perspective makes their trails seem to spread from one point, called the radiant."
+        },
+        {
+          "text": "Every November Earth passes through debris left by Comet Tempel–Tuttle. The comet takes about 33 years to circle the Sun. Its debris is unevenly spread. When Earth encounters a particularly dense trail, a shower can become a meteor storm. A storm is not guaranteed every 33 years."
+        },
+        {
+          "file": "Chapter_7_Perseids.png",
+          "caption": "Several thin meteor trails cross the stars above a dark tree line during the 2012 Perseids.",
+          "credit": "Plutoids and Denizens of Space, p. 87 (supplied PDF)"
+        },
+        {
+          "text": "The Perseids usually peak around the middle of August. Their parent is Comet Swift–Tuttle. Many showers come from comet debris, though some are linked to asteroids. Meteors that are not part of a shower are called sporadic. Sporadic meteors are visible almost every night."
+        }
+      ]
+    },
+    {
+      "id": "plutoids-13",
+      "title": "What reached the ground?",
+      "keyIdeas": [
+        "Compare stony, iron and stony-iron meteorites.",
+        "Distinguish chondrules from large olivine crystals.",
+        "Explain why a meteorite needs more evidence than a dark surface."
+      ],
+      "content": [
+        {
+          "text": "A meteorite hunter has a difficult job. Most meteorites are stony, and most rocks on the ground are ordinary Earth rocks. A thin dark crust can form as the outside melts during the fall. Some Earth rocks have dark coatings too."
+        },
+        {
+          "text": "Most stony meteorites contain small, colorful, grain-like spheres. These little rounded grains are called chondrules. They formed from molten droplets early in the history of the solar system. Stony meteorites containing them are called chondrites. Other genuine meteorites have no chondrules at all."
+        },
+        {
+          "text": "Iron meteorites are made almost entirely of iron-nickel alloy. A piece can feel surprisingly heavy for its size. The Willamette meteorite, found in Oregon, is an enormous example."
+        },
+        {
+          "file": "Chapter_7_Willamette.png",
+          "caption": "Large hollows pit the dark surface of the Willamette meteorite. A railing gives a sense of scale.",
+          "credit": "Plutoids and Denizens of Space, p. 89 (supplied PDF)"
+        },
+        {
+          "text": "The third broad group is stony-iron. In one kind, called a pallasite, crystals of the mineral olivine sit in a network of shiny metal. When cut thin, the crystals can let light through like colored glass. These large crystals are different from the tiny rounded chondrules in a chondrite."
+        },
+        {
+          "file": "Chapter_7_Tektites.png",
+          "caption": "The upper piece of impact glass has a narrow waist like a dumbbell. The lower piece tapers like a teardrop.",
+          "credit": "Plutoids and Denizens of Space, p. 86 (supplied PDF)"
+        },
+        {
+          "text": "These glassy objects are called tektites. A powerful impact melted material from Earth and flung it into the air. The droplets cooled into glass. Although a space object caused the impact, this glass came from Earth."
+        }
+      ]
+    },
+    {
+      "id": "plutoids-14",
+      "title": "Close calls",
+      "keyIdeas": [
+        "Explain how an airburst can damage the ground without making a large crater.",
+        "Compare the evidence from Tunguska and Chelyabinsk."
+      ],
+      "content": [
+        {
+          "text": "Does a space rock have to hit the ground to do damage? In 1908 something exploded high above a remote part of Siberia near the Tunguska River. A great expanse of forest was flattened. Investigators found no large impact crater to match the destruction."
+        },
+        {
+          "file": "Chapter_7_Tunguska.png",
+          "caption": "Fallen tree trunks lie side by side after the 1908 Tunguska airburst in Siberia.",
+          "credit": "Plutoids and Denizens of Space, p. 88 (supplied PDF)"
+        },
+        {
+          "text": "A body entering the atmosphere at tremendous speed can break apart and transfer much of its energy to the air in a very short time. The result is called an airburst. A powerful pressure wave spreads outward."
+        },
+        {
+          "file": "Chapter_7_Chelyabinsk.png",
+          "caption": "The Chelyabinsk object left a brilliant line above rooftops and utility poles in 2013.",
+          "credit": "Plutoids and Denizens of Space, p. 88 (supplied PDF)"
+        },
+        {
+          "file": "Chapter_7_Trail.png",
+          "caption": "A broad, uneven trail hangs in the sky after the object broke apart.",
+          "credit": "Plutoids and Denizens of Space, p. 88 (supplied PDF)"
+        },
+        {
+          "text": "On February 15, 2013, a small asteroid broke apart over the Chelyabinsk region of Russia. People saw a brilliant flash. The pressure wave arrived later, shattering windows and damaging buildings. Flying glass caused many injuries. Pieces of the object also reached the ground."
+        },
+        {
+          "text": "The two events left very different records. At Tunguska, investigators studied fallen trees. At Chelyabinsk, they could also compare videos taken from many directions to work out the object’s path."
+        }
+      ]
+    },
+    {
+      "id": "plutoids-15",
+      "title": "The long-haired visitor",
+      "keyIdeas": [
+        "Describe a comet’s nucleus and explain the dirty snowball comparison.",
+        "Explain how heating creates a coma.",
+        "Distinguish the likely source regions of short- and long-period comets."
+      ],
+      "content": [
+        {
+          "text": "Let us follow the path of a bright comet. Some comets come from the region beyond Neptune near the Kuiper Belt. Many others probably come from much farther away, in a vast, roughly spherical swarm of icy bodies called the Oort Cloud."
+        },
+        {
+          "text": "Imagine a small icy body far out in that cloud. A passing star’s gravity gives it a slight tug. Its new path takes it toward the inner solar system. The trip may last thousands of years."
+        },
+        {
+          "file": "Chapter_7_Nucleus.jpg",
+          "caption": "Rosetta photographed two rugged lobes joined by a narrow neck. Jets of material stream into the darkness.",
+          "credit": "ESA/Rosetta/NAVCAM, CC BY-SA 3.0 IGO (https://creativecommons.org/licenses/by-sa/3.0/igo/)",
+          "source": "https://science.nasa.gov/solar-system/comets/facts/"
+        },
+        {
+          "text": "The solid body of a comet is its nucleus. It contains ice, dust and rock. If you reached down and gathered up a handful of comet material, it would make a dirty snowball. That is a useful comparison, though a real nucleus can have a very dark, dusty crust. Rosetta found cliffs, pits and boulders on Comet 67P."
+        },
+        {
+          "text": "As our traveler approaches the Sun, some of its ice changes directly into gas. This change is called sublimation. Escaping gas carries dust with it. A cloud of gas and dust called the coma grows around the nucleus. The Greek word behind comet means long-haired. Can you see how a fuzzy head with a streaming tail might suggest that name?"
+        },
+        {
+          "file": "Chapter_7_Great_Comet.png",
+          "caption": "A tiny bright head at the right opens into a broad, much fainter tail extending to the left.",
+          "credit": "Plutoids and Denizens of Space, p. 87 (supplied PDF)"
+        }
+      ]
+    },
+    {
+      "id": "plutoids-16",
+      "title": "Which way does the tail point?",
+      "keyIdeas": [
+        "Predict the direction of the ion tail on both sides of the Sun.",
+        "Explain why dust and ion tails can differ in shape.",
+        "Connect a comet’s loss of material to meteor showers."
+      ],
+      "content": [
+        {
+          "text": "Picture a flag streaming behind a bicycle. If the bicycle turns around, you expect the flag to trail behind again. A comet does something quite different. Its tail can lead the way!"
+        },
+        {
+          "text": "Sunlight pushes on dust grains. The grains also keep moving along their orbits, so the dust tail often curves. Some gas becomes electrically charged. The solar wind, a stream of particles from the Sun, carries this material into a straighter ion tail pointing roughly away from the Sun."
+        },
+        {
+          "text": "As the comet rounds the Sun and begins to head outward, the ion tail still points away from the Sun. It can now stretch ahead of the departing comet. Both tails can reach millions of miles into space. Starlight can shine right through them."
+        },
+        {
+          "file": "Chapter_7_Evening.png",
+          "caption": "A bright comet with a short fan of light appears above bare branches in a starry sky.",
+          "credit": "Plutoids and Denizens of Space, p. 90 (supplied PDF)"
+        },
+        {
+          "text": "The comet settles down as it grows colder. Less ice turns to gas. The coma and tails fade. It may return years later. Or maybe not. A close encounter with a planet could change its path. A comet can also break apart. With repeated visits it loses material, though one appearance can be brighter than the last."
+        },
+        {
+          "text": "The story need not end when the comet fades. Dust left along its path may one day meet Earth. Then, for a moment, a grain from that distant traveler will draw a bright streak across our sky."
+        }
+      ]
+    }
+  ],
+  "appendix": [
+    "Discover (answers to Explore)",
+    "1. Pluto, named by Venetia Burney.\n2. Ceres, the first object found in what we now call the main asteroid belt.\n3. Meteors, also called shooting stars.\n4. Comets.",
+    "Questions",
+    "1. Which group consists of dwarf planets with orbits larger than Neptune’s?\n   A. Terrestrial planets\n   B. Jovian planets\n   C. Plutoids",
+    "2. Who began the Planet X search at Flagstaff that eventually led to Pluto?\n   A. Johann Bode\n   B. William Herschel\n   C. Gerard Kuiper\n   D. Percival Lowell",
+    "3. Tombaugh compared two photographic plates with a _____ comparator.",
+    "4. True or false? Pluto is smaller than Earth’s Moon.",
+    "5. True or false? Pluto has no known moons.",
+    "6. A plutoid is a dwarf planet whose orbital semimajor axis exceeds that of _____.",
+    "7. Who calculated an orbit that helped astronomers recover Ceres?\n   A. Carl Friedrich Gauss\n   B. Giuseppe Piazzi\n   C. Benjamin Silliman\n   D. Clyde Tombaugh",
+    "8. True or false? The unexplained gap in the Titius–Bode sequence was between Earth and Mars.",
+    "9. Where do Ceres, Pallas, Juno and Vesta orbit?\n   A. Between Mars and Jupiter\n   B. Beyond Neptune\n   C. Around Jupiter\n   D. Inside Mercury’s orbit",
+    "10. True or false? Spacecraft have gone into orbit around asteroids.",
+    "11. True or false? Some early observers grouped shooting stars with weather events.",
+    "12. Especially intense meteor showers are called meteor _____.",
+    "13. What left the debris responsible for the Leonids and Perseids?\n   A. A collision of planets\n   B. Comets\n   C. Earth’s Moon",
+    "14. A comet nucleus is often compared to a dirty _____.",
+    "15. What usually happens as an active comet makes repeated trips near the Sun?\n   A. It loses material\n   B. It gains a new layer of ice from sunlight",
+    "Explore More",
+    "Research the life of Clyde Tombaugh and write a two-page report that summarizes his astronomical achievements.",
+    "What is unusual about the eccentricity and inclination of Pluto’s orbit? When was the first satellite of Pluto discovered? In addition to Pluto, what other objects are found in the Kuiper Belt?",
+    "What is the next number after Uranus in the Titius–Bode sequence? Does the distance of Neptune from the sun match the next entry? Most scientists dismiss the sequence as merely a coincidence. What reasons do they give?",
+    "How are asteroids different from plutoids? What are some of the methods used for discovering asteroids? What are Trojan asteroids?"
+  ],
+  "chapterReview": {
+    "discoverAnswers": [
+      {
+        "number": 1,
+        "text": "Pluto, named by Venetia Burney."
+      },
+      {
+        "number": 2,
+        "text": "Ceres, the first object found in what we now call the main asteroid belt."
+      },
+      {
+        "number": 3,
+        "text": "Meteors, also called shooting stars."
+      },
+      {
+        "number": 4,
+        "text": "Comets."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ch7-q1",
+        "number": 1,
+        "prompt": "Which group consists of dwarf planets with orbits larger than Neptune’s?",
+        "answer": "C",
+        "explanation": "A plutoid has an orbital semimajor axis greater than Neptune’s.",
+        "relatedChunkId": "plutoids-01",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Terrestrial planets"
+          },
+          {
+            "key": "B",
+            "label": "Jovian planets"
+          },
+          {
+            "key": "C",
+            "label": "Plutoids"
+          }
+        ]
+      },
+      {
+        "id": "ch7-q2",
+        "number": 2,
+        "prompt": "Who began the Planet X search at Flagstaff that eventually led to Pluto?",
+        "answer": "D",
+        "explanation": "Lowell organized the search in 1905.",
+        "relatedChunkId": "plutoids-02",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Johann Bode"
+          },
+          {
+            "key": "B",
+            "label": "William Herschel"
+          },
+          {
+            "key": "C",
+            "label": "Gerard Kuiper"
+          },
+          {
+            "key": "D",
+            "label": "Percival Lowell"
+          }
+        ]
+      },
+      {
+        "id": "ch7-q3",
+        "number": 3,
+        "prompt": "Tombaugh compared two photographic plates with a _____ comparator.",
+        "answer": "blink",
+        "explanation": "It alternated the pictures so movement stood out.",
+        "relatedChunkId": "plutoids-03",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "blink",
+          "blink.",
+          "blink comparator"
+        ]
+      },
+      {
+        "id": "ch7-q4",
+        "number": 4,
+        "prompt": "Pluto is smaller than Earth’s Moon.",
+        "answer": "True",
+        "explanation": "Pluto measures about 1,477 miles across.",
+        "relatedChunkId": "plutoids-05",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch7-q5",
+        "number": 5,
+        "prompt": "Pluto has no known moons.",
+        "answer": "False",
+        "explanation": "Charon and four smaller moons orbit with Pluto.",
+        "relatedChunkId": "plutoids-05",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch7-q6",
+        "number": 6,
+        "prompt": "A plutoid is a dwarf planet whose orbital semimajor axis exceeds that of _____.",
+        "answer": "Neptune",
+        "explanation": "Neptune sets the boundary even when Pluto temporarily comes closer to the Sun.",
+        "relatedChunkId": "plutoids-04",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "Neptune",
+          "Neptune."
+        ]
+      },
+      {
+        "id": "ch7-q7",
+        "number": 7,
+        "prompt": "Who calculated an orbit that helped astronomers recover Ceres?",
+        "answer": "A",
+        "explanation": "Gauss used Piazzi’s short series of observations.",
+        "relatedChunkId": "plutoids-08",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Carl Friedrich Gauss"
+          },
+          {
+            "key": "B",
+            "label": "Giuseppe Piazzi"
+          },
+          {
+            "key": "C",
+            "label": "Benjamin Silliman"
+          },
+          {
+            "key": "D",
+            "label": "Clyde Tombaugh"
+          }
+        ]
+      },
+      {
+        "id": "ch7-q8",
+        "number": 8,
+        "prompt": "The unexplained gap in the Titius–Bode sequence was between Earth and Mars.",
+        "answer": "False",
+        "explanation": "The 2.8 AU entry falls between Mars and Jupiter.",
+        "relatedChunkId": "plutoids-07",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch7-q9",
+        "number": 9,
+        "prompt": "Where do Ceres, Pallas, Juno and Vesta orbit?",
+        "answer": "A",
+        "explanation": "All four belong to the main belt. Ceres also qualifies as a dwarf planet.",
+        "relatedChunkId": "plutoids-09",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Between Mars and Jupiter"
+          },
+          {
+            "key": "B",
+            "label": "Beyond Neptune"
+          },
+          {
+            "key": "C",
+            "label": "Around Jupiter"
+          },
+          {
+            "key": "D",
+            "label": "Inside Mercury’s orbit"
+          }
+        ]
+      },
+      {
+        "id": "ch7-q10",
+        "number": 10,
+        "prompt": "Spacecraft have gone into orbit around asteroids.",
+        "answer": "True",
+        "explanation": "NEAR Shoemaker orbited Eros.",
+        "relatedChunkId": "plutoids-10",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch7-q11",
+        "number": 11,
+        "prompt": "Some early observers grouped shooting stars with weather events.",
+        "answer": "True",
+        "explanation": "The light appears in the air but the incoming material comes from space.",
+        "relatedChunkId": "plutoids-11",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch7-q12",
+        "number": 12,
+        "prompt": "Especially intense meteor showers are called meteor _____.",
+        "answer": "storms",
+        "explanation": "Earth may pass through a particularly dense trail.",
+        "relatedChunkId": "plutoids-12",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "storms",
+          "storms.",
+          "storm"
+        ]
+      },
+      {
+        "id": "ch7-q13",
+        "number": 13,
+        "prompt": "What left the debris responsible for the Leonids and Perseids?",
+        "answer": "B",
+        "explanation": "Each shower comes from a comet’s trail.",
+        "relatedChunkId": "plutoids-12",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "A collision of planets"
+          },
+          {
+            "key": "B",
+            "label": "Comets"
+          },
+          {
+            "key": "C",
+            "label": "Earth’s Moon"
+          }
+        ]
+      },
+      {
+        "id": "ch7-q14",
+        "number": 14,
+        "prompt": "A comet nucleus is often compared to a dirty _____.",
+        "answer": "snowball",
+        "explanation": "The nucleus contains ice mixed with dust and rock.",
+        "relatedChunkId": "plutoids-15",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "snowball",
+          "snowball.",
+          "snow ball",
+          "dirty snowball"
+        ]
+      },
+      {
+        "id": "ch7-q15",
+        "number": 15,
+        "prompt": "What usually happens as an active comet makes repeated trips near the Sun?",
+        "answer": "A",
+        "explanation": "Escaping gas carries away dust. Brightness can still vary from visit to visit.",
+        "relatedChunkId": "plutoids-16",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "It loses material"
+          },
+          {
+            "key": "B",
+            "label": "It gains a new layer of ice from sunlight"
+          }
+        ]
+      }
+    ],
+    "exploreMore": [
+      {
+        "index": 0,
+        "text": "Research the life of Clyde Tombaugh and write a two-page report that summarizes his astronomical achievements."
+      },
+      {
+        "index": 1,
+        "text": "What is unusual about the eccentricity and inclination of Pluto’s orbit? When was the first satellite of Pluto discovered? In addition to Pluto, what other objects are found in the Kuiper Belt?"
+      },
+      {
+        "index": 2,
+        "text": "What is the next number after Uranus in the Titius–Bode sequence? Does the distance of Neptune from the sun match the next entry? Most scientists dismiss the sequence as merely a coincidence. What reasons do they give?"
+      },
+      {
+        "index": 3,
+        "text": "How are asteroids different from plutoids? What are some of the methods used for discovering asteroids? What are Trojan asteroids?"
+      }
+    ]
+  },
+  "reviewPolicy": {
+    "method": "socratic",
+    "scope": "Use only completed chunks from this sitting. Use their key ideas as goals and their content as context. Exclude the appendix and preview questions.",
+    "modes": [
+      "recall",
+      "understanding",
+      "application",
+      "explanation"
+    ],
+    "guidance": "Invite the learner to explain in their own words. Ask one short follow-up at a time, choosing it from what the learner has already said. Accept evidence across multiple ideas in one response. Probe gaps with hints or a new example. Do not require exact wording, visual identification, or a separate question for every idea.",
+    "assessment": "For each idea, use evidence from the learner alone. Distinguish demonstrated, partial, misconception and not yet evidenced. A missing answer is not evidence of a misconception. Record a brief reason for each judgment."
+  }
+}

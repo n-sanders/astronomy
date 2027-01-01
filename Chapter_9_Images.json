@@ -1,0 +1,295 @@
+{
+  "chapter": 9,
+  "title": "Chapter 9 - Breakthroughs in Astronomy",
+  "placement": "Slots follow the order of image descriptions in the reading edition.",
+  "images": [
+    {
+      "slot": 1,
+      "file": "images/Chapter_9_Telescope.png",
+      "title": "The spyglass",
+      "description": "The narrow eyepiece and large front lens lie along the same straight tube.",
+      "width": 1536,
+      "height": 1024,
+      "sources": [
+        {
+          "credit": "AI illustration reused from Chapter 1"
+        }
+      ],
+      "chunkId": "breakthroughs-01"
+    },
+    {
+      "slot": 2,
+      "file": "images/Chapter_9_Quadrant.png",
+      "title": "An observatory before telescopes",
+      "description": "Tycho’s mural quadrant fills a wall. An observer sights along the instrument while assistants record the time and angle.",
+      "width": 552,
+      "height": 747,
+      "sources": [
+        {
+          "credit": "Breakthroughs in Astronomy, p. 107 (supplied PDF)"
+        }
+      ],
+      "chunkId": "breakthroughs-02"
+    },
+    {
+      "slot": 3,
+      "file": "images/Chapter_9_Full_Disk_Tycho.jpg",
+      "title": "The star of 1572 today",
+      "description": "In this Chandra X-ray image, a mottled shell marks the expanding remains of the star that exploded. The colors represent different X-ray energies.",
+      "width": 1024,
+      "height": 1024,
+      "sources": [
+        {
+          "credit": "NASA/CXC/Chandra",
+          "url": "https://science.nasa.gov/svs/tychos-supernova-remnant-nasas-chandra-finds-new-evidence-on-origin-of-supernovas/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a030000/a030100/a030153/tycho_print.jpg?w=1024&h=1024&fit=clip"
+        }
+      ],
+      "chunkId": "breakthroughs-02"
+    },
+    {
+      "slot": 4,
+      "file": "images/Chapter_9_Comet1577.png",
+      "title": "The comet of 1577",
+      "description": "A woodcut shows observers pointing toward a sweeping comet tail above the rooftops.",
+      "width": 546,
+      "height": 404,
+      "sources": [
+        {
+          "credit": "Breakthroughs in Astronomy, p. 107 (supplied PDF)"
+        }
+      ],
+      "chunkId": "breakthroughs-02"
+    },
+    {
+      "slot": 5,
+      "file": "images/Chapter_9_Equal_Areas.png",
+      "title": "Two equal intervals",
+      "description": "The Sun sits at the right focus of an exaggerated ellipse. The broad sector near the Sun and the narrow one far away have equal areas. The nearer arc is longer.",
+      "width": 1440,
+      "height": 820,
+      "sources": [
+        {
+          "credit": "Original teaching diagram, not to scale"
+        }
+      ],
+      "chunkId": "breakthroughs-04"
+    },
+    {
+      "slot": 6,
+      "file": "images/Chapter_9_Inverse_Square.png",
+      "title": "How fast the pull weakens",
+      "description": "Each row keeps the masses fixed. At twice the distance the bar for gravitational force is one-quarter as long. At three times it is one-ninth as long.",
+      "width": 1420,
+      "height": 540,
+      "sources": [
+        {
+          "credit": "Original teaching diagram, not to scale"
+        }
+      ],
+      "chunkId": "breakthroughs-08"
+    },
+    {
+      "slot": 7,
+      "file": "images/Chapter_9_Helena.png",
+      "title": "A southern observing station",
+      "description": "The map places Saint Helena in the South Atlantic, between South America and Africa and south of the equator.",
+      "width": 540,
+      "height": 401,
+      "sources": [
+        {
+          "credit": "Breakthroughs in Astronomy, p. 110 (supplied PDF)"
+        }
+      ],
+      "chunkId": "breakthroughs-09"
+    },
+    {
+      "slot": 8,
+      "file": "images/Chapter_9_Omega.png",
+      "title": "A hazy ball of light",
+      "description": "Omega Centauri looks almost solid at the center. Toward the edges, more and more points of light stand out.",
+      "width": 541,
+      "height": 507,
+      "sources": [
+        {
+          "credit": "Breakthroughs in Astronomy, p. 110 (supplied PDF)"
+        }
+      ],
+      "chunkId": "breakthroughs-09"
+    },
+    {
+      "slot": 9,
+      "file": "images/Chapter_9_Omega_Hubble.jpg",
+      "title": "Inside the cluster",
+      "description": "Hubble separates a dense patch of Omega Centauri into individual stars. Some look blue-white and others yellow or orange.",
+      "width": 1024,
+      "height": 1024,
+      "sources": [
+        {
+          "credit": "NASA/ESA/Hubble/STScI",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-80/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2024/07/STScI-01J1X25A66FJK08ZQSZP6TH1GZ.tif?w=1024&h=1024&fit=clip"
+        }
+      ],
+      "chunkId": "breakthroughs-09"
+    },
+    {
+      "slot": 10,
+      "file": "images/Chapter_9_Clouds.png",
+      "title": "Two patches in the southern sky",
+      "description": "The two Magellanic Clouds look like uneven islands of light surrounded by foreground stars.",
+      "width": 1112,
+      "height": 763,
+      "sources": [
+        {
+          "credit": "Breakthroughs in Astronomy, p. 111 (supplied PDF)"
+        }
+      ],
+      "chunkId": "breakthroughs-10"
+    },
+    {
+      "slot": 11,
+      "file": "images/Chapter_9_Large_Cloud.png",
+      "title": "The Large Magellanic Cloud",
+      "description": "A closer view of the Large Magellanic Cloud reveals crowded groups of stars and dark gaps among glowing clouds.",
+      "width": 698,
+      "height": 696,
+      "sources": [
+        {
+          "credit": "Breakthroughs in Astronomy, p. 112 (supplied PDF)"
+        }
+      ],
+      "chunkId": "breakthroughs-10"
+    },
+    {
+      "slot": 12,
+      "file": "images/Chapter_9_Small_Cloud.png",
+      "title": "The Small Magellanic Cloud",
+      "description": "Stars shine through arcs of luminous gas in a region of the Small Magellanic Cloud.",
+      "width": 698,
+      "height": 696,
+      "sources": [
+        {
+          "credit": "Breakthroughs in Astronomy, p. 113 (supplied PDF)"
+        }
+      ],
+      "chunkId": "breakthroughs-10"
+    },
+    {
+      "slot": 13,
+      "file": "images/Chapter_9_Panorama.png",
+      "title": "Our galaxy and its neighbors",
+      "description": "The Milky Way arches over the horizon. The two smaller patches at left are separate galaxies.",
+      "width": 1280,
+      "height": 564,
+      "sources": [
+        {
+          "credit": "Breakthroughs in Astronomy, p. 114 (supplied PDF)"
+        }
+      ],
+      "chunkId": "breakthroughs-10"
+    },
+    {
+      "slot": 14,
+      "file": "images/Chapter_9_Giotto.jpg",
+      "title": "A returning visitor",
+      "description": "The Giotto spacecraft photographed the dark nucleus of Halley’s Comet in 1986. Bright jets stream away from the sunlit side.",
+      "width": 732,
+      "height": 383,
+      "sources": [
+        {
+          "credit": "Halley Multicolor Camera Team, Giotto Project, ESA",
+          "url": "https://science.nasa.gov/solar-system/comets/1p-halley/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/Giotto_halley_br.jpg?w=732&h=383&fit=clip"
+        }
+      ],
+      "chunkId": "breakthroughs-12"
+    },
+    {
+      "slot": 15,
+      "file": "images/Chapter_9_Motions.png",
+      "title": "Drift or repetition?",
+      "description": "In the upper row the gold point drifts steadily right against the white reference stars. In the lower row it alternates between two positions and repeats after one year.",
+      "width": 1400,
+      "height": 652,
+      "sources": [
+        {
+          "credit": "Original teaching diagram, not to scale"
+        }
+      ],
+      "chunkId": "breakthroughs-13"
+    },
+    {
+      "slot": 16,
+      "file": "images/Chapter_9_Parallax.png",
+      "title": "A baseline across Earth’s orbit",
+      "description": "The green and peach sight lines from opposite sides of Earth’s orbit cross at the same nearby star. Extended farther, they point to different places among distant stars.",
+      "width": 1400,
+      "height": 820,
+      "sources": [
+        {
+          "credit": "Original teaching diagram, not to scale"
+        }
+      ],
+      "chunkId": "breakthroughs-14"
+    },
+    {
+      "slot": 17,
+      "file": "images/Chapter_9_Binary.png",
+      "title": "Two stars in orbit",
+      "description": "A still from a NASA illustration traces the paths of Alpha Centauri A and B around their shared center of mass.",
+      "width": 1024,
+      "height": 565,
+      "sources": [
+        {
+          "credit": "Richard Barkus, NASA-JPL/Caltech",
+          "url": "https://science.nasa.gov/exoplanets/other-stars-other-worlds/our-nearest-celestial-neighbor-an-exotic-3-star-system/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/astro/exo-explore/2025/other-stars-other-worlds-series/Screenshot%202025-06-03%20at%203.54.46%20PM.png?w=1024&h=565&fit=clip"
+        }
+      ],
+      "chunkId": "breakthroughs-14"
+    },
+    {
+      "slot": 18,
+      "file": "images/Chapter_9_Cygnus.png",
+      "title": "Finding the Northern Cross",
+      "description": "The same field in Cygnus appears twice. White lines on the right trace the Northern Cross. The pattern locates the constellation, not 61 Cygni itself.",
+      "width": 1612,
+      "height": 933,
+      "sources": [
+        {
+          "credit": "Breakthroughs in Astronomy, p. 116 (supplied PDF)"
+        }
+      ],
+      "chunkId": "breakthroughs-15"
+    },
+    {
+      "slot": 19,
+      "file": "images/Chapter_9_Heliometer.png",
+      "title": "A ruler made of starlight",
+      "description": "Each half of the lens produces a copy of a pair of stars. As the copies slide apart, one point from each copy lines up. The instrument measures how far the lens halves moved.",
+      "width": 1400,
+      "height": 620,
+      "sources": [
+        {
+          "credit": "Original teaching diagram, not to scale"
+        }
+      ],
+      "chunkId": "breakthroughs-15"
+    },
+    {
+      "slot": 20,
+      "file": "images/Chapter_9_Centaurus.png",
+      "title": "A faint neighbor",
+      "description": "The two brilliant points are Alpha Centauri on the left and Beta Centauri on the right. A tiny circle below them marks the direction of faint Proxima Centauri.",
+      "width": 1270,
+      "height": 792,
+      "sources": [
+        {
+          "credit": "Breakthroughs in Astronomy, p. 115 (supplied PDF)"
+        }
+      ],
+      "chunkId": "breakthroughs-16"
+    }
+  ]
+}

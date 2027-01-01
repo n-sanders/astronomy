@@ -72,6 +72,49 @@ export function countWords(text: string): number {
   return words.length;
 }
 
+function deriveConceptFromIdea(idea: string): string {
+  const cleaned = idea.trim().replace(/\s+/g, ' ');
+  if (!cleaned) return '';
+  const firstSentence = cleaned.split(/(?<=[.!?])\s+/)[0].replace(/[.!?]+$/, '').trim();
+  if (firstSentence.length <= 55) return firstSentence;
+
+  const clause = firstSentence
+    .split(/,\s+|;\s+|\s+(?:because|while|since|so that|although)\s+/i)[0]
+    .trim();
+  if (clause.length >= 12 && clause.length <= 65) return clause;
+
+  const words = firstSentence.split(' ');
+  let out = '';
+  for (const word of words) {
+    const candidate = out ? `${out} ${word}` : word;
+    if (candidate.length > 55) break;
+    out = candidate;
+  }
+  return out ? `${out}…` : firstSentence;
+}
+
+export function extractKeyConcepts(
+  chunk: Pick<RawChapterChunk, 'keyConcepts' | 'keyIdeas'>
+): string[] {
+  if (Array.isArray(chunk.keyConcepts)) {
+    const explicit = chunk.keyConcepts.map((c) => c.trim()).filter(Boolean);
+    if (explicit.length > 0) return explicit;
+  }
+  if (!Array.isArray(chunk.keyIdeas) || chunk.keyIdeas.length === 0) return [];
+
+  const seen = new Set<string>();
+  const derived: string[] = [];
+  for (const idea of chunk.keyIdeas) {
+    const concept = deriveConceptFromIdea(idea);
+    const key = concept.toLowerCase();
+    if (concept && !seen.has(key)) {
+      seen.add(key);
+      derived.push(concept);
+    }
+  }
+  return derived;
+}
+
 export function parseChunkContent(
   chunk: RawChapterChunk,
   index: number,
@@ -208,6 +251,7 @@ export function parseChunkContent(
     estimatedMinutes: Math.max(1, Math.round(proseWords / 150)),
     blocks,
     reviewableText,
-    keyIdeas: chunk.keyIdeas ?? []
+    keyIdeas: chunk.keyIdeas ?? [],
+    keyConcepts: extractKeyConcepts(chunk)
   };
 }

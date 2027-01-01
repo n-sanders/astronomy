@@ -1,0 +1,856 @@
+{
+  "title": "Chapter 10 - Deep Sky Wonders",
+  "source": "Chapter_10_Deep_Sky_Reading_Edition.txt",
+  "sourceSHA256": "c5c24fedfc610315224a82bb105f61a1c6219a13dceed0b93480691084da75e3",
+  "chunks": [
+    {
+      "id": "deep-sky-01",
+      "title": "Two dippers and a guide to north",
+      "keyIdeas": [
+        "Distinguish an asterism from a constellation.",
+        "Explain how the Pointers lead to Polaris.",
+        "Relate circumpolar visibility to latitude and Earth’s rotation."
+      ],
+      "content": [
+        {
+          "file": "Chapter_10_Telescope.png",
+          "caption": "The narrow eyepiece and large front lens lie along the same straight tube.",
+          "credit": "AI illustration reused from Chapter 1"
+        },
+        {
+          "text": "Explore"
+        },
+        {
+          "text": "1. Why did a comet hunter make a list of deep sky wonders?\n2. What makes a dark patch called a Coalsack?\n3. What is the Local Group?"
+        },
+        {
+          "text": "One of the best introductions to the northern night sky is the Big Dipper. The four stars of the bowl and three stars of the handle make the Big Dipper easy to spot. The bowl and handle have reminded different people of very different things. Some see a plow. Others see part of a great bear. The Bible mentions the Bear and its young in Job 38:32."
+        },
+        {
+          "text": "The Big and Little Dippers are not constellations. They are star groupings called asterisms. They are members of the constellations of Ursa Major and Ursa Minor. An asterism is a recognizable pattern of stars. Astronomers divide the whole sky into 88 constellations, each a region with definite boundaries. Ursa Major means Great Bear. Ursa Minor means Little Bear."
+        },
+        {
+          "file": "Chapter_10_Pointers.png",
+          "caption": "The Big Dipper is at left. From Merak follow the outer edge of its bowl through Dubhe. The dashed line continues toward Polaris at the tip of the Little Dipper’s handle.",
+          "credit": "Original teaching diagram, not to scale"
+        },
+        {
+          "text": "Find the two stars on the side of the Big Dipper’s bowl farthest from the handle. They are the Pointers. Start at Merak and draw an imaginary line through Dubhe. Continue about five times the distance between the two. You have found Polaris. It is less than one degree from the north celestial pole. Polaris is at the end of the handle of the Little Dipper."
+        },
+        {
+          "text": "The north celestial pole is the point toward which Earth’s north axis aims. As Earth turns, the Dippers appear to circle this point. A star that stays above your horizon all the way around is circumpolar for you. Far enough north, all seven stars of the Big Dipper are circumpolar. Travel south and some of them dip below the horizon. Turn the chart to match the sky. The Pointers still work."
+        }
+      ]
+    },
+    {
+      "id": "deep-sky-02",
+      "title": "A surprise in the handle",
+      "keyIdeas": [
+        "Describe how observing equipment changes the view of Mizar.",
+        "Convert degrees to arcminutes and arcminutes to arcseconds.",
+        "Use angular separation and magnification to compare two pairs."
+      ],
+      "content": [
+        {
+          "text": "Look at the star in the crook of the handle of the Dipper. How many stars do you see there? If the sky is clear and your eyes are sharp, you may see a faint star very close to a brighter one. The bright star is Mizar. Its neighbor is Alcor. Together the pair is sometimes called the Horse and Rider."
+        },
+        {
+          "text": "In one Mi’kmaq story, hunters follow a bear across the sky. Chickadee carries a cooking pot. Mizar and Alcor mark the hunter and his pot. Look again with binoculars. A much fainter star lies between the two and off to one side. A small telescope reveals another surprise. Mizar itself separates into two points of light."
+        },
+        {
+          "file": "Chapter_10_Mizar.png",
+          "caption": "The pair near the upper right of the photograph is enlarged in the sketch. Mizar itself splits in two. Alcor is farther away, with a dim star off to one side.",
+          "credit": "Deep Sky Wonders, p. 119 (supplied PDF) / Original schematic based on the book’s inset"
+        },
+        {
+          "text": "Astronomers measure the angular size of an object in the sky in degrees, minutes, and seconds. Moving through a complete circle is 360 degrees. From horizon to directly overhead is 90 degrees. A degree contains 60 minutes of arc, also called arcminutes. Each arcminute contains 60 seconds of arc, or arcseconds. These are measures of angle. The moon is about 30 minutes of arc in diameter."
+        },
+        {
+          "file": "Chapter_10_Angles.png",
+          "caption": "The Moon’s apparent width is about 30 arcminutes. Mizar and Alcor are about 12 arcminutes apart. At the same scale the 14-arcsecond separation within Mizar is a tiny sliver.",
+          "credit": "Original teaching diagram, not to scale"
+        },
+        {
+          "text": "Mizar and Alcor are almost 12 arcminutes apart. The two points in Mizar are only about 14 arcseconds apart. How much magnification would make those two look about as far apart as Mizar and Alcor look to the unaided eye?"
+        },
+        {
+          "text": "Multiply 12 by 60 to get 720 arcseconds. At 50 power, 14 arcseconds appears about 700 arcseconds wide. That is quite close to 720. The telescope changes the angle you see. The stars stay right where they are."
+        }
+      ]
+    },
+    {
+      "id": "deep-sky-03",
+      "title": "Neighbors or a chance alignment?",
+      "keyIdeas": [
+        "Distinguish an optical double from a binary.",
+        "Explain why resolving a pair does not establish that the stars orbit together.",
+        "Use distance and changes in position as evidence for a physical pair."
+      ],
+      "content": [
+        {
+          "text": "Some star pairs are along the same line of sight as seen from Earth, but they are far away from one another. In that case, they are optical double stars — they merely look close together. Imagine seeing a porch light beside a streetlight. Take a few steps to the side and you may discover that one is just across the road and the other is a block away."
+        },
+        {
+          "text": "In a binary system gravity holds two stars together. They orbit a common center of mass. Astronomers compare distances and track the stars over many years to see whether they move as a pair. The two points of Mizar are part of a remarkable multiple system. Each of those points itself hides a pair of stars."
+        },
+        {
+          "text": "The word “visual” in “visual binary” tells us that we can see two separate points, sometimes only with a telescope. The word binary tells us what gravity is doing. Seeing two points on a single night cannot settle the second question."
+        },
+        {
+          "text": "One beautiful pair is found in Cygnus the Swan. Remember the Northern Cross? Deneb, a first-magnitude star, is at the top of the cross. At the foot of the cross is Albireo. Albireo is made of a bright, yellow star and a contrasting blue companion. The pair is separated by about 35 arcseconds. Notice how much we can learn from a look through the eyepiece, and how much we still have to measure."
+        }
+      ]
+    },
+    {
+      "id": "deep-sky-04",
+      "title": "The brightness scale runs backward",
+      "keyIdeas": [
+        "Order objects by apparent magnitude, including negative values.",
+        "Explain why a five-magnitude difference means a factor of 100.",
+        "Estimate a brightness ratio from the difference between two magnitudes."
+      ],
+      "content": [
+        {
+          "text": "Most of the Big Dipper’s stars are roughly second magnitude. Why is the Little Dipper harder to trace than the Big Dipper? Several of its stars are faint. A number called apparent magnitude tells how bright a star looks from Earth."
+        },
+        {
+          "text": "The old system of magnitudes is associated with the Greek astronomer Hipparchus. The brightest stars belonged to the first class. Stars just barely visible on a dark, clear night belonged to the sixth. The larger the number, the dimmer the star."
+        },
+        {
+          "text": "Astronomers later put this scale on a precise footing. A difference of five magnitudes means that the brighter object sends us 100 times as much light. Each step toward a brighter star multiplies the light we receive by about 2.512."
+        },
+        {
+          "file": "Chapter_10_Magnitude.png",
+          "caption": "A magnitude 1 star delivers 100 times as much light as a magnitude 6 star. Each step toward a smaller magnitude number multiplies the light by about 2.512.",
+          "credit": "Original teaching diagram, not to scale"
+        },
+        {
+          "text": "A fifth-magnitude star is 2.512 times brighter than a sixth-magnitude star. A fourth-magnitude star sends us about 2.512 × 2.512, or 6.3 times as much light as a sixth-magnitude star. Compare a magnitude 2 star with a magnitude 5 star. Three steps give about 2.512 × 2.512 × 2.512, or nearly 16."
+        },
+        {
+          "text": "The modern scale goes right past first magnitude. A star of magnitude 0 looks brighter than one of magnitude 1. A planet shining at magnitude −3 looks brighter still. Think of walking down a flight of stairs toward a light. As the step numbers get smaller, the light gets brighter."
+        }
+      ]
+    },
+    {
+      "id": "deep-sky-05",
+      "title": "Put the stars at the same distance",
+      "keyIdeas": [
+        "Explain why apparent brightness alone can mislead us.",
+        "Describe the standard distance for absolute magnitude.",
+        "Predict how moving a star closer or farther would change its apparent magnitude."
+      ],
+      "content": [
+        {
+          "text": "Imagine a flashlight a few feet away and a lighthouse miles out to sea. The flashlight might look brighter to you. Which would look brighter if you could put them side by side?"
+        },
+        {
+          "text": "Astronomers make that comparison by calculating how bright each star would look from the same distance. The agreed distance is 10 parsecs, about 32.6 light-years. The apparent magnitude a star would have at that distance is its absolute magnitude. To compare visible light, use the same range of colors for both stars."
+        },
+        {
+          "text": "Our Sun looks dazzling because it is so near. At the standard distance, it would be a rather faint fifth-magnitude star, about +4.8. Under a dark sky you could see it without a telescope, but it would hardly attract attention."
+        },
+        {
+          "text": "Rigel, the blue-white star in Orion, is hundreds of light-years away. Bring it to the standard distance and it would outshine the Sun placed beside it. Polaris, too, would look much brighter than it does from here. Moving a star in our imagination changes the amount of light reaching us. Its own light output stays the same."
+        }
+      ]
+    },
+    {
+      "id": "deep-sky-06",
+      "title": "Seven Sisters and a cloud of dust",
+      "keyIdeas": [
+        "Recognize the Pleiades as an open cluster.",
+        "Distinguish a foreground star from a cluster member.",
+        "Explain why a wide field and averted vision can reveal different details."
+      ],
+      "content": [
+        {
+          "text": "In addition to double stars, astronomers have also found star clusters. On a Northern Hemisphere winter evening, look for Taurus the Bull. Aldebaran is the brightest star in the constellation of Taurus. Orange Aldebaran marks the bull’s eye. A V of stars outlines the face. Most of the prominent stars in the V belong to a cluster called the Hyades. Aldebaran looks as though it belongs, but it is closer to us."
+        },
+        {
+          "text": "The Pleiades make a spot on the bull’s shoulder. This little group is also known as the Seven Sisters. How many can you see? The answer depends on your eyesight, the darkness of the sky and the amount of haze in the air."
+        },
+        {
+          "file": "Chapter_10_Pleiades.png",
+          "caption": "Several bright stars in the Pleiades shine through faint wisps of reflected light. Look between them for many fainter stars.",
+          "credit": "Chapter 8, p. 98 (supplied PDF)"
+        },
+        {
+          "text": "When trying to glimpse a faint star, look slightly to one side. This puts a more sensitive part of your eye into use. Astronomers call this averted vision. Now try binoculars. Dozens of points may come into view. Low magnification lets you see the pattern of the cluster all at once."
+        },
+        {
+          "text": "The Pleiades are an open cluster. Its stars formed together and move through the galaxy as a family. In photographs, some of the stars seem to trail wispy blue veils. Nearby dust scatters starlight toward us. We call such a cloud a reflection nebula."
+        },
+        {
+          "file": "Chapter_10_Merope.jpg",
+          "caption": "Light from Merope enters from the top of this Hubble image. It illuminates wisps of dust near one star in the Pleiades.",
+          "credit": "NASA / Hubble Heritage Team (STScI/AURA), G. Herbig and T. Simon",
+          "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-45/"
+        }
+      ]
+    },
+    {
+      "id": "deep-sky-07",
+      "title": "The comet hunter’s list",
+      "keyIdeas": [
+        "Explain why Charles Messier recorded objects that stayed put.",
+        "Use an M number as a catalog address.",
+        "Describe why an open cluster can gradually lose members."
+      ],
+      "content": [
+        {
+          "text": "Suppose you are searching for a comet. In the telescope you find a faint patch of light with a hazy edge. Have you made a discovery? On another night you check again. The patch is in just the same place among the stars."
+        },
+        {
+          "text": "Charles Messier was a French comet hunter in the 1700s. He began keeping track of objects that might fool him or another observer. Instead of wasting time on the same patch again, he could check his list. Other observers, including Pierre Méchain, contributed discoveries too."
+        },
+        {
+          "text": "Messier’s published list grew to 103 entries. Later astronomers added seven more from historical observations, bringing the modern catalog to 110. The letter M followed by a number gives an object’s address in the catalog. The Pleiades are M45. The Beehive open cluster is number 44 on Messier’s list. Look for M44 in Cancer the Crab. Under a dark sky you may see a hazy spot. Binoculars turn it into a swarm of stars."
+        },
+        {
+          "file": "Chapter_10_Beehive.png",
+          "caption": "Bright stars are scattered loosely across the Beehive Cluster. The wide field shows much more space between them than in a globular cluster.",
+          "credit": "Deep Sky Wonders, p. 122 (supplied PDF)"
+        },
+        {
+          "text": "The Beehive and the Pleiades are both open clusters. Their stars are spread out compared with the stars in a globular cluster. The gravitational pull of the rest of the galaxy and encounters with neighboring objects can gradually draw members away. Over a long time an open cluster may lose its identity."
+        }
+      ]
+    },
+    {
+      "id": "deep-sky-08",
+      "title": "A globe full of stars",
+      "keyIdeas": [
+        "Compare the shapes and crowding of open and globular clusters.",
+        "Explain why a cluster’s center can look like a continuous glow.",
+        "Distinguish the direction of a cluster from its distance."
+      ],
+      "content": [
+        {
+          "text": "A second kind of star cluster looks very different. Think back to Omega Centauri in the last chapter. Gravity holds millions of stars in a great rounded swarm. A group like this is called a globular cluster. Omega Centauri is the brightest globular cluster in our night sky."
+        },
+        {
+          "text": "For many northern observers the great cluster in Hercules is easier to find. Four stars, called the Keystone, make up the main body of Hercules. Look along the western side of the Keystone, about a third of the way from Eta Herculis toward Zeta Herculis. A fuzzy ball in binoculars marks the position of M13."
+        },
+        {
+          "file": "Chapter_10_Hercules.png",
+          "caption": "M13 forms a round glow with a bright center and scattered outer stars.",
+          "credit": "Deep Sky Wonders, p. 123 (supplied PDF)"
+        },
+        {
+          "text": "The label “in Hercules” tells which way to look. It does not put M13 at the same distance as the stars outlining the Keystone. The cluster is more than 20,000 light-years away."
+        },
+        {
+          "file": "Chapter_10_M13.jpg",
+          "caption": "Hubble resolves a crowded field of pale blue, orange and white stars in M13. Many more stars overlap along our line of sight near the center.",
+          "credit": "NASA, ESA, Hubble Heritage Team (STScI/AURA), C. Bailyn, W. Lewin, A. Sarajedini and W. van Altena",
+          "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-13/"
+        },
+        {
+          "text": "Imagine looking through a forest. Along a line through the middle you see more trunks than along a line grazing its edge. In a globular cluster the stars are also more crowded toward the center. So many stars contribute light to a small part of our view that the center seems almost solid in a small instrument. Hubble separates that glow into a multitude of stars."
+        }
+      ]
+    },
+    {
+      "id": "deep-sky-09",
+      "title": "A hole in the Milky Way?",
+      "keyIdeas": [
+        "Explain why the Milky Way appears as a band.",
+        "Describe how dust can make a well-populated region look empty.",
+        "Explain how hidden stars biased Herschel’s map."
+      ],
+      "content": [
+        {
+          "text": "The Milky Way is a faint, luminous band across the sky. On a dark, moonless evening in northern summer you can trace it through Cygnus the Swan and past Aquila the Eagle toward Sagittarius the Archer. We live inside a flattened disk of stars. Look along the disk and you see the combined light of many distant stars."
+        },
+        {
+          "text": "Scanning along the Milky Way with binoculars, you can spot dark blots that look like holes in space. One dark stretch near Deneb in Cygnus is sometimes called the Northern Coalsack. Farther south a different dark cloud, the famous Coalsack Nebula, lies beside the Southern Cross. The picture shows the southern one."
+        },
+        {
+          "file": "Chapter_10_Coalsack.png",
+          "caption": "A dark, irregular patch interrupts a rich stretch of the southern Milky Way. Dust blocks the light of stars farther away.",
+          "credit": "Deep Sky Wonders, p. 123 (supplied PDF)"
+        },
+        {
+          "text": "Is that really a hole? Fine grains of dust mixed with gas absorb and scatter visible light. Some stars lie in front of the cloud. Others, behind it, are hidden from us. Such a patch is called a dark nebula."
+        },
+        {
+          "text": "William Herschel counted the stars he could see in many directions to work out the shape of our galaxy. His map placed the Sun near the middle. But he could count only stars whose light reached him. A cloud could make the stars seem to run out long before he reached the edge of the disk."
+        },
+        {
+          "file": "Chapter_10_Sombrero.jpg",
+          "caption": "A dark band cuts across the bright bulge of M104, the Sombrero Galaxy. Its disk appears nearly edge-on.",
+          "credit": "NASA and the Hubble Heritage Team (STScI/AURA)",
+          "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-104/"
+        },
+        {
+          "text": "Look at the dark band in the Sombrero Galaxy, M104. Here we can see from outside another galaxy how a lane of dust stands out against a bright background."
+        }
+      ]
+    },
+    {
+      "id": "deep-sky-10",
+      "title": "Where is the center of our galaxy?",
+      "keyIdeas": [
+        "Describe how Shapley used globular clusters to find the direction of the galactic center.",
+        "Explain how variable stars help astronomers estimate distances.",
+        "Describe the Sun’s location in the Milky Way."
+      ],
+      "content": [
+        {
+          "text": "Harlow Shapley came to astronomy by a roundabout route. As a young man he worked for a newspaper. He went to the University of Missouri intending to study journalism. When the program was not yet ready, he chose astronomy. He went on to Princeton and then to Mount Wilson Observatory in California."
+        },
+        {
+          "text": "Globular clusters helped reveal the size and shape of our Milky Way galaxy. Many globular clusters lie well above or below the dusty disk of our galaxy. Shapley noticed that a surprising number appeared in the direction of Sagittarius. Were the clusters really concentrated there, or did they just happen to lie along the same line of sight?"
+        },
+        {
+          "text": "He needed distances. One clue came from variable stars in the clusters. For certain kinds of variable stars, timing a cycle of brightening and dimming helps astronomers estimate the star’s light output. Comparing that estimate with the light that reaches Earth gives a clue to distance."
+        },
+        {
+          "file": "Chapter_10_Shapley.png",
+          "caption": "In this invented side view, clusters surround the center of the galaxy above and below its disk. The Sun lies off to the right. The clusters are not centered on the Sun.",
+          "credit": "Original teaching diagram, not to scale"
+        },
+        {
+          "text": "By 1918 Shapley had mapped the distribution of the clusters. Their great swarm appeared to be centered far from the Sun, toward Sagittarius. His distances needed revision, but his main conclusion stood."
+        },
+        {
+          "text": "Today we picture the Milky Way as a barred spiral with a broad disk of stars roughly 100,000 light-years across. The Sun is about 26,000 light-years from the center, in a feature called the Orion Spur. We live well away from the hub."
+        }
+      ]
+    },
+    {
+      "id": "deep-sky-11",
+      "title": "Two spiral neighbors",
+      "keyIdeas": [
+        "Compare the viewing angles of Andromeda and Triangulum.",
+        "Explain why a galaxy with a bright total magnitude can be hard to see.",
+        "Distinguish a galaxy’s nucleus from its much larger disk."
+      ],
+      "content": [
+        {
+          "text": "Trying to map our galaxy from inside it is like trying to draw the outline of a forest while standing among the trees. Fortunately, we can study other galaxies from outside."
+        },
+        {
+          "text": "One of the easiest to find is M31 in Andromeda. On a clear, dark autumn evening in the Northern Hemisphere, it looks like a pale smudge. You are looking across about 2½ million light-years. The light entering your eye tonight started on its journey long before anyone built a telescope."
+        },
+        {
+          "file": "Chapter_10_Andromeda.png",
+          "caption": "The bright center of the Andromeda Galaxy lies inside a long oval crossed by curving dark dust lanes.",
+          "credit": "Deep Sky Wonders, p. 124 (supplied PDF)"
+        },
+        {
+          "text": "We look at Andromeda’s disk at a slant. The bright central region is easiest to see. Photographs trace the fainter disk across roughly three degrees, about six full Moons laid side by side. A wide view helps you take in the whole galaxy. A narrow view shows details within it."
+        },
+        {
+          "file": "Chapter_10_M31.jpg",
+          "caption": "A Hubble panorama stretches from the bright inner region of Andromeda toward blue star-forming regions in the disk.",
+          "credit": "NASA, ESA, B. F. Williams, Z. Chen, L. C. Johnson and J. DePasquale (STScI)",
+          "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/"
+        },
+        {
+          "text": "M33 in Triangulum is another well-known spiral galaxy. We see its spiral pattern more nearly face-on. M33 is a good test of what a magnitude number tells you. Its total light is comparable to the light of a star of about magnitude 6. But the star puts almost all its light into one point. M33 spreads its light over a large patch of sky."
+        },
+        {
+          "file": "Chapter_10_M33.png",
+          "caption": "In this ultraviolet view, scattered bright knots outline the loose spiral pattern of M33. Its disk faces us more directly than Andromeda’s.",
+          "credit": "Deep Sky Wonders, p. 125 (supplied PDF)"
+        },
+        {
+          "text": "That makes the galaxy hard to pick out against a bright background. Astronomers call the brightness per patch of sky the surface brightness. A dark sky and binoculars can help more than increasing the magnification."
+        }
+      ]
+    },
+    {
+      "id": "deep-sky-12",
+      "title": "Our address in the Local Group",
+      "keyIdeas": [
+        "Distinguish a group of galaxies from a cluster of stars.",
+        "Name the three largest galaxies of the Local Group.",
+        "Explain what looking farther into space tells us about the past."
+      ],
+      "content": [
+        {
+          "text": "The Milky Way, Andromeda and Triangulum are the three largest galaxies in a family called the Local Group. Gravity connects them with dozens of smaller galaxies. The Large and Small Magellanic Clouds that we met in the last chapter belong to this family."
+        },
+        {
+          "text": "Take a moment to sort the names. The Pleiades are a cluster of stars inside our galaxy. The Milky Way is a galaxy containing many star clusters. The Local Group is a group of galaxies. The Local Group is not the end of the universe but only a small neighborhood embedded in a much larger universe."
+        },
+        {
+          "file": "Chapter_10_Deep_Field.jpg",
+          "caption": "Hubble’s deep field shows an extraordinary number of tiny ellipses, disks and irregular patches. Most are distant galaxies.",
+          "credit": "NASA, ESA, H. Teplitz, M. Rafelski, A. Koekemoer, R. Windhorst and Z. Levay",
+          "source": "https://science.nasa.gov/image-detail/hubble-ultra-deep-field/"
+        },
+        {
+          "text": "The Hubble Space Telescope collected light again and again from one tiny patch of sky. In the Ultra Deep Field, thousands of galaxies appeared. Some look like needles. Others look like tiny colored ovals. The light from many of them has been traveling for billions of years."
+        },
+        {
+          "text": "Looking farther into space also means looking farther back in time. There is a limit to how far we can see because light has had only a finite time to reach us. That tells us about the observable universe. It does not show us a wall where space ends."
+        }
+      ]
+    },
+    {
+      "id": "deep-sky-13",
+      "title": "A nursery in Orion’s sword",
+      "keyIdeas": [
+        "Locate the Orion Nebula relative to Orion’s Belt.",
+        "Distinguish emission from reflected starlight.",
+        "Explain why photographs and sketches of one nebula show different amounts of detail."
+      ],
+      "content": [
+        {
+          "text": "Dust can hide stars, and dust can reflect starlight. Gas can also give off light of its own. One of the best-known emission nebulas is the Orion Nebula. Look for Orion on a Northern Hemisphere winter evening. Reddish Betelgeuse and blue-white Rigel mark opposite corners. Three stars in a short line make the famous belt."
+        },
+        {
+          "text": "Below the belt hangs the sword. The Great Nebula of Orion (M42) appears to the unaided eye as a misty star in the middle of the sword of Orion. Messier drew what he could see through his telescope. Compare his drawing with the photograph made more than a century later."
+        },
+        {
+          "file": "Chapter_10_Sketch.png",
+          "caption": "Messier drew a bright, uneven patch within a circular field, recording the positions of stars around the Orion Nebula.",
+          "credit": "Deep Sky Wonders, p. 127 (supplied PDF)"
+        },
+        {
+          "file": "Chapter_10_Orion1883.png",
+          "caption": "An 1883 exposure of Orion brings out faint outer wisps but merges much of the bright central region into white.",
+          "credit": "Deep Sky Wonders, p. 127 (supplied PDF)"
+        },
+        {
+          "text": "A camera can collect light for much longer than your eye can. The old photograph brings out faint wisps, but the bright middle looks washed out. Modern astronomers can combine exposures to show both bright and faint regions."
+        },
+        {
+          "file": "Chapter_10_Full_Disk_Orion.jpg",
+          "caption": "In Hubble’s mosaic of M42, bright young stars shine in a luminous cavity bordered by dark dust and curving clouds of gas.",
+          "credit": "NASA, ESA, M. Robberto and Hubble Orion Treasury Project Team",
+          "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-42/"
+        },
+        {
+          "text": "Near the middle of M42 is a little group of hot young stars called the Trapezium. Their ultraviolet light gives enough energy to knock electrons away from atoms in the surrounding gas. When electrons rejoin atoms and settle into lower energy levels, light is given off. A cloud shining in this way is an emission nebula."
+        },
+        {
+          "text": "New stars are forming in the Orion region. In the next two wonders we will see gas lit by stars near the ends of their lives."
+        }
+      ]
+    },
+    {
+      "id": "deep-sky-14",
+      "title": "The Ring and the Dumbbell",
+      "keyIdeas": [
+        "Explain the historical name planetary nebula.",
+        "Describe how a Sun-like star sheds its outer layers.",
+        "Connect a hot central remnant with the glow of the surrounding gas."
+      ],
+      "content": [
+        {
+          "text": "Early telescope users saw little round disks that reminded them of planets. They called them planetary nebulae. The name stuck, although a planetary nebula is a stage in the life of a star."
+        },
+        {
+          "text": "When a star like the Sun grows old, it swells into a red giant. Over time it loses its outer layers. The hot core left behind shines on the expanding gas. Ultraviolet light from the core makes the gas glow. The exposed core eventually cools as a white dwarf."
+        },
+        {
+          "text": "One of the best-known planetary nebulas is the Ring Nebula in the constellation of Lyra the Harp. Its catalog number is M57. In a small telescope it can look like a tiny smoke ring. The faint central star is much harder to see than the glowing gas around it."
+        },
+        {
+          "file": "Chapter_10_Ring.jpg",
+          "caption": "An orange oval surrounds a blue interior. A tiny hot central star lights up the expanding gas of the Ring Nebula.",
+          "credit": "NASA, ESA and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration",
+          "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-57/"
+        },
+        {
+          "text": "The Dumbbell planetary nebula (M27) is in Vulpecula. Vulpecula means Little Fox. In a wide enough view, the two bright lobes of M27 suggest the weights on the ends of a dumbbell. The close-up below shows what a small part of that glow looks like."
+        },
+        {
+          "file": "Chapter_10_Dumbbell.jpg",
+          "caption": "This close-up shows a small part of M27. Dark knots stand out against luminous gas. The full two-lobed outline lies outside the frame.",
+          "credit": "NASA/ESA and the Hubble Heritage Team (STScI/AURA)",
+          "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-27/"
+        },
+        {
+          "text": "The Ring and Dumbbell have different outlines. The way gas spreads out and the direction from which we see it both help determine the shape we see."
+        }
+      ]
+    },
+    {
+      "id": "deep-sky-15",
+      "title": "A guest star that left a record",
+      "keyIdeas": [
+        "Distinguish a supernova remnant from a planetary nebula.",
+        "Combine an old observing record with evidence of expansion.",
+        "Explain how different catalogs can describe the same object."
+      ],
+      "content": [
+        {
+          "text": "The Crab Nebula, M1 in Taurus, has a different story. In 1054 Chinese astronomers recorded a brilliant guest star. For a time it could even be seen in daylight. The star eventually faded from sight. What was left behind?"
+        },
+        {
+          "file": "Chapter_10_Crab.png",
+          "caption": "The book’s view of M1 shows a tangle of pale filaments across a diffuse glow.",
+          "credit": "Deep Sky Wonders, p. 128 (supplied PDF)"
+        },
+        {
+          "text": "In the same part of the sky we find a web of glowing filaments. The sketch by Lord Rosse that we saw in Chapter 8 suggested a crab. Photographs taken several years apart showed that the Crab Nebula was expanding. Compare the filaments in photographs taken years apart. If they are moving outward today, they must once have been closer together."
+        },
+        {
+          "file": "Chapter_10_Crab_Color.jpg",
+          "caption": "Hubble’s color image separates the branching orange filaments of the Crab from the blue glow powered by a rapidly spinning neutron star.",
+          "credit": "NASA, ESA, J. Hester and A. Loll (ASU)",
+          "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/"
+        },
+        {
+          "text": "The location, expansion and old observing records connect M1 with the supernova of 1054. A massive star’s core collapsed and its outer layers exploded outward. At the center is a pulsar, a rapidly spinning neutron star. Its energy helps power the blue glow inside the expanding debris."
+        },
+        {
+          "text": "Compare the Crab with the Ring. Both contain glowing gas. One surrounds the remains of a massive star that exploded. The other came from the outer layers shed by a star much more like our Sun."
+        },
+        {
+          "text": "Only a few of the 110 Messier objects have appeared in this chapter. The New General Catalogue has more than 7,000 entries. The Crab is both M1 and NGC 1952. Two addresses, one object! In the next chapter we will see how astronomers learn what distant stars are made of without ever touching them."
+        }
+      ]
+    }
+  ],
+  "appendix": [
+    "Discover (answers to Explore)",
+    "1. Charles Messier wanted to avoid confusing familiar hazy objects with comets.\n2. Dust in a cloud blocks and scatters the light of more distant stars.\n3. A family of galaxies held together by gravity, including the Milky Way, Andromeda and Triangulum.",
+    "Questions",
+    "1. True or false? All seven stars of the Big Dipper are first-magnitude stars.",
+    "2. How wide does the Moon appear in the sky?\n   A. About 30 arcminutes\n   B. About 30 degrees",
+    "3. What do astronomers call the Big Dipper pattern within Ursa Major?\n   A. An asterism\n   B. An entire constellation",
+    "4. Which constellation contains the Little Dipper?\n   A. Ursa Major\n   B. Ursa Minor",
+    "5. What do we call two stars bound by gravity that orbit their common center of mass?\n   A. A binary system\n   B. An optical double",
+    "6. At a location where a star circles the celestial pole without setting, what is it called?\n   A. Circumpolar\n   B. An equatorial star",
+    "7. Which kind of object is the Pleiades?\n   A. A double star\n   B. A globular cluster\n   C. A galaxy\n   D. An open cluster",
+    "8. True or false? A first-magnitude star sends us six times as much light as a sixth-magnitude star.",
+    "9. True or false? An object of apparent magnitude −3 looks brighter than one of magnitude +4.",
+    "10. Charles Messier was a French _____ hunter.",
+    "11. Which globular cluster is the brightest in our night sky?\n   A. Alpha Centauri\n   B. Beta Centauri\n   C. Omega Centauri\n   D. Proxima Centauri",
+    "12. What limited William Herschel’s map of the Milky Way?\n   A. Dust hid distant stars\n   B. City lights alone\n   C. His clock ran slowly\n   D. He counted only planets",
+    "13. How did Harlow Shapley locate the direction of our galaxy’s center?\n   A. Comparing the shapes of other galaxies\n   B. Counting stars in the Big Dipper\n   C. Mapping globular clusters in three dimensions\n   D. Photographing the sky in X-rays",
+    "Explore More",
+    "Research the life of Harlow Shapley and write a two-page biography that summarizes his astronomical achievements.",
+    "Choose two seafaring traditions, such as Phoenician sailing and Pacific Island navigation. Research how mariners used stars to find directions at sea. How would the stars available to them depend on latitude?",
+    "Use monthly star charts for one northern location. Choose the same local standard time each month, such as 9 p.m., and face north. Sketch the Big Dipper in four seasons. When is the bowl highest above Polaris? When is it lowest? When is it east or west of Polaris? Check whether any stars drop below the horizon.",
+    "What is precession of the equinoxes? What causes it? Which ancient astronomer is usually credited with recognizing it? How does precession change the position of the north celestial pole among the stars? Has Polaris always been the North Star? How does precession change which constellations are visible at a given season over thousands of years?"
+  ],
+  "chapterReview": {
+    "discoverAnswers": [
+      {
+        "number": 1,
+        "text": "Charles Messier wanted to avoid confusing familiar hazy objects with comets."
+      },
+      {
+        "number": 2,
+        "text": "Dust in a cloud blocks and scatters the light of more distant stars."
+      },
+      {
+        "number": 3,
+        "text": "A family of galaxies held together by gravity, including the Milky Way, Andromeda and Triangulum."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ch10-q1",
+        "number": 1,
+        "prompt": "All seven stars of the Big Dipper are first-magnitude stars.",
+        "answer": "False",
+        "explanation": "Most are closer to second magnitude. Their pattern makes them easy to recognize.",
+        "relatedChunkId": "deep-sky-04",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch10-q2",
+        "number": 2,
+        "prompt": "How wide does the Moon appear in the sky?",
+        "answer": "A",
+        "explanation": "Half a degree equals 30 arcminutes.",
+        "relatedChunkId": "deep-sky-02",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "About 30 arcminutes"
+          },
+          {
+            "key": "B",
+            "label": "About 30 degrees"
+          }
+        ]
+      },
+      {
+        "id": "ch10-q3",
+        "number": 3,
+        "prompt": "What do astronomers call the Big Dipper pattern within Ursa Major?",
+        "answer": "A",
+        "explanation": "An asterism is a recognizable pattern of stars.",
+        "relatedChunkId": "deep-sky-01",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "An asterism"
+          },
+          {
+            "key": "B",
+            "label": "An entire constellation"
+          }
+        ]
+      },
+      {
+        "id": "ch10-q4",
+        "number": 4,
+        "prompt": "Which constellation contains the Little Dipper?",
+        "answer": "B",
+        "explanation": "Ursa Minor means Little Bear.",
+        "relatedChunkId": "deep-sky-01",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Ursa Major"
+          },
+          {
+            "key": "B",
+            "label": "Ursa Minor"
+          }
+        ]
+      },
+      {
+        "id": "ch10-q5",
+        "number": 5,
+        "prompt": "What do we call two stars bound by gravity that orbit their common center of mass?",
+        "answer": "A",
+        "explanation": "Chance alignment can make an optical double without a shared orbit.",
+        "relatedChunkId": "deep-sky-03",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "A binary system"
+          },
+          {
+            "key": "B",
+            "label": "An optical double"
+          }
+        ]
+      },
+      {
+        "id": "ch10-q6",
+        "number": 6,
+        "prompt": "At a location where a star circles the celestial pole without setting, what is it called?",
+        "answer": "A",
+        "explanation": "Whether the star stays above the horizon depends on the observer’s latitude.",
+        "relatedChunkId": "deep-sky-01",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Circumpolar"
+          },
+          {
+            "key": "B",
+            "label": "An equatorial star"
+          }
+        ]
+      },
+      {
+        "id": "ch10-q7",
+        "number": 7,
+        "prompt": "Which kind of object is the Pleiades?",
+        "answer": "D",
+        "explanation": "The Seven Sisters belong to a loose group of stars formed together.",
+        "relatedChunkId": "deep-sky-06",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "A double star"
+          },
+          {
+            "key": "B",
+            "label": "A globular cluster"
+          },
+          {
+            "key": "C",
+            "label": "A galaxy"
+          },
+          {
+            "key": "D",
+            "label": "An open cluster"
+          }
+        ]
+      },
+      {
+        "id": "ch10-q8",
+        "number": 8,
+        "prompt": "A first-magnitude star sends us six times as much light as a sixth-magnitude star.",
+        "answer": "False",
+        "explanation": "Five magnitude steps correspond to a factor of 100.",
+        "relatedChunkId": "deep-sky-04",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch10-q9",
+        "number": 9,
+        "prompt": "An object of apparent magnitude −3 looks brighter than one of magnitude +4.",
+        "answer": "True",
+        "explanation": "The smaller magnitude number means a brighter object.",
+        "relatedChunkId": "deep-sky-04",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch10-q10",
+        "number": 10,
+        "prompt": "Charles Messier was a French _____ hunter.",
+        "answer": "comet",
+        "explanation": "He kept a list of objects that might be mistaken for comets.",
+        "relatedChunkId": "deep-sky-07",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "comet",
+          "comet.",
+          "comets"
+        ]
+      },
+      {
+        "id": "ch10-q11",
+        "number": 11,
+        "prompt": "Which globular cluster is the brightest in our night sky?",
+        "answer": "C",
+        "explanation": "Omega Centauri contains millions of stars.",
+        "relatedChunkId": "deep-sky-08",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Alpha Centauri"
+          },
+          {
+            "key": "B",
+            "label": "Beta Centauri"
+          },
+          {
+            "key": "C",
+            "label": "Omega Centauri"
+          },
+          {
+            "key": "D",
+            "label": "Proxima Centauri"
+          }
+        ]
+      },
+      {
+        "id": "ch10-q12",
+        "number": 12,
+        "prompt": "What limited William Herschel’s map of the Milky Way?",
+        "answer": "A",
+        "explanation": "Stars hidden behind clouds could not be counted.",
+        "relatedChunkId": "deep-sky-09",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Dust hid distant stars"
+          },
+          {
+            "key": "B",
+            "label": "City lights alone"
+          },
+          {
+            "key": "C",
+            "label": "His clock ran slowly"
+          },
+          {
+            "key": "D",
+            "label": "He counted only planets"
+          }
+        ]
+      },
+      {
+        "id": "ch10-q13",
+        "number": 13,
+        "prompt": "How did Harlow Shapley locate the direction of our galaxy’s center?",
+        "answer": "C",
+        "explanation": "The swarm of globular clusters is centered toward Sagittarius, away from the Sun.",
+        "relatedChunkId": "deep-sky-10",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Comparing the shapes of other galaxies"
+          },
+          {
+            "key": "B",
+            "label": "Counting stars in the Big Dipper"
+          },
+          {
+            "key": "C",
+            "label": "Mapping globular clusters in three dimensions"
+          },
+          {
+            "key": "D",
+            "label": "Photographing the sky in X-rays"
+          }
+        ]
+      }
+    ],
+    "exploreMore": [
+      {
+        "index": 0,
+        "text": "Research the life of Harlow Shapley and write a two-page biography that summarizes his astronomical achievements."
+      },
+      {
+        "index": 1,
+        "text": "Choose two seafaring traditions, such as Phoenician sailing and Pacific Island navigation. Research how mariners used stars to find directions at sea. How would the stars available to them depend on latitude?"
+      },
+      {
+        "index": 2,
+        "text": "Use monthly star charts for one northern location. Choose the same local standard time each month, such as 9 p.m., and face north. Sketch the Big Dipper in four seasons. When is the bowl highest above Polaris? When is it lowest? When is it east or west of Polaris? Check whether any stars drop below the horizon."
+      },
+      {
+        "index": 3,
+        "text": "What is precession of the equinoxes? What causes it? Which ancient astronomer is usually credited with recognizing it? How does precession change the position of the north celestial pole among the stars? Has Polaris always been the North Star? How does precession change which constellations are visible at a given season over thousands of years?"
+      }
+    ]
+  },
+  "reviewPolicy": {
+    "method": "socratic",
+    "scope": "Use only completed chunks from this sitting. Use their key ideas as goals and their content as context. Exclude the appendix and preview questions.",
+    "modes": [
+      "recall",
+      "understanding",
+      "application",
+      "explanation"
+    ],
+    "guidance": "Invite the learner to explain in their own words. Ask one short follow-up at a time, choosing it from what the learner has already said. Accept evidence across multiple ideas in one response. Probe gaps with hints or a new example. Do not require exact wording, visual identification, or a separate question for every idea.",
+    "assessment": "For each idea, use evidence from the learner alone. Distinguish demonstrated, partial, misconception and not yet evidenced. A missing answer is not evidence of a misconception. Record a brief reason for each judgment."
+  }
+}

@@ -6,6 +6,7 @@ export interface TocChunkItem {
   title: string;
   wordCount: number;
   estimatedMinutes: number;
+  keyConcepts?: string[];
 }
 
 export function TocDrawer({

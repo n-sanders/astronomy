@@ -6,6 +6,10 @@
     {
       "id": "moon-01",
       "title": "Reading the night sky",
+      "keyConcepts": [
+        "Unaided eye vs. magnification",
+        "Constellation patterns"
+      ],
       "content": [
         {
           "file": "Chapter_1_Telescope.png",
@@ -54,6 +58,11 @@
     {
       "id": "moon-02",
       "title": "Finding the lunar seas",
+      "keyConcepts": [
+        "Lunar seas (maria)",
+        "Mare Crisium as a landmark",
+        "Sea of Tranquility and Apollo 11"
+      ],
       "content": [
         {
           "text": "The moon has many interesting features visible to the eyes alone. At first, the moon’s surface may seem a baffling confusion of craters, seas, and mountains. But once an outstanding feature is found, it can serve as a guide to other sights. Such a guidepost is Mare Crisium — the Sea of Crises."
@@ -99,6 +108,11 @@
     {
       "id": "moon-03",
       "title": "Reading shadows and craters",
+      "keyConcepts": [
+        "The lunar terminator",
+        "Shadows and surface relief",
+        "Lunar craters"
+      ],
       "content": [
         {
           "text": "Shadows are as important as light to reveal small features on the moon. Shadows make details more easily seen. Watch for smaller features when they fall along the terminator — the line dividing light from dark. Near the terminator, shadows give a contrast that makes details more easily seen."
@@ -156,6 +170,10 @@
     {
       "id": "moon-04",
       "title": "Can a spacecraft stand on lunar dust?",
+      "keyConcepts": [
+        "Lunar dust depth",
+        "Testing predictions with Surveyor 1"
+      ],
       "content": [
         {
           "text": "In the 1960s, the United States prepared for astronauts to land on the moon. Before the moon shot, the United States sent unmanned vehicles to test the moon’s surface."
@@ -194,6 +212,11 @@
     {
       "id": "moon-05",
       "title": "The Great Moon Hoax",
+      "keyConcepts": [
+        "The Great Moon Hoax",
+        "Independent confirmation",
+        "Checking original sources"
+      ],
       "content": [
         {
           "text": "One of the most outlandish and famous hoaxes of all time involved the moon. The word hoax means to trick people into believing as true something that is false. The moon has no seas of water, although early astronomers did not know this. The fact that the features were named maria, meaning seas, caused some people to think there might be life on the moon. In 1835, a New York newspaper took advantage of this interest in the moon to boost sales of the paper."
@@ -226,6 +249,11 @@
     {
       "id": "moon-06",
       "title": "Why eclipses happen",
+      "keyConcepts": [
+        "Apparent size vs. distance",
+        "Solar eclipse alignment",
+        "The Moon’s tilted orbit"
+      ],
       "content": [
         {
           "text": "The moon is earth’s only natural satellite. The moon is unusual because of its large size. Its diameter, 2,160 miles across, is a little more than one-fourth the diameter of the earth. Our moon is unusually large compared to the planet it revolves around. When seen from another planet such as Mars, it and the earth would appear as a double planet, unlike anything else in the solar system."
@@ -255,6 +283,11 @@
     {
       "id": "moon-07",
       "title": "Three kinds of solar eclipse",
+      "keyConcepts": [
+        "Partial and total eclipses",
+        "Annular eclipses",
+        "Area of totality"
+      ],
       "content": [
         {
           "text": "A solar eclipse occurs when the shadow of the moon is cast on the earth. People inside the shadow have the light of the sun blocked. The shadow often misses blocking the sun entirely because its orbit may be slightly above or below the ecliptic. The moon blocks part of the sun. It looks like the moon took a bite out of the sun. The result is a partial solar eclipse."
@@ -298,6 +331,11 @@
     {
       "id": "moon-08",
       "title": "The pull of the tides",
+      "keyConcepts": [
+        "Gravitational tidal bulges",
+        "Sun and Moon tidal alignment",
+        "Coastline shape and tidal range"
+      ],
       "content": [
         {
           "text": "The earth’s moon is large enough and close enough to affect the earth itself. It can produce tides. The satellites around other planets are too small, or the planet is too large for the satellite to affect their surface. Not the earth. Our moon can produce tides. (The sun has a role, too.)"
@@ -329,6 +367,11 @@
     {
       "id": "moon-09",
       "title": "Does the far side get sunlight?",
+      "keyConcepts": [
+        "Why one side faces Earth",
+        "Sunlight on the Moon’s far side",
+        "Spacecraft views of the far side"
+      ],
       "content": [
         {
           "text": "If you watch the moon from one night to the next night, you will discover two facts. First, it rises later each night. Second, the moon’s appearance changes. The moon goes through phases that depend upon the position of the sun and moon."
@@ -361,6 +404,12 @@
     {
       "id": "moon-10",
       "title": "Phases and earthshine",
+      "keyConcepts": [
+        "Waxing and waning phases",
+        "First quarter Moon",
+        "Earthshine",
+        "Orbit vs. phase cycle"
+      ],
       "content": [
         {
           "text": "The phases of the moon depend on how much of its lighted side is visible from earth. When the moon is between the sun and the earth, the lighted side faces away from earth, and the unlighted side faces us. It rises with the sun and sets with the sun. This phase is the new moon. The word “new” means a fresh start."
@@ -402,6 +451,11 @@
     {
       "id": "moon-11",
       "title": "Harvest moons and blue moons",
+      "keyConcepts": [
+        "Daily moonrise delays",
+        "Harvest moon and hunter’s moon",
+        "Blue moons"
+      ],
       "content": [
         {
           "text": "On average, the moon rises 50 minutes later each night. However, the delay in rising changes throughout the year. In the fall, the earth’s daylight hours and nighttime hours are equal, but the moon’s orbit is tilted. It is higher in the northern hemisphere at the start of fall, which makes the delay in its rise from one day to the next to be only 30 minutes."
@@ -425,6 +479,11 @@
     {
       "id": "moon-12",
       "title": "How far, how big, how heavy?",
+      "keyConcepts": [
+        "Perigee and apogee",
+        "Diameter vs. volume",
+        "Mass vs. weight in lunar gravity"
+      ],
       "content": [
         {
           "text": "The table “Moon Facts” provides a summary of the data about the moon. The average distance of the moon from the earth is about 240,000 miles, about 10 times around the earth at the equator."
@@ -466,6 +525,11 @@
     {
       "id": "moon-13",
       "title": "Light, heat and lunar facts",
+      "keyConcepts": [
+        "Density",
+        "Albedo",
+        "Lack of atmosphere and temperature swings"
+      ],
       "content": [
         {
           "text": "Density is a measure of mass compared to volume. Water has a density of 1.0 grams per cubic centimeter. The earth has a density 5.5 times that of water, and the moon has a density of 3.3 times that of water. A representative sample of moon material would weigh less than a similarly sized sample of earth material."

@@ -1,0 +1,361 @@
+{
+  "chapter": 5,
+  "title": "Chapter 5 - Saturn",
+  "placement": "Slots follow the order of image descriptions in the reading edition.",
+  "images": [
+    {
+      "slot": 1,
+      "file": "images/Chapter_5_Telescope.png",
+      "title": "The spyglass",
+      "description": "The narrow eyepiece and large front lens lie along the same straight tube.",
+      "width": 1536,
+      "height": 1024,
+      "sources": [
+        {
+          "credit": "AI illustration reused from Chapter 1"
+        }
+      ],
+      "chunkId": "saturn-01"
+    },
+    {
+      "slot": 2,
+      "file": "images/Chapter_5_Full_Disk_Saturn.jpg",
+      "title": "Saturn in sunlight",
+      "description": "A broad band of rings circles pale yellow Saturn. The planet casts a wedge of shadow across the rings.",
+      "width": 3545,
+      "height": 1834,
+      "sources": [
+        {
+          "credit": "NASA/JPL-Caltech/Space Science Institute",
+          "url": "https://science.nasa.gov/saturn/facts/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2024/03/saturn-farewell-pia21345.jpg"
+        }
+      ],
+      "chunkId": "saturn-01"
+    },
+    {
+      "slot": 3,
+      "file": "images/Chapter_5_Triple.png",
+      "title": "Three worlds?",
+      "description": "A large circle with a small circle at either side shows one way Galileo interpreted the blurry view.",
+      "width": 376,
+      "height": 211,
+      "sources": [
+        {
+          "credit": "Saturn, p. 55 (supplied PDF)"
+        }
+      ],
+      "chunkId": "saturn-02"
+    },
+    {
+      "slot": 4,
+      "file": "images/Chapter_5_Handles.png",
+      "title": "A planet with handles",
+      "description": "Two dark openings between the globe and the outer oval give Saturn the look of a cup with two handles.",
+      "width": 439,
+      "height": 218,
+      "sources": [
+        {
+          "credit": "Saturn, p. 55 (supplied PDF)"
+        }
+      ],
+      "chunkId": "saturn-02"
+    },
+    {
+      "slot": 5,
+      "file": "images/Chapter_5_Huygens.png",
+      "title": "One continuous ring",
+      "description": "In Huygens’s sketch the near edge crosses the globe and the far edge passes behind it.",
+      "width": 489,
+      "height": 197,
+      "sources": [
+        {
+          "credit": "Saturn, p. 56 (supplied PDF)"
+        }
+      ],
+      "chunkId": "saturn-03"
+    },
+    {
+      "slot": 6,
+      "file": "images/Chapter_5_Hubble.jpg",
+      "title": "Five views in five years",
+      "description": "From lower left to upper right, Hubble’s views from 1996 through 2000 show the same rings opening from a narrow line into a broad oval.",
+      "width": 1280,
+      "height": 984,
+      "sources": [
+        {
+          "credit": "NASA and the Hubble Heritage Team (STScI/AURA)",
+          "url": "https://science.nasa.gov/asset/hubble/saturn-from-1996-to-2000/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2001/06/STScI-01EVT9M2GP3ZXMVRPXX8DCCR5E.tif"
+        }
+      ],
+      "chunkId": "saturn-04"
+    },
+    {
+      "slot": 7,
+      "file": "images/Chapter_5_Edge.png",
+      "title": "The view along the plane",
+      "description": "Seen almost edge-on, the rings make a thin line that extends beyond Saturn’s bright limb.",
+      "width": 508,
+      "height": 473,
+      "sources": [
+        {
+          "credit": "Saturn, p. 57 (supplied PDF)"
+        }
+      ],
+      "chunkId": "saturn-04"
+    },
+    {
+      "slot": 8,
+      "file": "images/Chapter_5_Mimas_Shadow.png",
+      "title": "A shadow on the rings",
+      "description": "The slender shadow of Mimas crosses the dark Cassini Division between two bright bands.",
+      "width": 493,
+      "height": 487,
+      "sources": [
+        {
+          "credit": "Saturn, p. 58 (supplied PDF)"
+        }
+      ],
+      "chunkId": "saturn-05"
+    },
+    {
+      "slot": 9,
+      "file": "images/Chapter_5_Division.png",
+      "title": "Inside the division",
+      "description": "Faint narrow ringlets run through the dark region that looks empty from far away.",
+      "width": 513,
+      "height": 330,
+      "sources": [
+        {
+          "credit": "Saturn, p. 58 (supplied PDF)"
+        }
+      ],
+      "chunkId": "saturn-05"
+    },
+    {
+      "slot": 10,
+      "file": "images/Chapter_5_Backlit.png",
+      "title": "Against the light",
+      "description": "With the Sun behind Saturn, faint outer rings glow well beyond the bright main rings.",
+      "width": 1110,
+      "height": 331,
+      "sources": [
+        {
+          "credit": "Saturn, p. 59 (supplied PDF)"
+        }
+      ],
+      "chunkId": "saturn-07"
+    },
+    {
+      "slot": 11,
+      "file": "images/Chapter_5_Strands.png",
+      "title": "Many neighboring orbits",
+      "description": "Narrow arcs of different brightness curve side by side. Each arc contains many independently orbiting particles.",
+      "width": 1299,
+      "height": 168,
+      "sources": [
+        {
+          "credit": "Saturn, p. 61 (supplied PDF)"
+        }
+      ],
+      "chunkId": "saturn-08"
+    },
+    {
+      "slot": 12,
+      "file": "images/Chapter_5_Roche.png",
+      "title": "A moon comes too close",
+      "description": "Read downward. A moon approaches the curved boundary, stretches and breaks up. Its pieces spread along different orbits. The boundary marks the Roche limit for this model moon.",
+      "width": 790,
+      "height": 1851,
+      "sources": [
+        {
+          "credit": "Saturn, p. 61 (supplied PDF)"
+        }
+      ],
+      "chunkId": "saturn-09"
+    },
+    {
+      "slot": 13,
+      "file": "images/Chapter_5_Resonance.jpg",
+      "title": "Gravity at a distance",
+      "description": "Bright and dark bands trace different orbits. A moon can disturb particles in a particular band even when it orbits far beyond the rings.",
+      "width": 860,
+      "height": 763,
+      "sources": [
+        {
+          "credit": "NASA/JPL/Space Science Institute",
+          "url": "https://science.nasa.gov/photojournal/musical-rings/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia06/pia06485/PIA06485.jpg"
+        }
+      ],
+      "chunkId": "saturn-10"
+    },
+    {
+      "slot": 14,
+      "file": "images/Chapter_5_Shepherds.jpg",
+      "title": "On either side of the F ring",
+      "description": "Two small moons appear near a thin bright strand. The gravity of nearby moons can change the shape of the strand.",
+      "width": 971,
+      "height": 518,
+      "sources": [
+        {
+          "credit": "NASA/JPL/Space Science Institute",
+          "url": "https://science.nasa.gov/photojournal/f-ring-shepherds/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia07/pia07544/PIA07544.jpg"
+        }
+      ],
+      "chunkId": "saturn-10"
+    },
+    {
+      "slot": 15,
+      "file": "images/Chapter_5_Haze.jpg",
+      "title": "Titan in front of Saturn",
+      "description": "Titan’s fuzzy outline contrasts with the sharp line of the rings. Haze hides the moon’s surface.",
+      "width": 993,
+      "height": 1017,
+      "sources": [
+        {
+          "credit": "NASA/JPL-Caltech/Space Science Institute",
+          "url": "https://science.nasa.gov/saturn/moons/titan/facts/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/1/177_PIA14909.jpg"
+        }
+      ],
+      "chunkId": "saturn-11"
+    },
+    {
+      "slot": 16,
+      "file": "images/Chapter_5_Xanadu.png",
+      "title": "Looking through the haze",
+      "description": "The bright region called Xanadu stands out beside darker terrain on Titan.",
+      "width": 544,
+      "height": 544,
+      "sources": [
+        {
+          "credit": "Saturn, p. 62 (supplied PDF)"
+        }
+      ],
+      "chunkId": "saturn-12"
+    },
+    {
+      "slot": 17,
+      "file": "images/Chapter_5_Lander.jpg",
+      "title": "An artist imagines the landing",
+      "description": "An illustration shows the Huygens probe resting among scattered stones beneath Titan’s orange haze.",
+      "width": 1280,
+      "height": 960,
+      "sources": [
+        {
+          "credit": "ESA/NASA/JPL/University of Arizona",
+          "url": "https://science.nasa.gov/mission/cassini-huygens/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/huygensartistrendering_full_main.jpg"
+        }
+      ],
+      "chunkId": "saturn-12"
+    },
+    {
+      "slot": 18,
+      "file": "images/Chapter_5_Pebbles.jpg",
+      "title": "A photograph from the ground",
+      "description": "Huygens photographed rounded pieces of water ice on a darker plain. The nearest look like large boulders but are only inches across.",
+      "width": 546,
+      "height": 693,
+      "sources": [
+        {
+          "credit": "NASA/JPL/ESA/University of Arizona",
+          "url": "https://science.nasa.gov/photojournal/first-color-view-of-titans-surface/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia07/pia07232/PIA07232.jpg"
+        }
+      ],
+      "chunkId": "saturn-12"
+    },
+    {
+      "slot": 19,
+      "file": "images/Chapter_5_Lakes.jpg",
+      "title": "Mapping lakes with radar",
+      "description": "Blue marks smooth lake surfaces in this false-color radar map. Irregular shorelines separate them from rougher ground.",
+      "width": 2600,
+      "height": 3400,
+      "sources": [
+        {
+          "credit": "NASA/JPL-Caltech/USGS",
+          "url": "https://science.nasa.gov/image-detail/131-pia09102/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2024/02/131-pia09102.webp"
+        }
+      ],
+      "chunkId": "saturn-13"
+    },
+    {
+      "slot": 20,
+      "file": "images/Chapter_5_Sotra.png",
+      "title": "Highs and lows",
+      "description": "A reconstructed view of the Sotra region uses radar measurements to show peaks beside a deep hollow.",
+      "width": 543,
+      "height": 477,
+      "sources": [
+        {
+          "credit": "Saturn, p. 63 (supplied PDF)"
+        }
+      ],
+      "chunkId": "saturn-13"
+    },
+    {
+      "slot": 21,
+      "file": "images/Chapter_5_Storm.jpg",
+      "title": "A storm wraps around Saturn",
+      "description": "Each strip maps the same band of Saturn on a different date. In these enhanced colors the storm grows a long tail that eventually reaches its head.",
+      "width": 1280,
+      "height": 565,
+      "sources": [
+        {
+          "credit": "NASA/JPL-Caltech/SSI/Hampton University",
+          "url": "https://science.nasa.gov/resource/storm-head-meet-tail/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/i/IMG004723.jpg"
+        }
+      ],
+      "chunkId": "saturn-14"
+    },
+    {
+      "slot": 22,
+      "file": "images/Chapter_5_Mimas.png",
+      "title": "Herschel crater",
+      "description": "A giant round impact scar with a central peak dominates one face of Mimas.",
+      "width": 546,
+      "height": 549,
+      "sources": [
+        {
+          "credit": "Saturn, p. 64 (supplied PDF)"
+        }
+      ],
+      "chunkId": "saturn-15"
+    },
+    {
+      "slot": 23,
+      "file": "images/Chapter_5_Enceladus.png",
+      "title": "An icy surface",
+      "description": "Fine fractures cross the bright surface of Enceladus. Some areas have many more craters than others.",
+      "width": 513,
+      "height": 548,
+      "sources": [
+        {
+          "credit": "Saturn, p. 64 (supplied PDF)"
+        }
+      ],
+      "chunkId": "saturn-15"
+    },
+    {
+      "slot": 24,
+      "file": "images/Chapter_5_Dione.png",
+      "title": "Three moons in one view",
+      "description": "Dione fills the left side. Tiny Epimetheus and Prometheus appear near the diagonal line of the rings.",
+      "width": 506,
+      "height": 506,
+      "sources": [
+        {
+          "credit": "Saturn, p. 64 (supplied PDF)"
+        }
+      ],
+      "chunkId": "saturn-15"
+    }
+  ]
+}

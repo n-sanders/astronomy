@@ -1,0 +1,246 @@
+Chapter 5 - Saturn
+
+[Image description: The narrow eyepiece and large front lens lie along the same straight tube.]
+
+Explore
+
+1. Why did Galileo think Saturn had handles?
+2. What is a shepherd satellite?
+3. Do only planets have atmospheres?
+
+Saturn is one of the most beautiful sights in the solar system. The slow-moving planet glows a soft yellow in the inky black of space. Beautiful rings surround it. Yet if you go outside and look at Saturn, you won’t see even one ring with your unaided eyes.
+
+[Image description: A broad band of rings circles pale yellow Saturn. The planet casts a wedge of shadow across the rings.]
+
+To ancient stargazers Saturn looked like a pale yellow point of light. It moved slowly against the background of stars. Saturn needed almost 30 years to make a complete circle of the sky. Of the five planets easily seen without a telescope, Saturn is farthest from the Sun. Uranus is just barely visible to a keen eye under exceptionally dark skies.
+
+The Greeks associated this slow traveler with Kronos, the father of Zeus. Kronos carried a sickle — a tool with a long, curving blade at the end of a handle that he used as a weapon. The Romans called the planet Saturn after their god of agriculture. His sickle was a tool for harvesting grain.
+
+How bright is Saturn? Compare it with Sirius, the brightest star in the night sky, in Canis Major, the Great Dog. Canopus, the next brightest, is in Carina. The stars make useful landmarks, but Saturn’s brightness changes as its distance from Earth changes and as we see more or less of its sunlit rings.
+
+In 1610 Galileo turned his telescope toward Saturn. The planet didn’t look round like other planets. Instead, two fuzzy blobs of light glowed on either side of it. Had he found three worlds so close together that they almost touched?
+
+[Image description: A large circle with a small circle at either side shows one way Galileo interpreted the blurry view.]
+
+He tried another telescope, but the puzzle remained. In 1612 he looked again. The fuzzy blobs had vanished. Later the odd shapes reappeared. It looked like Saturn had two handles, one on either side of the planet. His telescope simply didn’t give a clear enough image to reveal the nature of the handles.
+
+[Image description: Two dark openings between the globe and the outer oval give Saturn the look of a cup with two handles.]
+
+Galileo never figured out what caused Saturn to have handles or why they disappeared. Imagine trying to build a model that would match all three observations. From one direction you would have to see three lumps, from another a pair of handles, and from still another a plain round ball.
+
+In the Netherlands, Christiaan Huygens and his brother Constantijn learned to grind and polish lenses. On March 25, 1655, Christiaan spotted a faint point of light near Saturn. By following its motion over several nights, he could tell it was a moon.
+
+Today you can see that little point of light in a small telescope. The moon itself is about 3,200 miles across. Huygens simply called it Saturn’s moon. But later other satellites were discovered. They needed names to tell them apart. In 1847 John Herschel suggested the name Titan. In Greek mythology Kronos and his brothers and sisters were called the Titans.
+
+Huygens also worked out what Galileo’s handles might be. Suppose a single flat ring went all the way around the planet. Seen at a slant, its ends would stick out like handles. That was such an astonishing conclusion that he wanted to be certain by observing it for a while longer. However, he also wanted to receive credit for the discovery.
+
+In 1656 he published an anagram. He wrote his idea in Latin and scrambled the letters. Anyone who saw the solution later could count the letters and check that the message had been there all along. In 1659, he published the decoded Latin sentence. When translated, it read that Saturn was “surrounded by a thin, flat ring, nowhere touching it.” But why did the rings disappear?
+
+[Image description: In Huygens’s sketch the near edge crosses the globe and the far edge passes behind it.]
+
+Many photographs of distant objects are made with large telescopes and long exposures. Will Saturn look as wonderful through a little telescope? When people first see the planet, they look away from the eyepiece, glance up in the sky at the pale yellow dot, and then back to the eyepiece. They can hardly believe an object that beautiful actually exists.
+
+A plane is a mathematical surface that has length and width but not thickness. Imagine a huge flat surface on which the orbit of Earth is drawn. Saturn’s orbit tips about 2½ degrees from that sheet. This angle is called orbital inclination. Mercury’s is about 7 degrees and Jupiter’s about 1.3 degrees.
+
+Now imagine laying a second sheet along Saturn’s own orbit. Saturn’s equator and its main rings are tipped about 27 degrees from this second sheet. That is the tilt that matters most for our view of the rings.
+
+[Image description: From lower left to upper right, Hubble’s views from 1996 through 2000 show the same rings opening from a narrow line into a broad oval.]
+
+Ask someone to hold a wide-brimmed hat at a tilt and keep it still. Walk around it, keeping your eyes level with its center. You see the top, then the thin edge, then the underside, then the edge again.
+
+[Image description: Seen almost edge-on, the rings make a thin line that extends beyond Saturn’s bright limb.]
+
+Saturn takes about 29½ Earth years to circle the Sun. Twice on that trip we have a season when the rings turn nearly edge-on to us. Earth’s own motion can carry us across the ring plane more than once during a season. The thin edge can disappear from view in a small telescope. The ice is still there! One such crossing took place in March 2025.
+
+In 1660 a group of scientists in London founded what became the Royal Society. The British scientists came together to communicate new discoveries with one another and pool their knowledge. In 1666 Christiaan Huygens went to Paris to help establish the French Academy of Sciences under Louis XIV. Giovanni Domenico Cassini and Ole Rømer also worked in Paris.
+
+Huygens was a Protestant. As the years passed, Louis XIV became more intolerant of Protestants. In 1681 Huygens returned to the Netherlands in poor health. He continued his scientific work there. In 1685 the king revoked the Edict of Nantes, which had protected French Protestants. Many fled France, including scientists and skilled craftsmen.
+
+In 1675 Cassini spotted a dark line dividing what Huygens had thought was a single ring. We call this region between the outer A ring and the inner B ring the Cassini Division.
+
+[Image description: The slender shadow of Mimas crosses the dark Cassini Division between two bright bands.]
+
+It looks black in a small telescope. Close up, you can see narrow ringlets inside it. Fewer particles reflect sunlight there than in the bright rings on either side.
+
+[Image description: Faint narrow ringlets run through the dark region that looks empty from far away.]
+
+William Cranch Bond was an American clockmaker who built his own observatory. Later at Harvard he used a telescope with a 15-inch lens. In 1850 he and his son George saw a faint ring inside the B ring. Today we call it the C ring. It became known as the crepe ring. Crepe is a thin, wispy material.
+
+Slowly the facts about Saturn came in. In 1687 Isaac Newton published an early estimate of Saturn’s density. To calculate density, he needed to know the volume of Saturn and its mass.
+
+First, measure how wide the planet looks. If you know how far away it is, you can work out its actual diameter. Half the diameter is the radius, r. Treating Saturn as a ball gives an approximate volume of (4/3) × π × r³. Pi is the distance around a circle divided by its diameter. Pi is the same for all circles, about 3.14.
+
+How do you weigh a planet? Watch Titan. Measure its distance from the center of Saturn and time one complete orbit. At the same distance, a moon would have to move faster to stay in a circular orbit around a more massive planet. Newton’s law of gravity lets us work backward from those measurements to Saturn’s mass.
+
+Divide the mass by the volume. A cubic centimeter of Saturn, on average, has a mass of about 0.69 gram. The same volume of water has a mass of about 1 gram. Saturn is the least dense of all the planets. If a balloon the size of Saturn were filled with water, it would weigh more than Saturn. People sometimes say Saturn would float. It’s a way of comparing densities. There’s no ocean big enough to try the experiment, and a gas giant has no solid shell to keep its shape in water.
+
+After Huygens discovered Titan, Cassini found four other moons between 1671 and 1684. They were Iapetus, Rhea, Tethys and Dione. In 1789, William Herschel discovered two more, Mimas and Enceladus. Astronomers have now found hundreds of moons around Saturn.
+
+William Herschel also studied markings on Saturn itself. If you watch a bright patch of cloud go around the planet, you can time its return. There’s a catch. Clouds ride the winds, and winds at different latitudes blow at different speeds.
+
+A day on Saturn lasts roughly 10 hours and 40 minutes. That is only a little longer than a day on Jupiter. Saturn spins so rapidly that it bulges at the equator. The distance across the equator is about one-tenth greater than the distance from pole to pole. Look at the outline of the globe inside the rings.
+
+[Image description: With the Sun behind Saturn, faint outer rings glow well beyond the bright main rings.]
+
+While all of these discoveries were going on, astronomers continued to debate the nature of the rings. Were the rings solid, liquid, or gas? Some astronomers pointed out that the rings cast a shadow on the planet. Surely, they said, something that casts such a definite shadow must be solid. Yet a swarm of insects can cast a shadow too.
+
+James Clerk Maxwell, a Scottish physicist and mathematician, took up the puzzle. After graduation from Cambridge University in England he became an instructor at a college in Aberdeen, Scotland. His teaching duties did not entirely occupy his time. He looked for a scientific challenge. He learned of a contest known as the Adams Prize. The challenge was to explain the stability of Saturn’s rings.
+
+Imagine painting a straight stripe across a solid disk from the inner edge to the outer edge. Every point on the stripe must finish a turn at the same time. The outer end has farther to travel, so it has to go faster.
+
+Now imagine a row of ice chips in separate circular orbits. Gravity is stronger near Saturn. The inner chips must travel faster and have less distance to go. Before long the stripe winds into a spiral.
+
+[Image description: Narrow arcs of different brightness curve side by side. Each arc contains many independently orbiting particles.]
+
+Maxwell showed that a uniform rigid ring would be unstable. A continuous fluid ring would also tend to break up. James Maxwell concluded that many small, solid particles made the rings. Those closer to Saturn traveled the fastest. Those farther out orbited more slowly. Every particle of the ring was an independent satellite of Saturn. His work won the Adams Prize.
+
+The French mathematician Édouard Roche studied a related puzzle. Roche knew that the Earth’s gravity caused stress on the moon. Just as the moon causes tides on Earth, so the Earth pulls on the rocks that make the moon. Gravity grows weaker with distance. The Earth pulls more strongly on the near side of the moon than on the far side because the far side is farther away. The difference in gravitational attraction on the near side compared to the far side would be even greater if the moon were near the Earth. Roche wondered if there was a limit to how close the moon could come before Earth’s gravity would pull it apart.
+
+Imagine a moon held together only by its own gravity, able to change shape like a drop of water. As it approaches a planet the difference in pull grows. Eventually the moon’s own gravity may be too weak to hold it together. That critical distance is called the Roche limit.
+
+[Image description: Read downward. A moon approaches the curved boundary, stretches and breaks up. Its pieces spread along different orbits. The boundary marks the Roche limit for this model moon.]
+
+For a fluid moon with the same average density as its planet in the usual circular-orbit model, the limit is about 2.44 times the planet’s radius. For an imaginary moon like that near Earth, multiply 3,960 miles by 2.44. That gives about 9,660 miles measured from Earth’s center. Our real Moon is about 239,000 miles away on average.
+
+Change the moon’s density or the strength of its material and the answer changes. A small piece of ice feels little difference in pull across its width. The bonds in the ice hold it together. That helps explain how rings can survive so close to Saturn.
+
+Mimas takes about 22 hours and 36 minutes to circle Saturn. A particle near the outer edge of the B ring takes about 11 hours and 18 minutes. How many trips does the particle make while Mimas makes one?
+
+After two trips the particle meets Mimas in much the same arrangement again. A little tug repeated at the right time can build up a large effect. Think of someone pushing a swing each time it comes back. Astronomers call this regular timing an orbital resonance.
+
+[Image description: Bright and dark bands trace different orbits. A moon can disturb particles in a particular band even when it orbits far beyond the rings.]
+
+The repeated pulls help shape the outer edge of the B ring, where the Cassini Division begins. They do not sweep every particle out of the division.
+
+A small moon traveling close to a narrow ring can also guide its particles and help confine them. Such a moon is called a shepherd satellite. Prometheus passes close to Saturn’s F ring and pulls streamers of material out of it.
+
+[Image description: Two small moons appear near a thin bright strand. The gravity of nearby moons can change the shape of the strand.]
+
+In 1980 Voyager 1 flew past Saturn. Its close pass by Titan gave scientists a good look at the moon’s atmosphere. The encounter also bent the spacecraft’s path out of the plane of the planets. It could no longer go on to Uranus and Neptune.
+
+[Image description: Titan’s fuzzy outline contrasts with the sharp line of the rings. Haze hides the moon’s surface.]
+
+Titan’s air is mostly nitrogen, like ours, but it contains methane and almost no oxygen to breathe. At the surface the air pressure is about one and a half times Earth’s at sea level. Gravity there is only about 14 percent as strong as on Earth. Imagine how long a tossed ball might stay in the air!
+
+In August of 1981, Voyager 2 continued the study of the Saturn system. The Voyager pictures revealed thousands of narrow strands. Saturn’s main rings are mostly water ice, with a little dust. The pieces range from tiny grains to great chunks many feet across. The ice reflects sunlight well. Voyager 2 used gravity assist from Saturn to gain speed and aim itself toward Uranus.
+
+For years astronomers thought Titan might be the largest moon in the solar system. Its haze made the edge hard to measure. Once scientists measured the globe beneath the haze, Jupiter’s Ganymede won by about 80 miles in diameter.
+
+In July 2004 the Cassini spacecraft went into orbit around Saturn. Its cameras could see through the haze at certain infrared wavelengths. Its radar sent radio waves through the haze and measured the echoes from the ground.
+
+[Image description: The bright region called Xanadu stands out beside darker terrain on Titan.]
+
+Cassini carried a passenger. On December 25, 2004, the European Huygens probe separated from Cassini. On January 14, 2005, it entered Titan’s atmosphere. Parachutes slowed its descent. Cassini listened for its radio messages and sent the data on to Earth.
+
+[Image description: An illustration shows the Huygens probe resting among scattered stones beneath Titan’s orange haze.]
+
+What would the first photograph from the ground show? Rounded stones lay scattered across a plain. At about −290°F (−179°C), water ice is hard enough to form the stones and even the ground beneath them.
+
+[Image description: Huygens photographed rounded pieces of water ice on a darker plain. The nearest look like large boulders but are only inches across.]
+
+If water stays frozen, what could have worn the edges off those stones? On Earth a stream rolls pebbles against one another. Huygens saw branching channels on the way down. Something had flowed there.
+
+Methane is a type of hydrocarbon, a chemical that is a gas on Earth. It is similar to propane, the gas used for heating, but lighter. In the bitter cold of Titan, methane can be a liquid. Cassini found lakes and seas near the poles containing liquid methane and another hydrocarbon, ethane.
+
+[Image description: Blue marks smooth lake surfaces in this false-color radar map. Irregular shorelines separate them from rougher ground.]
+
+Methane evaporates from the surface, rises, cools and forms clouds. Drops fall as rain. Liquid runs along channels and collects in low places. Titan has a methane cycle much like Earth’s water cycle. Wind also piles grains into great dunes.
+
+[Image description: A reconstructed view of the Sotra region uses radar measurements to show peaks beside a deep hollow.]
+
+A photograph from the ground shows stones only inches apart. A radar map shows how valleys, hills and lakes fit together across many miles. We need both scales to understand this strange landscape.
+
+Saturn is about nine and a half times as far from the Sun as Earth is. Most of its atmosphere is hydrogen, the lightest element. The next most abundant gas is helium, the second lightest. Saturn’s atmosphere has a banded pattern similar to Jupiter’s, but more subdued.
+
+Late in 2010 a bright storm broke out in the northern hemisphere. Winds stretched its clouds into a long trail. Imagine drawing a line around a globe without lifting your pencil. Eventually the tip meets the beginning. In much the same way the storm caught up with its own tail.
+
+[Image description: Each strip maps the same band of Saturn on a different date. In these enhanced colors the storm grows a long tail that eventually reaches its head.]
+
+Far below the cold clouds, pressure and temperature climb. Hydrogen behaves like a liquid and, deeper still, can conduct electricity like a metal. Helium droplets may sink through the hydrogen, releasing heat.
+
+Cassini orbited Saturn until 2017. One of its most surprising discoveries came from the rings. Slow vibrations inside Saturn change its gravity slightly and set up waves in the rings. The waves suggest that rock and ice mix with hydrogen and helium over a broad region instead of ending at a sharp core boundary.
+
+Titan hides its surface behind haze. On several of Saturn’s other moons we can read some of the history of the surface at a glance.
+
+[Image description: A giant round impact scar with a central peak dominates one face of Mimas.]
+
+A tremendous impact dug Herschel crater into Mimas. Look for the peak in the middle. Rock or ice compressed by a large impact can spring back up.
+
+[Image description: Fine fractures cross the bright surface of Enceladus. Some areas have many more craters than others.]
+
+Now compare Enceladus. A surface that has been exposed for a long time has had more chances to collect impact craters. A smoother area with fewer craters may have been covered with fresh material.
+
+[Image description: Dione fills the left side. Tiny Epimetheus and Prometheus appear near the diagonal line of the rings.]
+
+Dione looks enormous beside its companions. A nearby moon can fill the camera’s view while a distant one shows up as a speck. To compare their actual sizes we need their distances too. Basic facts about Saturn are in the table about Jovian planets in the next chapter.
+
+Discover (answers to Explore)
+
+1. His telescope blurred the sides of the rings into shapes like handles.
+2. A moon whose gravity helps guide particles and confine a ring.
+3. No. Titan is a moon with a thick atmosphere.
+
+Questions
+
+1. True or false? Saturn’s rings are too small to distinguish with unaided eyes from Earth.
+
+2. Which of the five planets easily seen by ancient stargazers is farthest from the Sun?
+   A. Jupiter
+   B. Neptune
+   C. Saturn
+   D. Uranus
+
+3. The brightest star in the night sky, in Canis Major, is _____.
+
+4. Huygens discovered a large moon of Saturn later named _____.
+
+5. Who described Saturn as surrounded by a thin, flat ring touching it nowhere?
+   A. Galileo
+   B. John Herschel
+   C. Christiaan Huygens
+   D. James Clerk Maxwell
+
+6. What is the angle between a planet’s orbital plane and Earth’s orbital plane called?
+   A. Eccentricity
+   B. Inclination
+
+7. What is the Cassini Division?
+   A. Saturn’s shadow
+   B. A relatively sparse region between two rings
+   C. A band of clouds
+   D. A gap between Saturn and Titan
+
+8. Saturn is the _____ dense planet.
+   A. least
+   B. most
+
+9. What makes up Saturn’s main rings?
+   A. Clouds of gas
+   B. Liquid methane
+   C. Solid particles
+   D. Continuous solid sheets of ice
+
+10. True or false? The Roche limit is where a planet first begins to cause tides on a moon.
+
+11. What kind of satellite helps confine a narrow ring?
+   A. Shepherd
+   B. Roche
+   C. Rogue
+
+12. Titan has a _____ cycle similar to Earth’s water cycle.
+
+13. After hydrogen, the most abundant gas in Saturn’s atmosphere is _____.
+
+14. True or false? Scientists have photographed Saturn’s core directly, just as Huygens photographed Titan’s surface.
+
+Explore More
+
+Research the life of James Clerk Maxwell and write a two-page biography that summarizes his astronomical achievements.
+
+Imagine a sealed ball with Saturn’s average density of 0.69 g/cm³. Ice has a density of about 0.92 g/cm³ and fresh water about 1.0 g/cm³. Would a larger fraction of the ball or of an ice cube stick out above the water? Explain your reasoning.
+
+Use a wide-brim hat to illustrate how the rings of Saturn can seem to disappear depending on where Saturn is in its orbit.
+
+Methane is an abundant gas on Titan. How abundant is it on Earth? It is a hydrocarbon and has a simple structure made of hydrogen and carbon atoms. Make a drawing showing how the carbon and hydrogen atoms bond to one another. What are some of the other hydrocarbons? What is a hydrocarbon chain?
+
+Write a poem about Saturn.

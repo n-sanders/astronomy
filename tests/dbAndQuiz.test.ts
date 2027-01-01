@@ -1,5 +1,6 @@
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { buildServer } from '../server/index.js';
 import { createDatabase } from '../server/db/index.js';
 import {
   createParentSessionToken,
@@ -92,5 +93,34 @@ describe('SQLite progress, sitting isolation, auth, and quiz grading', () => {
     expect(graded.results.find((r) => r.questionId === 'ch1-q8')?.isCorrect).toBe(true);
     expect(graded.results.find((r) => r.questionId === 'ch1-q11')?.isCorrect).toBe(true);
     expect(graded.results.find((r) => r.questionId === 'ch1-q12')?.isCorrect).toBe(false);
+  });
+
+  it('returns estimatedMinutes and keyConcepts for each chunk on GET /api/chapters/:chapterId', async () => {
+    const { app } = await buildServer({
+      contentDir: path.resolve(process.cwd(), 'content'),
+      dbPath: ':memory:'
+    });
+    try {
+      const res = await app.inject({
+        method: 'GET',
+        url: `/api/chapters/${encodeURIComponent(chapter1.id)}`
+      });
+      expect(res.statusCode).toBe(200);
+      const body = res.json() as {
+        chapter: {
+          chunks: { id: string; estimatedMinutes: number; keyConcepts: string[] }[];
+        };
+      };
+      expect(body.chapter.chunks.length).toBe(chapter1.chunks.length);
+      const moon02 = body.chapter.chunks.find((c) => c.id === 'moon-02');
+      expect(moon02?.estimatedMinutes).toBeGreaterThanOrEqual(1);
+      expect(moon02?.keyConcepts).toEqual([
+        'Lunar seas (maria)',
+        'Mare Crisium as a landmark',
+        'Sea of Tranquility and Apollo 11'
+      ]);
+    } finally {
+      await app.close();
+    }
   });
 });

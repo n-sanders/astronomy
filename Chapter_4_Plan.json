@@ -1,0 +1,911 @@
+{
+  "title": "Chapter 4 - Jupiter",
+  "source": "Chapter_4_Jupiter_Reading_Edition.txt",
+  "sourceSHA256": "06baa94121583d20346db697cba5e01eacb88c65c13366e2125dbca9abd111dc",
+  "chunks": [
+    {
+      "id": "jupiter-01",
+      "title": "The king of the planets",
+      "keyIdeas": [
+        "Jupiter usually looks brighter than Mars even though it is farther away. A large disk of clouds reflects sunlight.",
+        "Light spreads over an area that grows with the square of the distance. At five times the distance, each square mile receives one twenty-fifth as much light."
+      ],
+      "content": [
+        {
+          "file": "Chapter_4_Telescope.png",
+          "caption": "The narrow eyepiece and large front lens lie along the same straight tube.",
+          "credit": "AI illustration reused from Chapter 1"
+        },
+        {
+          "text": "Explore"
+        },
+        {
+          "text": "1. What does the word satellite have to do with court officials?\n2. What can we learn about the age of the Great Red Spot?\n3. Which of the four large moons is the smallest and may hide an ocean beneath its ice?"
+        },
+        {
+          "text": "Jupiter is a grand planet, the largest in the solar system. Although more distant than Mars, Jupiter is usually brighter. Mars can edge it out slightly in brightness when closest to Earth, but then Mars dims as it and Earth separate. Jupiter stays bright for much of the year, though we lose sight of it when it passes behind the Sun in our sky. It shines with a robust, unwavering light."
+        },
+        {
+          "text": "The first observers of the night sky noticed that Jupiter moved with ponderous dignity. Jupiter takes nearly twelve Earth years to travel once around the Sun. Against the distant stars it takes roughly a year to move from one zodiac constellation to the next. It commanded the night sky for months at a time. Mercury barely made it out of the Sun’s glare. Venus appeared in the morning or evening sky. Jupiter could shine through the night. Early stargazers considered Jupiter the king of the planets. The Greeks named it “Zeus” after their chief god, and the Romans called it “Jupiter” after the chief god in their pagan religion."
+        },
+        {
+          "file": "Chapter_4_Jupiter_Full_Disk_Juno.jpg",
+          "caption": "A color-enhanced view from Juno shows bands of clouds curling around one another. The Great Red Spot is near the upper right in this orientation.",
+          "credit": "Kevin M. Gill (CC BY), NASA/JPL-Caltech/SwRI/MSSS",
+          "source": "https://science.nasa.gov/jupiter/facts/"
+        },
+        {
+          "text": "By the 1600s, astronomers realized it had to be huge because of its brightness and distance from the Sun. Jupiter is about five times as far from the Sun as Earth. As light spreads out from the Sun, it covers a surface that grows larger by the square of the distance. In other words, light grows weaker by the square of the distance."
+        },
+        {
+          "text": "Imagine a patch of sunlight that covers one square mile at Earth’s distance from the Sun. At five times that distance, the same light spreads across 5 × 5, or 25 square miles. Each square mile gets just 1/25 as much light. This is called the inverse-square law."
+        },
+        {
+          "text": "Only part of that sunlight reflects from Jupiter’s clouds, and the reflected light spreads out on its way back to us. How can Jupiter look so bright? One clue is the enormous area of cloud that catches the sunlight."
+        }
+      ]
+    },
+    {
+      "id": "jupiter-02",
+      "title": "How many Earths would fit?",
+      "keyIdeas": [
+        "Doubling the diameter of a sphere multiplies its area by four and its volume by eight.",
+        "A diameter ratio of about 11 gives an area ratio near 121 and a volume ratio near 1,300. These are estimates based on a spherical model."
+      ],
+      "content": [
+        {
+          "text": "Jupiter is about 11 times as wide as Earth. But diameter is only one way to measure size. Surface area goes up by the square of the diameter. A ball with twice the diameter of a smaller one has four times as much surface area. One three times as wide has nine times the surface area."
+        },
+        {
+          "text": "Treat Jupiter and Earth as smooth balls for the moment. Their diameters are in the ratio of about 11 to 1. The ratio of their surface areas is about 11 × 11, or 121 to 1."
+        },
+        {
+          "text": "The disparity in size between Jupiter and Earth is even greater based on volume, the amount of space inside an object. The volume of a globe increases by the cube of the diameter. A sphere twice as wide has eight times the volume, because 2 × 2 × 2 = 8. A sphere three times as wide has 27 times the volume."
+        },
+        {
+          "text": "For Jupiter, multiplying 11 × 11 × 11 gives 1,331. We rounded the diameter and treated both planets as spheres, so we should say that Jupiter has roughly 1,300 times Earth’s volume. Imagine pouring that many Earth-sized measures of water into a ball the size of Jupiter. There would be no empty gaps between the measures."
+        },
+        {
+          "text": "Because of its large size, Jupiter is easy to observe in a small telescope. Even at its farthest from Earth, Jupiter’s disk looks wider through a telescope than Mars does at its closest."
+        }
+      ]
+    },
+    {
+      "id": "jupiter-03",
+      "title": "Galileo follows three little stars",
+      "keyIdeas": [
+        "Galileo recorded how points of light changed sides while remaining near Jupiter. Repeated observations helped him distinguish moons from background stars.",
+        "The four objects orbit Jupiter. A moon can travel with a moving planet, weakening one objection to a moving Earth."
+      ],
+      "content": [
+        {
+          "text": "When Galileo turned his telescope to Jupiter he found the most astonishing of all his discoveries. On January 7, 1610, Galileo examined the bright disk of Jupiter. The telescope magnified the view and gathered more light than his eyes alone. Next to the planet, he spotted what he supposed at first were three fixed stars, totally invisible because of their smallness, all close to Jupiter, and lying on a straight line through it."
+        },
+        {
+          "text": "On the first night he sketched two lights on one side of Jupiter and one on the other. The next night all three were on the same side. Imagine drawing a big circle for Jupiter and dots for the little lights. Here are three of the arrangements he saw."
+        },
+        {
+          "text": "First view      •  •  ○  •\nNext night     •  •  •  ○\nA later view   •  •  •  ○  •"
+        },
+        {
+          "text": "Night after night for more than a month he tracked the shifting positions. He expected Jupiter to move against the stars, and it did. But he expected it to move away from the stars, and it didn’t. Instead, Jupiter carried the little lights with it. On one night he could distinguish four lights. Even over a few hours, he could see one of them draw closer to Jupiter."
+        },
+        {
+          "file": "Chapter_4_Galileo_Notes.png",
+          "caption": "Each row shows where the small points of light appeared relative to Jupiter on a different night.",
+          "credit": "Jupiter, p. 43 (supplied PDF)"
+        },
+        {
+          "text": "He grasped the truth. These were not fixed stars, but four bodies belonging to Jupiter and going around it. He continued to observe Jupiter through February 1610. He recorded his observations in a notebook and published his discoveries in a book called Sidereus Nuncius, often translated as The Starry Messenger or Message from the Stars."
+        },
+        {
+          "text": "Some astronomers argued that if Earth traveled around the Sun it would leave its Moon behind. Jupiter supplied a counterexample. It moved against the stars and kept its moons. This observation showed that objects could orbit a body other than Earth. By itself it did not prove which model of the whole solar system was correct."
+        }
+      ]
+    },
+    {
+      "id": "jupiter-04",
+      "title": "Four attendants for a king",
+      "keyIdeas": [
+        "Kepler borrowed the word satellite from a term for an attendant. A natural satellite is a moon orbiting a larger body.",
+        "From Jupiter outward the four Galilean moons are Io, Europa, Ganymede and Callisto. Europa is the smallest of the four and Ganymede the largest.",
+        "Ganymede is larger than Mercury but less massive because its average density is lower."
+      ],
+      "content": [
+        {
+          "text": "Johannes Kepler read Message from the Stars, Galileo’s book about his many discoveries with the telescope. Kepler realized that bodies that go around planets needed a name. In his day, the minor court officials who attended to the wishes of their king were called satellites. Here was Jupiter, the king of the planets, who ruled over four moons. Kepler called the new objects satellites. Today we call a moon a natural satellite. A spacecraft sent into orbit around a planet is an artificial satellite."
+        },
+        {
+          "text": "The four moons Galileo saw are called the Galilean moons. Let us travel inward from the most distant of the four toward Jupiter."
+        },
+        {
+          "text": "Callisto is the outermost of the four. It is 3,000 miles in diameter, about the same size as Mercury. The next one going in toward Jupiter is Ganymede. With a diameter of 3,270 miles, it is the largest satellite in the solar system. It is larger than the planet Mercury. Yet Ganymede has less than half the mass of Mercury. A large share of Ganymede is water ice, which is less dense than the rock and metal that make up Mercury."
+        },
+        {
+          "file": "Chapter_4_Moon_Portraits.jpg",
+          "caption": "From left to right, Io, Europa, Ganymede and Callisto. These New Horizons portraits show their relative sizes. The gaps between them do not represent orbital distances.",
+          "credit": "NASA/JHUAPL/SwRI",
+          "source": "https://science.nasa.gov/image-detail/jupiter-moons-family-portrait/"
+        },
+        {
+          "text": "Second from Jupiter is Europa, the smallest of the four moons, but still large at 1,940 miles in diameter. Io, pronounced EYE-oh, orbits closest to Jupiter of the four. At about 2,263 miles across, it is slightly larger than Earth’s Moon. Io takes about 42 and a half hours to complete one orbit. On a single clear night you can sometimes watch its position change appreciably."
+        }
+      ]
+    },
+    {
+      "id": "jupiter-05",
+      "title": "A moon disappears",
+      "keyIdeas": [
+        "A moon can pass behind Jupiter, travel across its bright disk or enter its shadow. These events look different to an observer.",
+        "A moon crossing between Jupiter and the Sun can cast a dark shadow on Jupiter’s clouds."
+      ],
+      "content": [
+        {
+          "text": "Binoculars are powerful enough to show the satellites of Jupiter. Steady binoculars on a support can reveal some or all of them when they are well placed. A moon close to Jupiter can easily be lost in its glare. The moons appear nearly in a straight line because we see their orbits almost edge-on."
+        },
+        {
+          "file": "Chapter_4_Three_Moons.png",
+          "caption": "In this image, Callisto and Ganymede appear to the left of Jupiter and Europa appears to the right. The fourth large moon is out of sight.",
+          "credit": "Jupiter, p. 44 (supplied PDF)"
+        },
+        {
+          "text": "A small telescope makes watching the dance of the moons easier and more enjoyable. At about 40× magnification you may see all four. But suppose one is missing. It might be hidden behind Jupiter. It might be crossing in front of the bright clouds, where it is hard to pick out. Or it might be in Jupiter’s shadow, where sunlight cannot reach it."
+        },
+        {
+          "file": "Chapter_4_Europa_Callisto.png",
+          "caption": "Europa appears against Jupiter’s clouds. Callisto is the point farther away against the dark sky.",
+          "credit": "Jupiter, p. 45 (supplied PDF)"
+        },
+        {
+          "text": "Jupiter has many more moons. Some small inner moons move even closer to Jupiter than Io does. Many distant moons are probably captured objects. Most are far too faint to mistake for one of the bright four in a small telescope."
+        },
+        {
+          "text": "Even without the moons, Jupiter would be a rewarding object for small telescopes. With steady air and enough magnification you may see a dark spot travel across Jupiter. Look carefully. There may be a much paler dot nearby. One is the shadow and the other is the moon that casts it."
+        },
+        {
+          "file": "Chapter_4_Io_Shadow.png",
+          "caption": "Io is the small pale disk. Its dark shadow falls on the clouds below.",
+          "credit": "Jupiter, p. 45 (supplied PDF)"
+        },
+        {
+          "file": "Chapter_4_Shadow_Juno.jpg",
+          "caption": "The black circle on Jupiter is the shadow of Io. From inside that shadow an observer would see Io block the Sun.",
+          "credit": "Tanya Oleksuik (CC BY), NASA/JPL-Caltech/SwRI/MSSS",
+          "source": "https://science.nasa.gov/photojournal/the-shadow-of-io/"
+        }
+      ]
+    },
+    {
+      "id": "jupiter-06",
+      "title": "Cassini and the mystery of the red oval",
+      "keyIdeas": [
+        "Cassini used observations from different locations to estimate distances and repeated observations to study moving features.",
+        "A gap in observations makes it difficult to establish whether two similar-looking storms are the same storm.",
+        "Comparing drawings from 1665 and 1831 raises the possibility that the old spot disappeared and a different storm formed."
+      ],
+      "content": [
+        {
+          "text": "One of the great puzzles of Jupiter is visible through a small telescope under good conditions. It is the Great Red Spot. How long has this storm been spinning? The answer depends on whether a spot seen centuries ago was the same one we see today."
+        },
+        {
+          "text": "Giovanni Domenico Cassini was an Italian astronomer who worked at the University of Bologna. In 1666 he measured the rotation rate of Mars. In 1668 he published a table listing the orbits of Jupiter’s four moons. His success in Italy came to the attention of King Louis XIV of France. The king invited Cassini to Paris in 1669. Cassini worked at the Paris Observatory for much of the rest of his life."
+        },
+        {
+          "text": "He didn’t mind tackling difficult and long-lasting projects. He began surveying France, a project continued by generations of his family. A topographic map not only shows distances but also ridges and valleys of the terrain. In 1672, Cassini in Paris and Jean Richer in Cayenne, South America, observed Mars from widely separated locations. Its apparent shift against the background stars helped them estimate its distance. From this they estimated the Earth–Sun distance at about 87 million miles, within about seven percent of today’s value."
+        },
+        {
+          "text": "Robert Hooke reported a spot on Jupiter in 1664. Cassini began observing a dark oval in 1665. His “Permanent Spot” was followed until 1713. Then there was a long gap in the record."
+        },
+        {
+          "text": "A large oval was recorded again in 1831. Astronomers comparing the old drawings with later observations think Cassini’s spot and today’s Great Red Spot were probably different storms. We can trace the present oval back to the nineteenth century. We cannot say exactly when it began."
+        },
+        {
+          "file": "Chapter_4_Great_Red_Spot.png",
+          "caption": "Voyager 1 imaged the oval Great Red Spot surrounded by smaller swirls and bands in Jupiter’s atmosphere.",
+          "credit": "Jupiter, p. 46 (supplied PDF)"
+        }
+      ]
+    },
+    {
+      "id": "jupiter-07",
+      "title": "Weather on a giant planet",
+      "keyIdeas": [
+        "Alternating belts and lighter zones mark motion in Jupiter’s atmosphere. The Great Red Spot rotates counterclockwise in the southern hemisphere.",
+        "The storm changes size and color. Color contrast and image orientation affect what an observer sees.",
+        "Jupiter has no solid land for a storm to cross, but the absence of land alone does not explain how long the storm lasts."
+      ],
+      "content": [
+        {
+          "text": "Early telescope makers struggled with colored fringes around bright objects. Different colors of light came to a focus at slightly different distances, blurring the view. Modern amateur telescopes can reveal many of the details Cassini worked so hard to see."
+        },
+        {
+          "text": "A small telescope shows broad reddish belts that run parallel to the equator and cover Jupiter’s visible disk. Lighter-colored regions separate them. The belts on either side of the equator are called the north and south equatorial belts. The Great Red Spot lies just south of the south equatorial belt. In the late 1800s the oval turned a striking brick red. At other times it has faded to pale salmon."
+        },
+        {
+          "file": "Chapter_4_Hubble_Storm.png",
+          "caption": "The reddish oval sits south of the equator in this Hubble view. Compare the width of the spot with the width of the planet.",
+          "credit": "NASA, ESA and A. Simon (GSFC)",
+          "source": "https://science.nasa.gov/asset/hubble/jupiters-great-red-spot-2/"
+        },
+        {
+          "text": "Viewed with north up, the Great Red Spot spins counterclockwise. Winds around its rim can reach about 280 miles per hour. It is a high-pressure storm, unlike the low-pressure hurricanes on Earth. An Earth hurricane also gets energy from warm ocean water and usually weakens over land."
+        },
+        {
+          "text": "Jupiter has no continents to interrupt the storm. Scientists are still studying how it gains and loses energy and exactly what makes it red. Its width has shrunk from several Earth diameters in older observations to roughly the width of Earth in recent ones."
+        },
+        {
+          "text": "When the color becomes less vivid, amateur astronomers resort to tricks to see it. A colored filter can increase the contrast between the spot and its surroundings. Viewing Jupiter through a light green or blue filter makes the spot stand out. Digital photos can also be enhanced to emphasize one color and diminish others. When the oval is pale, a notch in the neighboring dark belt may give away its position."
+        },
+        {
+          "text": "The Great Red Spot is south of Jupiter’s equator. However, photos are often printed upside down to match the inverted view of a telescope. Because people are used to seeing maps with north at the top, they may think the spot is also in the northern hemisphere of Jupiter. Turning the photograph around changes the view, but it does not change the hemisphere where the storm lives."
+        }
+      ]
+    },
+    {
+      "id": "jupiter-08",
+      "title": "A day shorter than ten hours",
+      "keyIdeas": [
+        "Jupiter rotates faster than any other planet. Timing returning cloud features gives an estimate of its rotation period.",
+        "Speed is distance divided by time. A long equatorial circumference and a short rotation period give Jupiter a high equatorial speed.",
+        "Rapid rotation contributes to an equatorial bulge. Clouds at different latitudes can circle Jupiter at different rates."
+      ],
+      "content": [
+        {
+          "text": "Cassini watched a spot drift across Jupiter, disappear around the far side and return. Its repeated appearances allowed him to time the planet’s spin. One rotation takes about 9 hours and 55 minutes, faster than that of any other planet."
+        },
+        {
+          "text": "Consider the distance a point at the equator travels during one turn. Earth is about 25,000 miles around. A turn takes about 24 hours. Divide 25,000 miles by 24 hours and you get a little over 1,000 miles per hour."
+        },
+        {
+          "text": "Jupiter is roughly 279,000 miles around its equator. Speed equals distance divided by time. Using 10 hours for a rotation gives 279,000 miles ÷ 10 hours = 27,900 miles per hour. This is a speed around the planet’s axis. It is not the wind speed that a balloon drifting in the clouds would measure."
+        },
+        {
+          "text": "Jupiter’s fast rotation causes it to bulge at the equator. Earth also bulges slightly. At the equator you are about 13 miles farther from Earth’s center than at a pole. On Jupiter the difference is nearly 3,000 miles."
+        },
+        {
+          "text": "Cassini also found other features in the cloudy bands around Jupiter, but their rotation rates varied depending on their location. Cloud features near the equator generally circle the planet more quickly than features farther north or south. A painted stripe on a solid spinning ball could not do that. Jupiter’s cloud layers move relative to one another."
+        }
+      ]
+    },
+    {
+      "id": "jupiter-09",
+      "title": "Finding latitude with a sextant",
+      "keyIdeas": [
+        "Latitude measures position north or south of the equator. In the Northern Hemisphere the altitude of Polaris roughly equals latitude.",
+        "A sextant measures the angle between two lines of sight. A level horizon gives the navigator a reference.",
+        "Using the noon Sun for latitude requires a correction for the season."
+      ],
+      "content": [
+        {
+          "text": "Cassini also published times of eclipses of Jupiter’s satellites as a possible aid to ship’s navigators. To locate a ship on the ocean far from land, a navigator must calculate its latitude and longitude. Latitude tells how far north or south of the equator the ship lies. Longitude tells how far east or west it lies from a chosen meridian, an imaginary line running from pole to pole."
+        },
+        {
+          "text": "In the Northern Hemisphere, the angle of the North Star, Polaris, above the horizon gives an approximate latitude. If Polaris is 14° above the horizon, the ship is near 14° north latitude, about 966 miles north of the equator. Polaris is slightly offset from the north celestial pole, so an accurate measurement calls for a small correction."
+        },
+        {
+          "text": "Sextants and how they work"
+        },
+        {
+          "text": "The sextant is a navigation instrument used primarily to find latitude, although it can be used for other purposes, too. The word sextant means one-sixth of a circle. The curved scale on a traditional sextant spans about one sixth of a circle. With mirrors, it can measure angles up to about twice that arc."
+        },
+        {
+          "file": "Chapter_4_Sextant.png",
+          "caption": "A navigator holds a sextant at eye level to measure an angle above the horizon.",
+          "credit": "Jupiter, p. 48 (supplied PDF)"
+        },
+        {
+          "text": "At sea, a navigator could see the horizon even when no land was in sight. At night the navigator might measure the height of Polaris. By day, the Sun’s angle at local noon could help. At an equinox the noon Sun is directly overhead at the equator. At other times of year, the navigator had to allow for the changing latitude where the Sun was overhead."
+        },
+        {
+          "text": "A sextant uses mirrors and a moving arm to bring a reflected image of a celestial body into line with the horizon. A scale shows the angle. Sailors called a solar observation “shooting the Sun.” Trained observers used special solar shades. Never look at the Sun through an ordinary telescope, binoculars or an unprotected sight."
+        },
+        {
+          "file": "Chapter_4_Sextant_Parts.png",
+          "caption": "The diagram traces light through two mirrors to the eyepiece. Moving the arm changes the angle on the scale. This is a historical diagram, not a solar observing guide.",
+          "credit": "Jupiter, p. 48 (supplied PDF)"
+        },
+        {
+          "text": "The sextant came into wide use by seafarers, as well as other people. David Livingstone used one as he explored the continent of Africa. When he did not have a clear level horizon, such as one found on the ocean, he would fill a large, flat pan with water. He used the level of the water as a horizon. Some aircraft even carried sextants so navigators could find their position from the stars above the clouds. A sextant does not require electricity. It can serve as a backup if electronic navigation fails."
+        }
+      ]
+    },
+    {
+      "id": "jupiter-10",
+      "title": "Why longitude needs a clock",
+      "keyIdeas": [
+        "Earth turns 360 degrees in about 24 hours, so a one-hour difference in local solar time corresponds to 15 degrees of longitude.",
+        "Comparing local noon with reference time reveals east or west position. A clock error leads to a longitude error.",
+        "Io’s frequent eclipses offered a shared time signal, but a rocking ship made the observations difficult."
+      ],
+      "content": [
+        {
+          "text": "Two sailors at the same latitude might be thousands of miles apart. To find longitude, a navigator could compare local solar time with the time at a reference meridian, such as Greenwich in England."
+        },
+        {
+          "text": "In about 24 hours, Earth turns through 360° relative to the Sun. Each hour of time difference represents 360° ÷ 24, or 15° of longitude. Six hours represents a quarter turn, or 90°."
+        },
+        {
+          "text": "Imagine that the Sun reaches its highest point at your ship when a clock showing Greenwich solar time reads 2 p.m. Greenwich had noon two hours earlier. Your ship is about 30° west of Greenwich. If the clock read 10 a.m. at your local noon, you would be about 30° east instead."
+        },
+        {
+          "text": "Measuring longitude required that a ship carry an accurate clock, one that kept time throughout the sea voyage. Clocks of the 1600s did not keep time accurately, especially aboard ship with its rocking, swaying motion. They had to be reset often to show the right time. Astronomers believed celestial events could be used to set the clocks right. Many familiar events in the sky are useful for calendars, but a navigator needed a time signal that occurred frequently and could be predicted precisely."
+        },
+        {
+          "text": "The moons of Jupiter seemed to offer a solution. Io orbits Jupiter in about 42 hours and 28 minutes. When it passes through Jupiter’s shadow, it disappears and then returns to view. A table of predicted eclipse times at a reference meridian could act like a clock in the sky."
+        }
+      ]
+    },
+    {
+      "id": "jupiter-11",
+      "title": "The mystery of the late eclipses",
+      "keyIdeas": [
+        "Rømer noticed that the timing of Io’s eclipses changed systematically as the distance between Earth and Jupiter changed.",
+        "An eclipse and the arrival of its light are separate events. Extra distance means extra travel time.",
+        "The greatest difference between the short and long light paths is roughly the diameter of Earth’s orbit."
+      ],
+      "content": [
+        {
+          "text": "A Danish astronomer named Ole Rømer, also spelled Roemer, worked with Cassini at the Paris Observatory. Cassini had noticed something troubling about the eclipses of Jupiter’s moons. They did not come precisely as predicted. Rømer carefully compared observations of Io made over many months."
+        },
+        {
+          "file": "Chapter_4_Roemer.png",
+          "caption": "An illustration of Ole Rømer observing with a long telescope. The timing of Io’s return to view gave him a clue about light.",
+          "credit": "Jupiter, p. 49 (supplied PDF)"
+        },
+        {
+          "text": "Imagine watching Io emerge from shadow and starting a clock. About one orbit later you expect to see it again. But Earth and Jupiter have both moved. Suppose they are now farther apart. Even if Io keeps perfect time, the light announcing its return has a longer journey."
+        },
+        {
+          "text": "One small delay is hard to detect. After many orbits the differences add up. As Earth moved away from Jupiter, the eclipses appeared progressively late. When Earth drew closer, the pattern reversed. An ordinary clock that simply gained a fixed amount each day could not explain that reversal."
+        },
+        {
+          "file": "Chapter_4_Light_Paths.png",
+          "caption": "The blue dots show Earth at two different times. Light from the vicinity of Jupiter must travel farther to reach Earth on the left.",
+          "credit": "Original schematic based on Chapter 4, p. 49"
+        },
+        {
+          "text": "In 1676 Rømer argued that light takes time to travel. Picture Earth first on the side of its orbit toward Jupiter and then on the opposite side. The extra distance is roughly the diameter of Earth’s orbit. It is this difference in the two paths that matters, not the entire distance to Jupiter."
+        }
+      ]
+    },
+    {
+      "id": "jupiter-12",
+      "title": "Measuring the speed of light",
+      "keyIdeas": [
+        "The speed of light can be estimated by dividing the extra distance traveled by the accumulated delay.",
+        "Historical estimates of time and distance were uncertain. Improved measurements can refine a result without overturning the original discovery.",
+        "John Harrison developed marine timekeepers that could retain reference time aboard a ship."
+      ],
+      "content": [
+        {
+          "text": "Rømer estimated that light took about 22 minutes to cross the diameter of Earth’s orbit. Christiaan Huygens used the observations and an estimate of that diameter to calculate a speed of about 131,000 miles per second. Both the distance and the time were difficult to measure accurately."
+        },
+        {
+          "text": "Try the calculation with modern rounded numbers. The average distance from Earth to the Sun is about 93 million miles. Double it to get the diameter of Earth’s orbit, about 186 million miles. Light crosses that distance in about 16 minutes and 40 seconds."
+        },
+        {
+          "text": "First convert minutes to seconds. We have (16 × 60) + 40 = 1,000 seconds. Now divide the extra distance by the extra time. The answer is 186,000,000 miles ÷ 1,000 seconds = 186,000 miles per second. That is close to the accepted value of about 186,282 miles per second."
+        },
+        {
+          "text": "Astronomers could allow for light travel time in their tables. As it turned out, observing the satellites of Jupiter through a telescope from the deck of a rocking ship proved more difficult than anticipated. On land, however, the eclipses helped mapmakers determine longitude."
+        },
+        {
+          "text": "In the eighteenth century, English clockmaker John Harrison developed timekeepers that worked aboard ships. His H4, completed in 1759, looked like a very large pocket watch. His son William helped test it at sea. Later timekeepers such as H5 continued that work."
+        },
+        {
+          "file": "Chapter_4_Harrison_H5.png",
+          "caption": "John Harrison’s H5 marine timekeeper looks like a large watch. A reliable clock could carry reference time across an ocean.",
+          "credit": "Jupiter, p. 50 (supplied PDF)"
+        },
+        {
+          "text": "Roemer’s efforts show how trying to solve one mystery can lead to a discovery that was not even imagined. Who would have thought that timing the eclipses of a moon of Jupiter would lead to revealing the speed of light?"
+        }
+      ]
+    },
+    {
+      "id": "jupiter-13",
+      "title": "Weighing a planet with a moon",
+      "keyIdeas": [
+        "At the same orbital distance, a moon travels faster around a more massive planet. Astronomers use orbital size and period to infer mass.",
+        "Density is mass divided by volume. Jupiter is much more massive than Earth but has a lower average density.",
+        "Jupiter is mostly hydrogen and helium. Measurements suggest heavier material mixes into a broad central region."
+      ],
+      "content": [
+        {
+          "text": "The satellites of Jupiter make it possible to “weigh” Jupiter. The word “weigh” is in quotations to show that we are using everyday speech. A scientist would instead say that a satellite makes it possible to measure the mass of Jupiter. An object’s mass is a measure of the amount of material found in it."
+        },
+        {
+          "text": "Imagine two small moons on circular paths, each the same distance from the center of its own planet. The moon that completes an orbit sooner must be moving faster. Its planet needs a stronger gravitational pull to keep it on that path. Of the two planets, that one has the greater mass."
+        },
+        {
+          "text": "By measuring the size of a moon’s orbit and timing one complete trip, astronomers can work out the mass of the planet it circles. Jupiter has about 318 times Earth’s mass, even though its volume is roughly 1,300 times Earth’s."
+        },
+        {
+          "text": "Density is mass divided by volume. Once the mass of Jupiter is known, dividing that by the volume of the planet gives its density. For Jupiter the answer is about 1.33 grams per cubic centimeter. A sample at that average density would have 1.33 times the mass of an equal volume of water. Earth’s average density is about 5.5 grams per cubic centimeter. Jupiter’s average density is about one fourth of Earth’s."
+        },
+        {
+          "text": "Jupiter consists mostly of the light elements hydrogen and helium. That does not mean the center contains only light elements. Measurements from NASA’s Juno spacecraft suggest that heavier material is mixed through a large central region without a sharp boundary. Scientists call it a dilute or fuzzy core."
+        }
+      ]
+    },
+    {
+      "id": "jupiter-14",
+      "title": "Gravity and the deep atmosphere",
+      "keyIdeas": [
+        "At the same distance, doubling the planet’s mass doubles its gravitational pull. At fixed mass, doubling the distance from its center reduces the pull to one quarter.",
+        "Jupiter has no solid ground at its cloud tops. A standard atmospheric pressure level gives scientists a reference for comparing gravity.",
+        "Strong gravity and relatively weak sunlight help Jupiter retain light gases such as hydrogen and helium."
+      ],
+      "content": [
+        {
+          "text": "Once astronomers knew the mass of Jupiter, they could also calculate the surface gravity. Two things matter here. How massive is the planet? How far are you from its center? If a planet were twice as massive as Jupiter, but the same size, then gravity at the surface would be twice as much. If Jupiter were made of some lighter material but still kept the same diameter, then the surface gravity would be less than normal."
+        },
+        {
+          "text": "Now leave the mass alone and change the distance. At twice the distance from the center, the pull is only 1/4 as strong. At three times the distance it is 1/9 as strong. The same inverse-square pattern appeared earlier when we considered the spreading of sunlight."
+        },
+        {
+          "text": "Jupiter has no solid surface like Earth’s. Scientists choose a reference level in the atmosphere where the pressure is about the same as at sea level on Earth. Near the equator at that level, Jupiter’s gravitational pull is about 2.5 times Earth’s. Ignoring rotation, an object weighing 100 pounds on Earth would weigh about 250 pounds there. Its mass would stay the same."
+        },
+        {
+          "text": "Why does Jupiter keep such a deep atmosphere? The molecules of a gas are in constant motion. At the same temperature lighter molecules generally move faster than heavier ones. Hydrogen and helium are very light. Some fast particles high in Earth’s atmosphere can escape into space."
+        },
+        {
+          "text": "Jupiter’s powerful gravity makes escape much harder. Sunlight is also much weaker at Jupiter’s distance. Together these conditions help Jupiter hold on to hydrogen and helium. The visible clouds include tiny crystals of substances such as ammonia suspended in the gas."
+        }
+      ]
+    },
+    {
+      "id": "jupiter-15",
+      "title": "Ice, rock and volcanoes",
+      "keyIdeas": [
+        "Ganymede and Callisto have icy, cratered terrain. The moons differ greatly from the gas giant they orbit.",
+        "Tidal stretching and squeezing heat the interior of Io and help drive volcanic activity.",
+        "Europa has an icy exterior and a very thin oxygen atmosphere. Oxygen alone does not make a moon habitable for people."
+      ],
+      "content": [
+        {
+          "text": "The moons of Jupiter have a weaker gravity. These moons are worlds of rock and ice or, in the case of Io, mostly rock and metal. In some ways they resemble the terrestrial planets more than the giant they orbit."
+        },
+        {
+          "text": "Ganymede contains large amounts of rock and water ice. Its surface includes ancient cratered regions alongside younger grooved terrain. Callisto is covered with craters and has a very thin atmosphere that includes carbon dioxide."
+        },
+        {
+          "file": "Chapter_4_Ganymede.png",
+          "caption": "A sharp boundary separates darker, cratered terrain from lighter, grooved terrain on Ganymede.",
+          "credit": "Jupiter, p. 45 (supplied PDF)"
+        },
+        {
+          "text": "Europa has a comparatively smooth surface of water ice crossed by dark ridges. Its atmosphere contains oxygen, but there is far too little to breathe. Ganymede also has a very thin atmosphere containing oxygen."
+        },
+        {
+          "text": "Io is the innermost of the four large moons. Jupiter’s gravity pulls more strongly on the near side of Io than on the far side. The other large moons help keep Io’s orbit slightly elliptical. As Io’s distance from Jupiter changes, the changing pull stretches and squeezes it. Repeated flexing produces heat inside Io, powering hundreds of volcanoes."
+        },
+        {
+          "file": "Chapter_4_Volcanic_Io.jpg",
+          "caption": "Dark volcanic features dot the north polar region of Io in this Juno image.",
+          "credit": "NASA/JPL-Caltech/SwRI/MSSS, Gerald Eichstädt",
+          "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+        }
+      ]
+    },
+    {
+      "id": "jupiter-16",
+      "title": "Voyager and the planetary slingshot",
+      "keyIdeas": [
+        "Voyager 2 launched first, but Voyager 1 reached Jupiter first. Both visited Jupiter and Saturn, and Voyager 2 also visited Uranus and Neptune.",
+        "During a gravity assist a moving planet bends a spacecraft’s path. The craft can gain speed relative to the Sun by taking a tiny amount of the planet’s orbital energy.",
+        "Both Voyagers crossed the boundary of the solar wind into interstellar space. The Sun’s gravity extends much farther."
+      ],
+      "content": [
+        {
+          "text": "For centuries, observers had to make out details on distant planets through Earth’s restless air. Bigger telescopes helped, but imagine the difference a camera could make if it flew right past a planet. Two spacecraft launched in 1977 did just that."
+        },
+        {
+          "text": "Voyager 2 left Earth first, on August 20. Voyager 1 followed on September 5, just 16 days later. Its faster route brought Voyager 1 to Jupiter first, in March 1979. Voyager 2 arrived in July. Both photographed the Great Red Spot and the moons and measured Jupiter’s magnetic field."
+        },
+        {
+          "file": "Chapter_4_Voyager_Launch.png",
+          "caption": "A rocket rises above a plume of exhaust carrying Voyager 2 into space in 1977.",
+          "credit": "Jupiter, p. 51 (supplied PDF)"
+        },
+        {
+          "text": "Both spacecraft went on to Saturn. Voyager 2 continued to Uranus and Neptune. How could spacecraft carry enough fuel for such long journeys? Part of the answer is a maneuver called a gravity assist."
+        },
+        {
+          "text": "Imagine a ball bouncing off a moving train. The ball can leave much faster than it arrived. A spacecraft does not need to touch a planet. Gravity bends the path of the spacecraft as it flies past."
+        },
+        {
+          "text": "As seen from the planet, the spacecraft gains speed on the way in and loses about the same amount on the way out. But the planet itself is moving around the Sun. With the right approach, the change in direction gives the spacecraft extra speed relative to the Sun. The planet loses a tiny amount of orbital energy, too little to notice in ordinary observations."
+        },
+        {
+          "file": "Chapter_4_Voyager.jpg",
+          "caption": "An illustration of a Voyager spacecraft shows the broad dish used to communicate with Earth.",
+          "credit": "NASA/JPL-Caltech",
+          "source": "https://science.nasa.gov/mission/voyager/mission-overview/"
+        },
+        {
+          "text": "Voyager 1 crossed the heliopause in 2012. Voyager 2 crossed it in 2018. This is the boundary where the solar wind gives way to the material between the stars. Both spacecraft entered interstellar space, although the Sun’s gravity reaches far beyond that boundary."
+        }
+      ]
+    },
+    {
+      "id": "jupiter-17",
+      "title": "Galileo returns to Jupiter",
+      "keyIdeas": [
+        "A flyby provides a brief close look. An orbiter can visit the same moon repeatedly and compare measurements over time.",
+        "Evidence suggests a salty ocean below Europa’s ice. The cold, radiation and extremely thin atmosphere make the surface hazardous."
+      ],
+      "content": [
+        {
+          "text": "The two Voyagers flew past Jupiter. A later spacecraft stayed. Named for the astronomer who watched the little lights in 1610, Galileo entered orbit around Jupiter in December 1995. Until the mission ended in 2003, it made repeated close passes by the moons."
+        },
+        {
+          "file": "Chapter_4_Europa.png",
+          "caption": "Dark lines crisscross the bright ice on Europa. The ridges and fractures offer clues about movement within the ice shell.",
+          "credit": "Jupiter, p. 52 (supplied PDF)"
+        },
+        {
+          "text": "Look at the lines crossing Europa. A photograph reveals broken ice, but what lies beneath it? As Galileo passed Europa, its instruments detected changes in the magnetic field near the moon. A layer of electrically conducting salty water beneath the ice helps explain those measurements."
+        },
+        {
+          "text": "Scientists think Europa hides a deep ocean beneath its frozen crust. The possibility of liquid water makes Europa an exciting place to study. The surface itself is bitterly cold and exposed to intense radiation from Jupiter’s surroundings. A lander would need protection from much more than the cold."
+        },
+        {
+          "text": "Galileo the astronomer used changing points of light to discover moons. Galileo the spacecraft used changing magnetic fields to investigate a hidden ocean. In both cases, repeated observations helped reveal something no one could see directly."
+        }
+      ]
+    }
+  ],
+  "appendix": [
+    "Discover (answers to Explore)",
+    "1. A satellite was an attendant at court. Kepler pictured the moons as attendants of Jupiter, the king of the planets.\n2. Observations of the present storm go back to 1831. The oval seen by Cassini in 1665 was probably a different storm.\n3. Europa. Its icy crust may cover a salty ocean.",
+    "Questions",
+    "1. True or false? Jupiter is the largest planet in the solar system.",
+    "2. Sunlight spreads over an area that grows with the ______ of the distance from the Sun.",
+    "3. Who discovered the four large moons of Jupiter in 1610?\n   A. Giovanni Cassini\n   B. Galileo Galilei\n   C. Johannes Kepler\n   D. Ole Rømer",
+    "4. Which name does not belong to one of the four Galilean moons?\n   A. Callisto\n   B. Europa\n   C. Ganymede\n   D. Titan",
+    "5. Which planet is closest in size to Ganymede?\n   A. Earth\n   B. Mercury",
+    "6. Why are some pictures of Jupiter printed with south at the top?\n   A. Jupiter reverses its rotation.\n   B. The storm moves between hemispheres.\n   C. The picture matches an inverted telescope view.",
+    "7. True or false? Jupiter spins more slowly than any other planet.",
+    "8. True or false? Astronomers have an unbroken record showing that the spot Cassini saw in 1665 is today’s Great Red Spot.",
+    "9. Average speed equals the distance traveled divided by the elapsed ______.",
+    "10. Which coordinate could a navigator estimate by comparing local noon with a reference clock?\n   A. Latitude, north or south\n   B. Longitude, east or west",
+    "11. Which planet has the greater average density?\n   A. Earth\n   B. Jupiter",
+    "12. For a fixed planet, gravity outside it weakens in proportion to one divided by the ______ of the distance from its center.",
+    "13. Why did Rømer see Io emerge from eclipse later than expected as Earth moved away from Jupiter?\n   A. Paris was too far north.\n   B. His clock always ran too fast.\n   C. His telescope was too small.\n   D. The light had farther to travel.",
+    "14. The two spacecraft that flew by Jupiter and later crossed the heliopause are called ______ 1 and 2.",
+    "Explore More",
+    "Research the life of Galileo and write a two-page biography that summarizes his astronomical achievements.",
+    "Compare drawings and photographs of the Great Red Spot from different dates. How have its size and color changed? What evidence would help you decide whether two observers saw the same storm?",
+    "Compare hurricanes on Earth with the Great Red Spot. Consider the length of time the storms last, their fastest winds, pressure, direction of rotation and whether they have an eye. Distinguish the age of the earliest observation from the age of the storm.",
+    "Both Earth and Jupiter have jet streams. How do they differ in speed, direction and number?",
+    "Research the methods used by James Bradley, Hippolyte Fizeau, Léon Foucault and Albert Michelson to measure the speed of light. Compare them with Rømer’s approach. Using the modern speed of light and a Sun–Jupiter distance of 483,600,000 miles, estimate how many minutes sunlight takes to reach Jupiter."
+  ],
+  "chapterReview": {
+    "discoverAnswers": [
+      {
+        "number": 1,
+        "text": "A satellite was an attendant at court. Kepler pictured the moons as attendants of Jupiter, the king of the planets."
+      },
+      {
+        "number": 2,
+        "text": "Observations of the present storm go back to 1831. The oval seen by Cassini in 1665 was probably a different storm."
+      },
+      {
+        "number": 3,
+        "text": "Europa. Its icy crust may cover a salty ocean."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ch4-q1",
+        "number": 1,
+        "prompt": "Jupiter is the largest planet in the solar system.",
+        "answer": "True",
+        "explanation": "Jupiter is roughly eleven times as wide as Earth.",
+        "relatedChunkId": "jupiter-01",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch4-q2",
+        "number": 2,
+        "prompt": "Sunlight spreads over an area that grows with the ______ of the distance from the Sun.",
+        "answer": "square",
+        "explanation": "At five times the distance, the light spreads over twenty-five times the area.",
+        "relatedChunkId": "jupiter-01",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "square",
+          "square.",
+          "second power"
+        ]
+      },
+      {
+        "id": "ch4-q3",
+        "number": 3,
+        "prompt": "Who discovered the four large moons of Jupiter in 1610?",
+        "answer": "B",
+        "explanation": "Galileo recorded how the little lights moved relative to Jupiter.",
+        "relatedChunkId": "jupiter-03",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Giovanni Cassini"
+          },
+          {
+            "key": "B",
+            "label": "Galileo Galilei"
+          },
+          {
+            "key": "C",
+            "label": "Johannes Kepler"
+          },
+          {
+            "key": "D",
+            "label": "Ole Rømer"
+          }
+        ]
+      },
+      {
+        "id": "ch4-q4",
+        "number": 4,
+        "prompt": "Which name does not belong to one of the four Galilean moons?",
+        "answer": "D",
+        "explanation": "Io, Europa, Ganymede and Callisto orbit Jupiter. Titan orbits Saturn.",
+        "relatedChunkId": "jupiter-04",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Callisto"
+          },
+          {
+            "key": "B",
+            "label": "Europa"
+          },
+          {
+            "key": "C",
+            "label": "Ganymede"
+          },
+          {
+            "key": "D",
+            "label": "Titan"
+          }
+        ]
+      },
+      {
+        "id": "ch4-q5",
+        "number": 5,
+        "prompt": "Which planet is closest in size to Ganymede?",
+        "answer": "B",
+        "explanation": "Ganymede is slightly wider than Mercury but has much less mass.",
+        "relatedChunkId": "jupiter-04",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Earth"
+          },
+          {
+            "key": "B",
+            "label": "Mercury"
+          }
+        ]
+      },
+      {
+        "id": "ch4-q6",
+        "number": 6,
+        "prompt": "Why are some pictures of Jupiter printed with south at the top?",
+        "answer": "C",
+        "explanation": "A telescope can invert the image. A printed view can match what an observer sees at the eyepiece.",
+        "relatedChunkId": "jupiter-07",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Jupiter reverses its rotation."
+          },
+          {
+            "key": "B",
+            "label": "The storm moves between hemispheres."
+          },
+          {
+            "key": "C",
+            "label": "The picture matches an inverted telescope view."
+          }
+        ]
+      },
+      {
+        "id": "ch4-q7",
+        "number": 7,
+        "prompt": "Jupiter spins more slowly than any other planet.",
+        "answer": "False",
+        "explanation": "Jupiter completes a turn in under ten hours, the shortest rotation period among the planets.",
+        "relatedChunkId": "jupiter-08",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch4-q8",
+        "number": 8,
+        "prompt": "Astronomers have an unbroken record showing that the spot Cassini saw in 1665 is today’s Great Red Spot.",
+        "answer": "False",
+        "explanation": "Observations of the older spot stopped in 1713. A new record begins in 1831, and the two storms were likely different.",
+        "relatedChunkId": "jupiter-06",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch4-q9",
+        "number": 9,
+        "prompt": "Average speed equals the distance traveled divided by the elapsed ______.",
+        "answer": "time",
+        "explanation": "Dividing miles by hours gives miles per hour.",
+        "relatedChunkId": "jupiter-08",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "time",
+          "time.",
+          "elapsed time",
+          "time taken"
+        ]
+      },
+      {
+        "id": "ch4-q10",
+        "number": 10,
+        "prompt": "Which coordinate could a navigator estimate by comparing local noon with a reference clock?",
+        "answer": "B",
+        "explanation": "One hour of solar time difference corresponds to 15 degrees of longitude.",
+        "relatedChunkId": "jupiter-10",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Latitude, north or south"
+          },
+          {
+            "key": "B",
+            "label": "Longitude, east or west"
+          }
+        ]
+      },
+      {
+        "id": "ch4-q11",
+        "number": 11,
+        "prompt": "Which planet has the greater average density?",
+        "answer": "A",
+        "explanation": "Earth averages about 5.5 grams per cubic centimeter and Jupiter about 1.33.",
+        "relatedChunkId": "jupiter-13",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Earth"
+          },
+          {
+            "key": "B",
+            "label": "Jupiter"
+          }
+        ]
+      },
+      {
+        "id": "ch4-q12",
+        "number": 12,
+        "prompt": "For a fixed planet, gravity outside it weakens in proportion to one divided by the ______ of the distance from its center.",
+        "answer": "square",
+        "explanation": "Doubling the distance reduces the gravitational pull to one quarter.",
+        "relatedChunkId": "jupiter-14",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "square",
+          "square.",
+          "second power"
+        ]
+      },
+      {
+        "id": "ch4-q13",
+        "number": 13,
+        "prompt": "Why did Rømer see Io emerge from eclipse later than expected as Earth moved away from Jupiter?",
+        "answer": "D",
+        "explanation": "The extra distance added travel time for the light from Io.",
+        "relatedChunkId": "jupiter-11",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Paris was too far north."
+          },
+          {
+            "key": "B",
+            "label": "His clock always ran too fast."
+          },
+          {
+            "key": "C",
+            "label": "His telescope was too small."
+          },
+          {
+            "key": "D",
+            "label": "The light had farther to travel."
+          }
+        ]
+      },
+      {
+        "id": "ch4-q14",
+        "number": 14,
+        "prompt": "The two spacecraft that flew by Jupiter and later crossed the heliopause are called ______ 1 and 2.",
+        "answer": "Voyager",
+        "explanation": "Voyager 1 crossed in 2012 and Voyager 2 in 2018.",
+        "relatedChunkId": "jupiter-16",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "Voyager",
+          "Voyager.",
+          "Voyager spacecraft"
+        ]
+      }
+    ],
+    "exploreMore": [
+      {
+        "index": 0,
+        "text": "Research the life of Galileo and write a two-page biography that summarizes his astronomical achievements."
+      },
+      {
+        "index": 1,
+        "text": "Compare drawings and photographs of the Great Red Spot from different dates. How have its size and color changed? What evidence would help you decide whether two observers saw the same storm?"
+      },
+      {
+        "index": 2,
+        "text": "Compare hurricanes on Earth with the Great Red Spot. Consider the length of time the storms last, their fastest winds, pressure, direction of rotation and whether they have an eye. Distinguish the age of the earliest observation from the age of the storm."
+      },
+      {
+        "index": 3,
+        "text": "Both Earth and Jupiter have jet streams. How do they differ in speed, direction and number?"
+      },
+      {
+        "index": 4,
+        "text": "Research the methods used by James Bradley, Hippolyte Fizeau, Léon Foucault and Albert Michelson to measure the speed of light. Compare them with Rømer’s approach. Using the modern speed of light and a Sun–Jupiter distance of 483,600,000 miles, estimate how many minutes sunlight takes to reach Jupiter."
+      }
+    ]
+  },
+  "reviewPolicy": {
+    "method": "socratic",
+    "scope": "Use only completed chunks from this sitting. Use their key ideas as goals and their content as context. Exclude the appendix and preview questions.",
+    "modes": [
+      "recall",
+      "understanding",
+      "application",
+      "explanation"
+    ],
+    "guidance": "Invite the learner to explain in their own words. Ask one short follow-up at a time, choosing it from what the learner has already said. Accept evidence across multiple ideas in one response. Probe gaps with hints or a new example. Do not require exact wording, visual identification, or a separate question for every idea.",
+    "assessment": "For each idea, use evidence from the learner alone. Distinguish demonstrated, partial, misconception and not yet evidenced. A missing answer is not evidence of a misconception. Record a brief reason for each judgment."
+  }
+}

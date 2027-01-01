@@ -1,0 +1,353 @@
+{
+  "chapter": 8,
+  "title": "Chapter 8 - Telescopes",
+  "placement": "Slots follow the order of image descriptions in the reading edition.",
+  "images": [
+    {
+      "slot": 1,
+      "file": "images/Chapter_8_Telescope.png",
+      "title": "The spyglass",
+      "description": "The narrow eyepiece and large front lens lie along the same straight tube.",
+      "width": 1536,
+      "height": 1024,
+      "sources": [
+        {
+          "credit": "AI illustration reused from Chapter 1"
+        }
+      ],
+      "chunkId": "telescopes-01"
+    },
+    {
+      "slot": 2,
+      "file": "images/Chapter_8_Spectacles.png",
+      "title": "Glasses in a painting",
+      "description": "A reader peers through two round lenses in a detail from Friedrich Herlin’s 1466 altarpiece. The artist pictured Saint Peter using spectacles familiar in the artist’s own time.",
+      "width": 348,
+      "height": 438,
+      "sources": [
+        {
+          "credit": "Telescopes, p. 93 (supplied PDF)"
+        }
+      ],
+      "chunkId": "telescopes-01"
+    },
+    {
+      "slot": 3,
+      "file": "images/Chapter_8_Color.png",
+      "title": "Why a bright point has a fringe",
+      "description": "Parallel rays enter from the left. A simple convex lens brings blue light to a focus nearer the lens than red light. The colors cannot both be sharp on one screen.",
+      "width": 1360,
+      "height": 628,
+      "sources": [
+        {
+          "credit": "Original ray diagram, distances exaggerated"
+        }
+      ],
+      "chunkId": "telescopes-03"
+    },
+    {
+      "slot": 4,
+      "file": "images/Chapter_8_Newton.png",
+      "title": "A compact reflector",
+      "description": "Newton’s short tube rests on a spherical pivot. A small eyepiece projects from the side near the open end.",
+      "width": 512,
+      "height": 391,
+      "sources": [
+        {
+          "credit": "Telescopes, p. 94 (supplied PDF)"
+        }
+      ],
+      "chunkId": "telescopes-05"
+    },
+    {
+      "slot": 5,
+      "file": "images/Chapter_8_Light_Path.png",
+      "title": "A turn through 90 degrees",
+      "description": "Light enters from the left. The curved primary mirror sends it back toward the smaller diagonal mirror. That mirror turns the converging beam upward to a focus beside the tube.",
+      "width": 1360,
+      "height": 690,
+      "sources": [
+        {
+          "credit": "Original ray diagram, distances exaggerated"
+        }
+      ],
+      "chunkId": "telescopes-05"
+    },
+    {
+      "slot": 6,
+      "file": "images/Chapter_8_Herschel.png",
+      "title": "A giant in the garden",
+      "description": "Ropes, ladders and tall supports surround Herschel’s great telescope. Its 40-foot designation refers to focal length.",
+      "width": 545,
+      "height": 546,
+      "sources": [
+        {
+          "credit": "Telescopes, p. 95 (supplied PDF)"
+        }
+      ],
+      "chunkId": "telescopes-06"
+    },
+    {
+      "slot": 7,
+      "file": "images/Chapter_8_Leviathan.png",
+      "title": "Between stone walls",
+      "description": "The broad barrel of the Leviathan hangs between two masonry walls. Platforms let observers reach the upper end.",
+      "width": 1043,
+      "height": 692,
+      "sources": [
+        {
+          "credit": "Telescopes, p. 96 (supplied PDF)"
+        }
+      ],
+      "chunkId": "telescopes-06"
+    },
+    {
+      "slot": 8,
+      "file": "images/Chapter_8_Whirlpool_Sketch.png",
+      "title": "A spiral on paper",
+      "description": "The sketch of the Whirlpool shows two curving arms and a small bright companion.",
+      "width": 300,
+      "height": 243,
+      "sources": [
+        {
+          "credit": "Telescopes, p. 97 (supplied PDF)"
+        }
+      ],
+      "chunkId": "telescopes-07"
+    },
+    {
+      "slot": 9,
+      "file": "images/Chapter_8_Full_Disk_Whirlpool.jpg",
+      "title": "The Whirlpool through Hubble",
+      "description": "Hubble separates dark dust lanes, bright pink knots and blue stars along the spiral arms of the Whirlpool Galaxy. Its smaller companion lies at upper right.",
+      "width": 1700,
+      "height": 1182,
+      "sources": [
+        {
+          "credit": "NASA, ESA, S. Beckwith (STScI) and the Hubble Heritage Team (STScI/AURA)",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-51/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2023/04/m51-and-companion_0-jpg.webp"
+        }
+      ],
+      "chunkId": "telescopes-07"
+    },
+    {
+      "slot": 10,
+      "file": "images/Chapter_8_Crab_Sketch.png",
+      "title": "The Crab on paper",
+      "description": "Thin projections reach from the luminous patch in this early drawing of the Crab Nebula.",
+      "width": 216,
+      "height": 305,
+      "sources": [
+        {
+          "credit": "Telescopes, p. 97 (supplied PDF)"
+        }
+      ],
+      "chunkId": "telescopes-07"
+    },
+    {
+      "slot": 11,
+      "file": "images/Chapter_8_Crab.jpg",
+      "title": "What an exploded star left behind",
+      "description": "In this Hubble mosaic a web of orange filaments encloses a blue glow. The colors distinguish different parts of the expanding remnant.",
+      "width": 1700,
+      "height": 1700,
+      "sources": [
+        {
+          "credit": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2023/04/crab-nebula-mosaic-jpg.webp"
+        }
+      ],
+      "chunkId": "telescopes-07"
+    },
+    {
+      "slot": 12,
+      "file": "images/Chapter_8_Pleiades.png",
+      "title": "More than seven stars",
+      "description": "A few brilliant stars dominate the Pleiades. Many faint points and a veil of reflected light appear between them.",
+      "width": 767,
+      "height": 577,
+      "sources": [
+        {
+          "credit": "Telescopes, p. 98 (supplied PDF)"
+        }
+      ],
+      "chunkId": "telescopes-09"
+    },
+    {
+      "slot": 13,
+      "file": "images/Chapter_8_Yerkes.png",
+      "title": "The great refractor",
+      "description": "The long white tube of the Yerkes refractor reaches toward the slit in the dome. Its eyepiece is at the lower end.",
+      "width": 531,
+      "height": 712,
+      "sources": [
+        {
+          "credit": "Telescopes, p. 99 (supplied PDF)"
+        }
+      ],
+      "chunkId": "telescopes-10"
+    },
+    {
+      "slot": 14,
+      "file": "images/Chapter_8_Hooker.png",
+      "title": "A hundred inches on Mount Wilson",
+      "description": "The open framework of the Hooker telescope holds its mirrors in alignment as the mounting turns.",
+      "width": 675,
+      "height": 515,
+      "sources": [
+        {
+          "credit": "Telescopes, p. 100 (supplied PDF)"
+        }
+      ],
+      "chunkId": "telescopes-12"
+    },
+    {
+      "slot": 15,
+      "file": "images/Chapter_8_Postcard.png",
+      "title": "Inside the Mount Wilson dome",
+      "description": "A vintage postcard shows the tall lattice tube of the 100-inch telescope tilted toward the opening overhead.",
+      "width": 264,
+      "height": 419,
+      "sources": [
+        {
+          "credit": "Telescopes, p. 101 (supplied PDF)"
+        }
+      ],
+      "chunkId": "telescopes-12"
+    },
+    {
+      "slot": 16,
+      "file": "images/Chapter_8_Survey.png",
+      "title": "A camera for wide fields",
+      "description": "A person beside the broad body of the Palomar Schmidt camera gives a sense of the instrument’s size.",
+      "width": 213,
+      "height": 301,
+      "sources": [
+        {
+          "credit": "Telescopes, p. 100 (supplied PDF)"
+        }
+      ],
+      "chunkId": "telescopes-13"
+    },
+    {
+      "slot": 17,
+      "file": "images/Chapter_8_Hale.png",
+      "title": "Two hundred inches at Palomar",
+      "description": "The huge telescope tube fits within a heavy curved mounting that lets it swing toward different parts of the sky.",
+      "width": 300,
+      "height": 233,
+      "sources": [
+        {
+          "credit": "Telescopes, p. 102 (supplied PDF)"
+        }
+      ],
+      "chunkId": "telescopes-14"
+    },
+    {
+      "slot": 18,
+      "file": "images/Chapter_8_Porter.png",
+      "title": "At prime focus",
+      "description": "Russell Porter’s cutaway shows the observing station inside the upper end of the Hale telescope.",
+      "width": 566,
+      "height": 416,
+      "sources": [
+        {
+          "credit": "Telescopes, p. 103 (supplied PDF)"
+        }
+      ],
+      "chunkId": "telescopes-14"
+    },
+    {
+      "slot": 19,
+      "file": "images/Chapter_8_Mount.png",
+      "title": "Looking through the structure",
+      "description": "The cutaway reveals the supports and open space around the long tube of the 200-inch telescope.",
+      "width": 451,
+      "height": 618,
+      "sources": [
+        {
+          "credit": "Telescopes, p. 103 (supplied PDF)"
+        }
+      ],
+      "chunkId": "telescopes-14"
+    },
+    {
+      "slot": 20,
+      "file": "images/Chapter_8_Hawaii.png",
+      "title": "High above the clouds",
+      "description": "Observatory domes stand on a bare ridge on Mauna Kea in Hawaii.",
+      "width": 547,
+      "height": 354,
+      "sources": [
+        {
+          "credit": "Telescopes, p. 103 (supplied PDF)"
+        }
+      ],
+      "chunkId": "telescopes-14"
+    },
+    {
+      "slot": 21,
+      "file": "images/Chapter_8_Hubble.png",
+      "title": "Above the atmosphere",
+      "description": "Hubble orbits above the curved edge of Earth. Solar panels extend from opposite sides of its cylindrical body.",
+      "width": 549,
+      "height": 335,
+      "sources": [
+        {
+          "credit": "Telescopes, p. 104 (supplied PDF)"
+        }
+      ],
+      "chunkId": "telescopes-15"
+    },
+    {
+      "slot": 22,
+      "file": "images/Chapter_8_Mirror.jpg",
+      "title": "Making Hubble’s mirror",
+      "description": "Workers stand around the broad circular primary mirror during manufacture. The tiny error in its curve was invisible to the eye.",
+      "width": 1700,
+      "height": 1361,
+      "sources": [
+        {
+          "credit": "NASA",
+          "url": "https://science.nasa.gov/mission/hubble/observatory/design/optics/hubbles-mirror-flaw/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2023/04/1979_hst_primary_mirror-jpg.webp"
+        }
+      ],
+      "chunkId": "telescopes-15"
+    },
+    {
+      "slot": 23,
+      "file": "images/Chapter_8_Repair.png",
+      "title": "The same galaxy before and after",
+      "description": "At left, the bright center of galaxy M100 is lost in a blur. At right, after correction, individual points of light and curved lanes stand out.",
+      "width": 1271,
+      "height": 688,
+      "sources": [
+        {
+          "credit": "NASA / STScI",
+          "url": "https://science.nasa.gov/image-detail/m100/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2023/07/m100.png"
+        }
+      ],
+      "chunkId": "telescopes-15"
+    },
+    {
+      "slot": 24,
+      "file": "images/Chapter_8_Webb.jpg",
+      "title": "A mirror that could fold",
+      "description": "The Webb diagram labels the gold-colored segmented primary mirror, the smaller secondary, the layered sunshield and the spacecraft beneath it.",
+      "width": 720,
+      "height": 502,
+      "sources": [
+        {
+          "credit": "NASA / Webb",
+          "url": "https://science.nasa.gov/mission/webb/fact-sheet/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2023/06/webb-components-jpg.webp"
+        }
+      ],
+      "chunkId": "telescopes-15"
+    }
+  ]
+}

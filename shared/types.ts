@@ -60,6 +60,7 @@ export interface RawChapterChunk {
   title: string;
   content: RawContentItem[];
   keyIdeas: string[];
+  keyConcepts?: string[];
 }
 
 export interface ReviewPolicy {
@@ -131,6 +132,7 @@ export interface ParsedChunk {
   blocks: ParsedBlock[];
   reviewableText: string; // Excludes Explore preview boxes
   keyIdeas: string[];
+  keyConcepts: string[];
 }
 
 export interface LoadedChapter {

@@ -61,7 +61,8 @@ export function registerChapterRoutes(
             title: c.title,
             wordCount: c.wordCount,
             estimatedMinutes: c.estimatedMinutes,
-            keyIdeaCount: c.keyIdeas.length
+            keyIdeaCount: c.keyIdeas.length,
+            keyConcepts: c.keyConcepts
           })),
           hasChapterReview: chapter.chapterReview.questions.length > 0
         },
@@ -90,6 +91,7 @@ export function registerChapterRoutes(
           title: chunk.title,
           wordCount: chunk.wordCount,
           estimatedMinutes: chunk.estimatedMinutes,
+          keyConcepts: chunk.keyConcepts,
           blocks: chunk.blocks
         },
         prevChunkId: chunkIdx > 0 ? chapter.chunks[chunkIdx - 1].id : null,

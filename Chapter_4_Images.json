@@ -1,0 +1,299 @@
+{
+  "chapter": 4,
+  "title": "Chapter 4 - Jupiter",
+  "placement": "Slots follow the order of image descriptions in the reading edition.",
+  "images": [
+    {
+      "slot": 1,
+      "file": "images/Chapter_4_Telescope.png",
+      "title": "The spyglass",
+      "description": "The narrow eyepiece and large front lens lie along the same straight tube.",
+      "width": 1536,
+      "height": 1024,
+      "sources": [
+        {
+          "credit": "AI illustration reused from Chapter 1"
+        }
+      ],
+      "chunkId": "jupiter-01"
+    },
+    {
+      "slot": 2,
+      "file": "images/Chapter_4_Jupiter_Full_Disk_Juno.jpg",
+      "title": "Jupiter from Juno",
+      "description": "A color-enhanced view from Juno shows bands of clouds curling around one another. The Great Red Spot is near the upper right in this orientation.",
+      "width": 1920,
+      "height": 1080,
+      "sources": [
+        {
+          "credit": "Kevin M. Gill (CC BY), NASA/JPL-Caltech/SwRI/MSSS",
+          "url": "https://science.nasa.gov/jupiter/facts/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2024/03/jupiter-marble-pia22946-16x9-1.jpg"
+        }
+      ],
+      "chunkId": "jupiter-01"
+    },
+    {
+      "slot": 3,
+      "file": "images/Chapter_4_Galileo_Notes.png",
+      "title": "Galileo’s notebook",
+      "description": "Each row shows where the small points of light appeared relative to Jupiter on a different night.",
+      "width": 369,
+      "height": 450,
+      "sources": [
+        {
+          "credit": "Jupiter, p. 43 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jupiter-03"
+    },
+    {
+      "slot": 4,
+      "file": "images/Chapter_4_Moon_Portraits.jpg",
+      "title": "The four Galilean moons",
+      "description": "From left to right, Io, Europa, Ganymede and Callisto. These New Horizons portraits show their relative sizes. The gaps between them do not represent orbital distances.",
+      "width": 3000,
+      "height": 2025,
+      "sources": [
+        {
+          "credit": "NASA/JHUAPL/SwRI",
+          "url": "https://science.nasa.gov/image-detail/jupiter-moons-family-portrait/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2024/07/jupiter-moons-family-portrait.jpg"
+        }
+      ],
+      "chunkId": "jupiter-04"
+    },
+    {
+      "slot": 5,
+      "file": "images/Chapter_4_Three_Moons.png",
+      "title": "Points of light",
+      "description": "In this image, Callisto and Ganymede appear to the left of Jupiter and Europa appears to the right. The fourth large moon is out of sight.",
+      "width": 1115,
+      "height": 210,
+      "sources": [
+        {
+          "credit": "Jupiter, p. 44 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jupiter-05"
+    },
+    {
+      "slot": 6,
+      "file": "images/Chapter_4_Europa_Callisto.png",
+      "title": "Europa and Callisto",
+      "description": "Europa appears against Jupiter’s clouds. Callisto is the point farther away against the dark sky.",
+      "width": 637,
+      "height": 717,
+      "sources": [
+        {
+          "credit": "Jupiter, p. 45 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jupiter-05"
+    },
+    {
+      "slot": 7,
+      "file": "images/Chapter_4_Io_Shadow.png",
+      "title": "Io and its shadow",
+      "description": "Io is the small pale disk. Its dark shadow falls on the clouds below.",
+      "width": 841,
+      "height": 468,
+      "sources": [
+        {
+          "credit": "Jupiter, p. 45 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jupiter-05"
+    },
+    {
+      "slot": 8,
+      "file": "images/Chapter_4_Shadow_Juno.jpg",
+      "title": "An eclipse on Jupiter",
+      "description": "The black circle on Jupiter is the shadow of Io. From inside that shadow an observer would see Io block the Sun.",
+      "width": 1280,
+      "height": 1280,
+      "sources": [
+        {
+          "credit": "Tanya Oleksuik (CC BY), NASA/JPL-Caltech/SwRI/MSSS",
+          "url": "https://science.nasa.gov/photojournal/the-shadow-of-io/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia23/pia23602/PIA23602.jpg"
+        }
+      ],
+      "chunkId": "jupiter-05"
+    },
+    {
+      "slot": 9,
+      "file": "images/Chapter_4_Great_Red_Spot.png",
+      "title": "A storm in the clouds",
+      "description": "Voyager 1 imaged the oval Great Red Spot surrounded by smaller swirls and bands in Jupiter’s atmosphere.",
+      "width": 882,
+      "height": 484,
+      "sources": [
+        {
+          "credit": "Jupiter, p. 46 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jupiter-06"
+    },
+    {
+      "slot": 10,
+      "file": "images/Chapter_4_Hubble_Storm.png",
+      "title": "Jupiter through Hubble",
+      "description": "The reddish oval sits south of the equator in this Hubble view. Compare the width of the spot with the width of the planet.",
+      "width": 2000,
+      "height": 960,
+      "sources": [
+        {
+          "credit": "NASA, ESA and A. Simon (GSFC)",
+          "url": "https://science.nasa.gov/asset/hubble/jupiters-great-red-spot-2/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/solar-system/jupiter/STScI-01EVT1K7K8HRVSY3T6WWFZYVQZ.png"
+        }
+      ],
+      "chunkId": "jupiter-07"
+    },
+    {
+      "slot": 11,
+      "file": "images/Chapter_4_Sextant.png",
+      "title": "Measuring an angle",
+      "description": "A navigator holds a sextant at eye level to measure an angle above the horizon.",
+      "width": 351,
+      "height": 438,
+      "sources": [
+        {
+          "credit": "Jupiter, p. 48 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jupiter-09"
+    },
+    {
+      "slot": 12,
+      "file": "images/Chapter_4_Sextant_Parts.png",
+      "title": "Inside a sextant",
+      "description": "The diagram traces light through two mirrors to the eyepiece. Moving the arm changes the angle on the scale. This is a historical diagram, not a solar observing guide.",
+      "width": 642,
+      "height": 592,
+      "sources": [
+        {
+          "credit": "Jupiter, p. 48 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jupiter-09"
+    },
+    {
+      "slot": 13,
+      "file": "images/Chapter_4_Roemer.png",
+      "title": "Timing an eclipse",
+      "description": "An illustration of Ole Rømer observing with a long telescope. The timing of Io’s return to view gave him a clue about light.",
+      "width": 216,
+      "height": 288,
+      "sources": [
+        {
+          "credit": "Jupiter, p. 49 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jupiter-11"
+    },
+    {
+      "slot": 14,
+      "file": "images/Chapter_4_Light_Paths.png",
+      "title": "Two distances for light to travel",
+      "description": "The blue dots show Earth at two different times. Light from the vicinity of Jupiter must travel farther to reach Earth on the left.",
+      "width": 1860,
+      "height": 810,
+      "sources": [
+        {
+          "credit": "Original schematic based on Chapter 4, p. 49"
+        }
+      ],
+      "chunkId": "jupiter-11"
+    },
+    {
+      "slot": 15,
+      "file": "images/Chapter_4_Harrison_H5.png",
+      "title": "Harrison’s timekeeper",
+      "description": "John Harrison’s H5 marine timekeeper looks like a large watch. A reliable clock could carry reference time across an ocean.",
+      "width": 445,
+      "height": 477,
+      "sources": [
+        {
+          "credit": "Jupiter, p. 50 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jupiter-12"
+    },
+    {
+      "slot": 16,
+      "file": "images/Chapter_4_Ganymede.png",
+      "title": "Grooves on Ganymede",
+      "description": "A sharp boundary separates darker, cratered terrain from lighter, grooved terrain on Ganymede.",
+      "width": 884,
+      "height": 405,
+      "sources": [
+        {
+          "credit": "Jupiter, p. 45 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jupiter-15"
+    },
+    {
+      "slot": 17,
+      "file": "images/Chapter_4_Volcanic_Io.jpg",
+      "title": "A volcanic moon",
+      "description": "Dark volcanic features dot the north polar region of Io in this Juno image.",
+      "width": 1280,
+      "height": 827,
+      "sources": [
+        {
+          "credit": "NASA/JPL-Caltech/SwRI/MSSS, Gerald Eichstädt",
+          "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/jupiter/moons/PIA26484_jupiter_moon_io_from_juno.jpg"
+        }
+      ],
+      "chunkId": "jupiter-15"
+    },
+    {
+      "slot": 18,
+      "file": "images/Chapter_4_Voyager_Launch.png",
+      "title": "Voyager 2 lifts off",
+      "description": "A rocket rises above a plume of exhaust carrying Voyager 2 into space in 1977.",
+      "width": 546,
+      "height": 642,
+      "sources": [
+        {
+          "credit": "Jupiter, p. 51 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jupiter-16"
+    },
+    {
+      "slot": 19,
+      "file": "images/Chapter_4_Voyager.jpg",
+      "title": "A traveler in deep space",
+      "description": "An illustration of a Voyager spacecraft shows the broad dish used to communicate with Earth.",
+      "width": 1400,
+      "height": 788,
+      "sources": [
+        {
+          "credit": "NASA/JPL-Caltech",
+          "url": "https://science.nasa.gov/mission/voyager/mission-overview/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2024/04/voyager-timeline20.jpeg"
+        }
+      ],
+      "chunkId": "jupiter-16"
+    },
+    {
+      "slot": 20,
+      "file": "images/Chapter_4_Europa.png",
+      "title": "Fractures in ice",
+      "description": "Dark lines crisscross the bright ice on Europa. The ridges and fractures offer clues about movement within the ice shell.",
+      "width": 1301,
+      "height": 490,
+      "sources": [
+        {
+          "credit": "Jupiter, p. 52 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jupiter-17"
+    }
+  ]
+}

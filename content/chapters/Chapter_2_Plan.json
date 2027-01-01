@@ -6,6 +6,11 @@
     {
       "id": "mars-01",
       "title": "Why the Greeks called planets wanderers",
+      "keyConcepts": [
+        "Fixed star patterns vs. wandering planets",
+        "Naked-eye planets and mythology",
+        "Ares and Mars"
+      ],
       "content": [
         {
           "file": "Chapter_2_Telescope.png",
@@ -48,6 +53,11 @@
     {
       "id": "mars-02",
       "title": "Why stars twinkle and planets look steadier",
+      "keyConcepts": [
+        "Atmospheric turbulence and twinkling",
+        "Point sources vs. planetary disks",
+        "Spotting planets by motion"
+      ],
       "content": [
         {
           "text": "The first five planets can easily be seen with the unaided eyes, although not all are visible at the same time. Their orbits sometimes take them into the daytime sky and close to the sun. When in the night sky, they are easy to detect. All five are brighter than Sirius, the brightest star."
@@ -79,6 +89,11 @@
     {
       "id": "mars-03",
       "title": "A day, a year and a good view of Mars",
+      "keyConcepts": [
+        "Martian seasons and year length",
+        "Martian solar day (sol)",
+        "Opposition"
+      ],
       "content": [
         {
           "text": "In some ways, Mars is similar to earth. Mars spins once on its axis relative to the distant stars in about 24 hours and 37 minutes. A solar day on Mars, called a sol, lasts about 24 hours, 39 minutes and 35 seconds. Its axis tilts 25 degrees, while earth tilts 23 degrees. The tilt gives Mars four seasons like the earth. But Mars is 1.5 times as far from the sun as the earth, so it has a colder climate. Mars’ year — the time it takes to go around the sun — is 687 days. That is about twice as long as earth’s year."
@@ -117,6 +132,11 @@
     {
       "id": "mars-04",
       "title": "A planet that seems to reverse course",
+      "keyConcepts": [
+        "Retrograde motion",
+        "Changing brightness of Mars",
+        "Ptolemy’s epicycles"
+      ],
       "content": [
         {
           "text": "Ancient astronomers observed two puzzling aspects of Mars. During its travels across the sky, Mars would change in brightness. When well placed high in the sky at midnight, it would be far brighter than Sirius. Later, as it moved closer to the sun, it would grow dimmer than the top 25 brightest stars. Why did it change in brightness?"
@@ -151,6 +171,11 @@
     {
       "id": "mars-05",
       "title": "How Earth overtakes Mars",
+      "keyConcepts": [
+        "Copernicus’s Sun-centered model",
+        "Relative orbital speeds",
+        "Changing line of sight"
+      ],
       "content": [
         {
           "text": "Nicolas Copernicus looked for a better way. Copernicus was a Polish astronomer who lived in the 1500s. He found the math was easier if he switched the location of earth and sun. He put the sun at the center of the planetary system. The earth and planets traveled around the sun in circular orbits. His system made the calculations easier, but did not give any better results when predicting events. Both Ptolemy and Copernicus based their systems on the same old star charts of Hipparchus. The old charts gave inaccurate results by either method."
@@ -175,6 +200,11 @@
     {
       "id": "mars-06",
       "title": "A moving thumb and a distant star",
+      "keyConcepts": [
+        "Parallax",
+        "Earth’s orbit as a baseline",
+        "Limits of instrument precision"
+      ],
       "content": [
         {
           "text": "Astronomers did not instantly accept the sun-centered planetary system. They based one objection on parallax. Parallax is the apparent movement of an object caused by the actual movement of the observer. You can demonstrate parallax by making a thumbs-up fist in front of your eyes at arm’s length. If you close one eye, you will see the thumb against some object in the background. If you hold your thumb steady and close the other eye instead, you will see a change in your thumb’s apparent position against the background. This change in position is parallax."
@@ -200,6 +230,11 @@
     {
       "id": "mars-07",
       "title": "How Huygens saw a dark wedge",
+      "keyConcepts": [
+        "Aerial telescopes",
+        "Syrtis Major",
+        "Inverted views and map orientation"
+      ],
       "content": [
         {
           "text": "In 1609, Galileo’s telescope revealed a multitude of new discoveries, but Mars proved a difficult subject. The best of his telescopes magnified 33 times. It was not up to the task of showing any details on Mars."
@@ -230,6 +265,11 @@
     {
       "id": "mars-08",
       "title": "Where could a Martian moon hide?",
+      "keyConcepts": [
+        "The 1877 close approach of Mars",
+        "Search limits and missed regions",
+        "Large refractor light gathering"
+      ],
       "content": [
         {
           "text": "Very little was discovered about Mars until its close approach to earth in 1877. In the two hundred years since Huygens, telescopes had been improved to give sharper and more highly magnified views."
@@ -258,6 +298,10 @@
     {
       "id": "mars-09",
       "title": "Why Asaph Hall questioned the textbooks",
+      "keyConcepts": [
+        "Measuring Saturn’s rotation",
+        "Testing published claims with new observations"
+      ],
       "content": [
         {
           "text": "Asaph Hall worked at the Naval Observatory. Hall came from a poor family and was largely self-taught. For a short time he did attend McGrawville College, a rural college in upstate New York. There he met Angeline Stickney, who taught mathematics. They married, and she encouraged her husband to pursue a career in astronomy."
@@ -277,6 +321,11 @@
     {
       "id": "mars-10",
       "title": "Finding two faint companions",
+      "keyConcepts": [
+        "Managing planetary glare",
+        "Tracking motion against background stars",
+        "Phobos and Deimos"
+      ],
       "content": [
         {
           "text": "In 1877, during the close approach to earth, Hall decided to use the powerful Naval telescope to search for a moon of Mars. He began the search early in August. The moon had to be small and dim, otherwise, it would already have been discovered. Hall began at the maximum possible distance for a moon and worked toward the planet."
@@ -315,6 +364,10 @@
     {
       "id": "mars-11",
       "title": "Jonathan Swift and a lucky prediction",
+      "keyConcepts": [
+        "Swift’s fictional prediction",
+        "Pattern-based guesses vs. observational evidence"
+      ],
       "content": [
         {
           "text": "Jonathan Swift, an Irish-English writer, made an unusual prediction about the Martian moons in his book Gulliver’s Travels. The book, published in 1726 and 150 years before Asaph Hall discovered the moons, tells the extraordinary adventures of the fictional character Lemuel Gulliver. In one of his travels, Gulliver visits the flying island of Laputa, inhabited entirely by scientists. He learns that “the Laputians have likewise discovered two lesser stars, or satellites, which revolve about Mars; whereof the innermost is distant from the center of the primary planet exactly three of his diameters, and the outermost five; the former revolves in the space of ten hours, and the latter in twenty-one and a half.”"
@@ -340,6 +393,11 @@
     {
       "id": "mars-12",
       "title": "What the moons look like from Mars",
+      "keyConcepts": [
+        "Phobos and Stickney crater",
+        "Deimos",
+        "Orbital speed vs. planetary rotation"
+      ],
       "content": [
         {
           "text": "Phobos is oblong and measures about 17 miles by 14 miles by 11 miles. Viking 1 Orbiter photographed Phobos in 1976. The photo showed a large crater about 6 miles across. A large space rock struck it. A widespread system of fractures shows that the impact nearly shattered the moon. The crater was named Stickney to honor Asaph Hall’s wife, Angeline Stickney. After Hall discovered the satellites, she applied her mathematical skills in calculating their orbits."
@@ -369,6 +427,11 @@
     {
       "id": "mars-13",
       "title": "How channels became canals",
+      "keyConcepts": [
+        "Observation vs. interpretation",
+        "Translation of canali",
+        "Percival Lowell’s canal theory"
+      ],
       "content": [
         {
           "text": "During the same year that Hall found the moons, an Italian astronomer, Giovanni Schiaparelli looked at the surface of Mars. His goal was to make a map of its surface. His telescope could see features no smaller than 200 miles across. Nevertheless, he marked narrow, dark lines on his map. He called them canali, the Italian word for channels, and gave them names of rivers on earth."
@@ -405,6 +468,11 @@
     {
       "id": "mars-14",
       "title": "What spacecraft revealed",
+      "keyConcepts": [
+        "Mariner 9 and surface resolution",
+        "Orbiters vs. landers and rovers",
+        "Martian dust storms"
+      ],
       "content": [
         {
           "text": "No earth-based telescope could settle the matter, so the idea of Mars as an abode of life of some people until the 1960s. In 1965, a United States space probe passed by the planet. The photographs it sent back of the surface showed no canals. In 1971, Mariner 9 took up an orbit around Mars. It photographed the entire surface of the planet. Scientists saw many spectacular features — but no canals."

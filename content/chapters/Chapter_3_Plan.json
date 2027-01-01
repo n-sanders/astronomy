@@ -6,6 +6,11 @@
     {
       "id": "terrestrial-01",
       "title": "Four rocky worlds and four giants",
+      "keyConcepts": [
+        "Terrestrial (inner) planets",
+        "Gas giants (Jupiter and Saturn)",
+        "Ice giants (Uranus and Neptune)"
+      ],
       "keyIdeas": [
         "Mercury, Venus, Earth and Mars are the inner planets in order from the Sun. Each has a rocky surface and a metal-rich core.",
         "All four outer planets have deep atmospheres and no solid surface like Earth’s. Jupiter and Saturn consist mostly of hydrogen and helium.",
@@ -46,6 +51,11 @@
     {
       "id": "terrestrial-02",
       "title": "Craters and canyons on Mars",
+      "keyConcepts": [
+        "Impact craters and surface weathering",
+        "Valles Marineris vs. Grand Canyon",
+        "Comparing scale across images"
+      ],
       "keyIdeas": [
         "Impacts leave craters on both Earth and Mars. Weathering and other changes to Earth’s surface can erase their traces.",
         "Pictures at different magnifications can hide enormous differences in size. Comparing widths or lengths gives a better sense of scale."
@@ -84,6 +94,11 @@
     {
       "id": "terrestrial-03",
       "title": "Olympus Mons and the search for water",
+      "keyConcepts": [
+        "Measuring mountain heights (Olympus Mons)",
+        "Water ice, air pressure, and sublimation",
+        "Comparing temperature ranges"
+      ],
       "keyIdeas": [
         "Mountain heights depend on the starting point used to measure them. Olympus Mons is much larger than Everest or Mauna Kea.",
         "Mars has water ice at its poles and in the ground. Low air pressure makes exposed liquid water unstable even when the surface warms.",
@@ -128,6 +143,11 @@
     {
       "id": "terrestrial-04",
       "title": "Martian air, ice and red dust",
+      "keyConcepts": [
+        "Earth vs. Mars atmosphere",
+        "Seasonal polar ice caps",
+        "Iron-oxide dust"
+      ],
       "keyIdeas": [
         "Earth’s air is mostly nitrogen and oxygen. The thin atmosphere of Mars is mostly carbon dioxide.",
         "Water ice remains at the poles while seasonal carbon dioxide frost and snow enlarge the caps in winter and turn back to gas as spring arrives.",
@@ -154,6 +174,11 @@
     {
       "id": "terrestrial-05",
       "title": "Reading the planetary comparison table",
+      "keyConcepts": [
+        "Astronomical units (AU)",
+        "Earth-relative values",
+        "Surface gravity vs. mass and diameter"
+      ],
       "keyIdeas": [
         "An astronomical unit is based on the average Earth–Sun distance. A planet at 1.52 AU is about 52 percent farther from the Sun than Earth is.",
         "A value relative to Earth uses Earth as 1. A gravity of 0.38 means an object weighs about 38 percent of its Earth weight.",
@@ -277,6 +302,11 @@
     {
       "id": "terrestrial-06",
       "title": "How stretched is an orbit?",
+      "keyConcepts": [
+        "Orbital eccentricity",
+        "Ellipses and foci",
+        "Perihelion and aphelion"
+      ],
       "keyIdeas": [
         "Eccentricity measures how far an ellipse departs from a circle. A circle has zero eccentricity.",
         "The sum of the distances from any point on an ellipse to its two foci stays constant. The Sun is at one focus of a planetary orbit.",
@@ -307,6 +337,11 @@
     {
       "id": "terrestrial-07",
       "title": "A spin, a day and a year",
+      "keyConcepts": [
+        "Orbital period vs. rotation period",
+        "Rotation period vs. solar day",
+        "Global magnetic fields vs. magnetized rocks"
+      ],
       "keyIdeas": [
         "The orbital period measures one trip around the Sun. The rotation period measures one turn relative to distant stars.",
         "Earth and Mars travel along their orbits as they spin, so each must turn a little farther for the Sun to return to the same position in the sky.",
@@ -330,6 +365,11 @@
     {
       "id": "terrestrial-08",
       "title": "The morning and evening star",
+      "keyConcepts": [
+        "Venus’s inner orbit",
+        "Morning star and evening star",
+        "Safe observing times"
+      ],
       "keyIdeas": [
         "Venus orbits closer to the Sun than Earth does, so it always appears relatively close to the Sun in our sky.",
         "The morning star and evening star are the same planet seen at different times in its orbit.",
@@ -367,6 +407,11 @@
     {
       "id": "terrestrial-09",
       "title": "Why Venus changes shape",
+      "keyConcepts": [
+        "Phases of Venus",
+        "Apparent size vs. orbital position",
+        "Cloud-shrouded surfaces"
+      ],
       "keyIdeas": [
         "Sunlight illuminates half of Venus. Our changing viewpoint reveals different fractions of that half.",
         "Venus appears small and nearly full on the far side of the Sun. It appears larger and crescent-shaped when closer to Earth.",
@@ -399,6 +444,11 @@
     {
       "id": "terrestrial-10",
       "title": "A black dot crosses the Sun",
+      "keyConcepts": [
+        "Transits of Venus",
+        "Orbital tilt and rarity",
+        "Jeremiah Horrocks’s 1639 observation"
+      ],
       "keyIdeas": [
         "A transit occurs when Venus passes directly between Earth and the Sun and appears against the Sun’s disk.",
         "The tilt between the orbits usually takes Venus above or below the Sun as seen from Earth, making transits rare.",
@@ -427,6 +477,11 @@
     {
       "id": "terrestrial-11",
       "title": "Using Venus to measure the solar system",
+      "keyConcepts": [
+        "Relative AU scale vs. actual distance",
+        "Parallax during a transit",
+        "Closest approach vs. always nearest"
+      ],
       "keyIdeas": [
         "Knowing relative orbital distances in AU gives the proportions of the solar system. Measuring one distance in miles sets the scale for the others.",
         "Observers at different places on Earth see Venus trace slightly different paths across the Sun. This parallax can be used to estimate the Earth–Sun distance.",
@@ -456,6 +511,11 @@
     {
       "id": "terrestrial-12",
       "title": "What lies beneath the clouds of Venus?",
+      "keyConcepts": [
+        "Microwave and spacecraft measurements",
+        "Carbon dioxide atmosphere and sulfuric acid clouds",
+        "Heat trapping on Venus"
+      ],
       "keyIdeas": [
         "Microwave observations and spacecraft measurements overturned the picture of Venus as a mild, wet world.",
         "Carbon dioxide gas makes up most of the atmosphere. Droplets of sulfuric acid form the clouds.",
@@ -485,6 +545,11 @@
     {
       "id": "terrestrial-13",
       "title": "Landing on Venus and mapping it from orbit",
+      "keyConcepts": [
+        "Venera landers under extreme heat and pressure",
+        "Radar mapping through clouds",
+        "Venus’s backward rotation and solar day"
+      ],
       "keyIdeas": [
         "The extreme heat and pressure on Venus limited how long the Venera landers could send pictures.",
         "Radar can penetrate the clouds of Venus. Reflected signals reveal mountains, lava flows and craters.",
@@ -519,6 +584,11 @@
     {
       "id": "terrestrial-14",
       "title": "Mercury, the swift messenger",
+      "keyConcepts": [
+        "Mercury’s fast, short orbit",
+        "Observing near twilight and the horizon",
+        "Why Mercury is called quicksilver"
+      ],
       "keyIdeas": [
         "Mercury follows the shortest planetary orbit and travels fastest. Its year lasts about 88 Earth days.",
         "Mercury appears close to the Sun in our sky, so twilight and obstacles on the horizon can hide it.",
@@ -551,6 +621,11 @@
     {
       "id": "terrestrial-15",
       "title": "A long day and hidden ice on Mercury",
+      "keyConcepts": [
+        "3-to-2 spin-orbit resonance",
+        "Permanent shadow and polar ice",
+        "Distance from the Sun vs. atmosphere"
+      ],
       "keyIdeas": [
         "Radar measurements showed that Mercury turns three times in two trips around the Sun. A solar day lasts two Mercury years.",
         "Mercury’s small axial tilt allows deep polar craters to shelter ice in permanent shadow even while sunlit ground becomes very hot.",

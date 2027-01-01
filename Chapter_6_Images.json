@@ -1,0 +1,249 @@
+{
+  "chapter": 6,
+  "title": "Chapter 6 - Jovian Planets",
+  "placement": "Slots follow the order of image descriptions in the reading edition.",
+  "images": [
+    {
+      "slot": 1,
+      "file": "images/Chapter_6_Telescope.png",
+      "title": "The spyglass",
+      "description": "The narrow eyepiece and large front lens lie along the same straight tube.",
+      "width": 1536,
+      "height": 1024,
+      "sources": [
+        {
+          "credit": "AI illustration reused from Chapter 1"
+        }
+      ],
+      "chunkId": "jovian-01"
+    },
+    {
+      "slot": 2,
+      "file": "images/Chapter_6_Full_Disk_Uranus.png",
+      "title": "Uranus in infrared light",
+      "description": "Webb sees bright, nested rings around Uranus. Infrared light is shown in visible colors, bringing out a bright polar cap.",
+      "width": 1268,
+      "height": 1268,
+      "sources": [
+        {
+          "credit": "NASA, ESA, CSA, STScI / Joseph DePasquale",
+          "url": "https://science.nasa.gov/asset/webb/uranus-nircam-image/",
+          "asset": "https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2023/04/STScI-01GWQDPJTF1MY8ZGN4WBMWMACJ.png"
+        }
+      ],
+      "chunkId": "jovian-01"
+    },
+    {
+      "slot": 3,
+      "file": "images/Chapter_6_Reflector.png",
+      "title": "A telescope on a movable stand",
+      "description": "The long tube tilts on a wooden stand. An observer looks in from the side near the upper end of this reflector.",
+      "width": 746,
+      "height": 956,
+      "sources": [
+        {
+          "credit": "Jovian Planets, p. 67 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jovian-02"
+    },
+    {
+      "slot": 4,
+      "file": "images/Chapter_6_Newton.png",
+      "title": "Newton’s instrument",
+      "description": "An early drawing shows Newton’s short reflecting telescope on a ball-shaped pivot with its parts sketched below.",
+      "width": 546,
+      "height": 525,
+      "sources": [
+        {
+          "credit": "Jovian Planets, p. 68 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jovian-03"
+    },
+    {
+      "slot": 5,
+      "file": "images/Chapter_6_Motion.png",
+      "title": "One point moves",
+      "description": "The white stars keep their pattern. The turquoise point moves left between observations. Color and displacement are exaggerated for comparison.",
+      "width": 1440,
+      "height": 530,
+      "sources": [
+        {
+          "credit": "Original teaching diagram • schematic"
+        }
+      ],
+      "chunkId": "jovian-04"
+    },
+    {
+      "slot": 6,
+      "file": "images/Chapter_6_Rings.png",
+      "title": "A tilted family",
+      "description": "A ring appears as a steep oval around Uranus. Bright points nearby are moons.",
+      "width": 548,
+      "height": 525,
+      "sources": [
+        {
+          "credit": "Jovian Planets, p. 69 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jovian-06"
+    },
+    {
+      "slot": 7,
+      "file": "images/Chapter_6_Seasons.png",
+      "title": "Seven years of changing perspective",
+      "description": "From 2001 at left to 2007 at right the apparent oval of the rings narrows to a line as Uranus approaches equinox.",
+      "width": 1117,
+      "height": 304,
+      "sources": [
+        {
+          "credit": "Jovian Planets, p. 71 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jovian-06"
+    },
+    {
+      "slot": 8,
+      "file": "images/Chapter_6_Moons.png",
+      "title": "Five large moons",
+      "description": "From left to right are Umbriel, Titania, Ariel, Oberon and Miranda. The portraits are enlarged to similar widths for comparing surface features, not sizes.",
+      "width": 1600,
+      "height": 410,
+      "sources": [
+        {
+          "credit": "Jovian Planets, p. 72 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jovian-07"
+    },
+    {
+      "slot": 9,
+      "file": "images/Chapter_6_Miranda.png",
+      "title": "A patchwork of ridges",
+      "description": "Parallel ridges cross Miranda’s bright face. Deep grooves interrupt the curve of the horizon.",
+      "width": 388,
+      "height": 372,
+      "sources": [
+        {
+          "credit": "Jovian Planets, p. 73 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jovian-07"
+    },
+    {
+      "slot": 10,
+      "file": "images/Chapter_6_Voyager_Uranus.png",
+      "title": "A quiet face",
+      "description": "Uranus looks nearly featureless in this view. Other wavelengths reveal far more detail in the clouds.",
+      "width": 546,
+      "height": 541,
+      "sources": [
+        {
+          "credit": "Jovian Planets, p. 70 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jovian-07"
+    },
+    {
+      "slot": 11,
+      "file": "images/Chapter_6_Prediction.png",
+      "title": "A growing discrepancy",
+      "description": "The two rows line up at first. Later the observed points fall farther to the right of their predictions. This invented example shows how a pattern can emerge from small errors.",
+      "width": 1440,
+      "height": 520,
+      "sources": [
+        {
+          "credit": "Original teaching diagram • schematic"
+        }
+      ],
+      "chunkId": "jovian-08"
+    },
+    {
+      "slot": 12,
+      "file": "images/Chapter_6_Neptune.png",
+      "title": "Neptune in 1989",
+      "description": "Voyager 2 recorded a dark oval and bright streaks of cloud on Neptune. The oval was called the Great Dark Spot.",
+      "width": 547,
+      "height": 547,
+      "sources": [
+        {
+          "credit": "Jovian Planets, p. 74 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jovian-11"
+    },
+    {
+      "slot": 13,
+      "file": "images/Chapter_6_Webb_Neptune.png",
+      "title": "Neptune’s faint rings",
+      "description": "In Webb’s infrared view, narrow rings surround Neptune below and to the right of the bright spiked point. That point is Triton. The spikes come from the telescope.",
+      "width": 1059,
+      "height": 1059,
+      "sources": [
+        {
+          "credit": "NASA, ESA, CSA, STScI / Joseph DePasquale and Naomi Rowe-Gurney",
+          "url": "https://science.nasa.gov/asset/webb/neptune-nircam/",
+          "asset": "https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2022/09/STScI-01GCCVKJAMF8RJ79STAVK4CXQA.png"
+        }
+      ],
+      "chunkId": "jovian-12"
+    },
+    {
+      "slot": 14,
+      "file": "images/Chapter_6_Plains.png",
+      "title": "Triton’s plains",
+      "description": "A relatively smooth plain borders rougher terrain on Triton. Scattered pits interrupt the surface.",
+      "width": 422,
+      "height": 207,
+      "sources": [
+        {
+          "credit": "Jovian Planets, p. 75 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jovian-12"
+    },
+    {
+      "slot": 15,
+      "file": "images/Chapter_6_Melon.png",
+      "title": "Cantaloupe terrain",
+      "description": "Ridges and rounded depressions on Triton give the ground the texture of a melon rind.",
+      "width": 413,
+      "height": 204,
+      "sources": [
+        {
+          "credit": "Jovian Planets, p. 75 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jovian-12"
+    },
+    {
+      "slot": 16,
+      "file": "images/Chapter_6_Scale.png",
+      "title": "Comparing planet diameters",
+      "description": "The four small inner planets are followed by Jupiter, Saturn, Uranus and Neptune. The row compares sizes. The spaces between worlds are compressed.",
+      "width": 1010,
+      "height": 322,
+      "sources": [
+        {
+          "credit": "Jovian Planets, p. 75 (supplied PDF)"
+        }
+      ],
+      "chunkId": "jovian-13"
+    },
+    {
+      "slot": 17,
+      "file": "images/Chapter_6_Years.png",
+      "title": "Lengths of years",
+      "description": "Each bar starts at the same point. Neptune’s 165-year orbit takes nearly twice as long as Uranus’s 84-year orbit and almost fourteen times as long as Jupiter’s.",
+      "width": 1440,
+      "height": 620,
+      "sources": [
+        {
+          "credit": "Original teaching diagram • schematic"
+        }
+      ],
+      "chunkId": "jovian-13"
+    }
+  ]
+}
