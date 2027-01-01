@@ -1,0 +1,953 @@
+{
+  "title": "Chapter 3 - Terrestrial Planets",
+  "source": "Chapter_3_Terrestrial_Planets_Reading_Edition.txt",
+  "sourceSHA256": "b5f2ad8c39528d5b19bca4012a8e5082708426b2bd9bcaabf0e6a2df0d5c139e",
+  "chunks": [
+    {
+      "id": "terrestrial-01",
+      "title": "Four rocky worlds and four giants",
+      "keyIdeas": [
+        "Mercury, Venus, Earth and Mars are the inner planets in order from the Sun. Each has a rocky surface and a metal-rich core.",
+        "All four outer planets have deep atmospheres and no solid surface like Earth’s. Jupiter and Saturn consist mostly of hydrogen and helium.",
+        "Uranus and Neptune contain a greater proportion of substances such as water, ammonia and methane. Astronomers call these ices even when they form a hot fluid inside a planet."
+      ],
+      "content": [
+        {
+          "file": "Chapter_3_Telescope.png",
+          "caption": "The nested tubes of a brass spyglass extend from the eyepiece to the front lens.",
+          "credit": "AI illustration reused from Chapter 1"
+        },
+        {
+          "text": "Explore"
+        },
+        {
+          "text": "1. Is water found on Mars?\n2. Which planet can be seen in the daytime with the unaided eyes?\n3. Why did ancient people match Mercury with quicksilver?"
+        },
+        {
+          "text": "Before spacecraft landed on Mars and Venus or photographed Mercury up close, astronomers already described those planets as Earth-like. They grouped the four planets nearest the Sun together as terrestrial planets. The word terrestrial is from a Latin word terra, meaning Earth. The four inner planets — Mercury, Venus, Earth, and Mars — are alike in many ways. Each has a rocky surface and a core rich in metal, mostly iron."
+        },
+        {
+          "text": "You may have heard all four outer planets called gas giants. It is easy to see why. Jupiter, Saturn, Uranus and Neptune are enormous, and all four have deep atmospheres containing hydrogen and helium. If you could descend through their clouds, you would find the gas growing denser as the pressure increased. You would never reach a rocky surface like the ground under your feet."
+        },
+        {
+          "text": "Astronomers call all four giant planets. To tell the two pairs apart, they look at what makes up most of each planet. Jupiter and Saturn are gas giants. Most of their mass is hydrogen and helium. Jupiter alone is about 11 times as wide as Earth."
+        },
+        {
+          "text": "Uranus and Neptune are ice giants. Scientists think their interiors contain a much larger share of water, ammonia and methane. These substances can freeze into ices in the cold outer solar system. Astronomers keep the name “ices” when they talk about those ingredients, even deep inside a planet where heat and pressure can turn them into a hot, dense fluid. So an ice giant has no frozen surface where you could lace up a pair of skates!"
+        },
+        {
+          "file": "Chapter_3_Giant_Planets.png",
+          "caption": "Jupiter and Saturn are gas giants. Uranus and Neptune are ice giants. All four have thick atmospheres. The portraits use different scales and color processing.",
+          "credit": "Kevin M. Gill (CC BY), NASA/JPL-Caltech/SwRI/MSSS / NASA/JPL-Caltech/Space Science Institute / NASA/JPL-Caltech",
+          "source": "https://science.nasa.gov/jupiter/facts/"
+        }
+      ]
+    },
+    {
+      "id": "terrestrial-02",
+      "title": "Craters and canyons on Mars",
+      "keyIdeas": [
+        "Impacts leave craters on both Earth and Mars. Weathering and other changes to Earth’s surface can erase their traces.",
+        "Pictures at different magnifications can hide enormous differences in size. Comparing widths or lengths gives a better sense of scale."
+      ],
+      "content": [
+        {
+          "text": "In the telescope, Mars appears to be Earth-like, especially the light and dark markings on its solid surface and white polar caps. Mars landers showed even greater similarities. Mars has valleys, mountains, canyons, sand dunes, craters, and volcanoes."
+        },
+        {
+          "text": "Many ancient impact craters are better preserved on Mars than on Earth. Wind, running water, ice and changes in Earth’s crust have erased or buried many of our craters. One exceptionally well-preserved example is Barringer Meteor Crater near Winslow, Arizona. A space rock about 150 feet across blasted out a hole nearly a mile wide and more than 550 feet deep."
+        },
+        {
+          "text": "Mars has thousands of craters larger than the one in Arizona. It has so many that only a few have been named. One named crater is Lowell Crater, in honor of Percival Lowell. Found in the southern hemisphere of Mars in the Aonia Terra region, Lowell Crater is about 125 miles across."
+        },
+        {
+          "file": "Chapter_3_Craters.png",
+          "caption": "These craters are shown at different scales. Lowell Crater on Mars is about 125 times as wide as Barringer Crater in Arizona.",
+          "credit": "Terrestrial Planets, p. 31 (supplied PDF)"
+        },
+        {
+          "text": "Earth’s Grand Canyon is 277 miles long, up to 18 miles wide and more than a mile deep in places. Its length is about one hundredth of the way around Earth. But on Mars, Valles Marineris (named after the Mariner 9 Mars orbiter that discovered it) runs nearly one-fifth of the way around the planet. This enormous canyon system stretches about 2,500 miles. In places it is more than 100 miles wide and about four miles deep. A traveler following its length would cover about nine Grand Canyons laid end to end."
+        },
+        {
+          "file": "Chapter_3_Mars_Valles_Marineris.jpg",
+          "caption": "A long, branching canyon system cuts across the middle of this mosaic of Viking orbiter images of Mars.",
+          "credit": "NASA/JPL/USGS",
+          "source": "https://science.nasa.gov/photojournal/valles-marineris-hemisphere/"
+        },
+        {
+          "file": "Chapter_3_Canyon_Profiles.png",
+          "caption": "The Grand Canyon profile fits inside the much wider Valles Marineris profile. The diagram stretches the vertical scale four times and uses rounded dimensions for selected sections.",
+          "credit": "Terrestrial Planets, p. 31 (supplied PDF)"
+        }
+      ]
+    },
+    {
+      "id": "terrestrial-03",
+      "title": "Olympus Mons and the search for water",
+      "keyIdeas": [
+        "Mountain heights depend on the starting point used to measure them. Olympus Mons is much larger than Everest or Mauna Kea.",
+        "Mars has water ice at its poles and in the ground. Low air pressure makes exposed liquid water unstable even when the surface warms.",
+        "Temperature ranges depend on both endpoints. Comparing selected temperatures is different from comparing records."
+      ],
+      "content": [
+        {
+          "text": "How about mountains? Earth is almost twice as wide as Mars. Mount Everest, high in the Himalayas, rises more than 29,000 feet above sea level. Measured from its base on the ocean floor, the Hawaiian volcano Mauna Kea is taller still."
+        },
+        {
+          "text": "Both are dwarfed by Olympus Mons, Latin for Mount Olympus. This Martian volcano rises roughly 14 miles above the surrounding plains. Its broad slopes spread across an area comparable in width to the state of Arizona. It is the largest known volcano in the solar system."
+        },
+        {
+          "file": "Chapter_3_Mountain_Profiles.png",
+          "caption": "The broad profile of Olympus Mons dwarfs Everest and Mauna Kea. The diagram shows Everest above sea level and Mauna Kea from the ocean floor. Heights are exaggerated tenfold.",
+          "credit": "Terrestrial Planets, p. 32 (supplied PDF)"
+        },
+        {
+          "file": "Chapter_3_Olympus_Mons.png",
+          "caption": "The outline of Arizona over Olympus Mons shows how far the volcano spreads across Mars.",
+          "credit": "Terrestrial Planets, p. 32 (supplied PDF)"
+        },
+        {
+          "text": "Earth has abundant water in three states. Think of a frozen lake, a running stream and invisible water vapor in the air. Mars has water ice at its poles and in the soil, along with small amounts of water vapor in the atmosphere."
+        },
+        {
+          "text": "In certain areas, the temperature on Mars can rise above the melting temperature of water. Temperature is only part of the story. The air pressure on Mars is so low that liquid water exposed at the surface usually boils away or freezes quickly. Ice can also turn directly into water vapor. This change from a solid to a gas is called sublimation."
+        },
+        {
+          "file": "Chapter_3_Polar_Cap.png",
+          "caption": "Dark spiral troughs interrupt the bright ice of a Martian polar cap.",
+          "credit": "Terrestrial Planets, p. 32 (supplied PDF)"
+        },
+        {
+          "text": "Some of the coldest conditions measured on Earth occur during the Antarctic winter. In July 1983, the Soviet Vostok research station recorded about −129°F. Death Valley in California reached 134°F on July 10, 1913."
+        },
+        {
+          "text": "To practice finding a temperature range, imagine readings of −127°F and 134°F on Earth and −225°F and 60°F on Mars. The spans are 261°F and 285°F. The second span is 24°F wider. These examples mix different places and seasons, so they do not establish the full range of temperatures possible on either planet."
+        }
+      ]
+    },
+    {
+      "id": "terrestrial-04",
+      "title": "Martian air, ice and red dust",
+      "keyIdeas": [
+        "Earth’s air is mostly nitrogen and oxygen. The thin atmosphere of Mars is mostly carbon dioxide.",
+        "Water ice remains at the poles while seasonal carbon dioxide frost and snow enlarge the caps in winter and turn back to gas as spring arrives.",
+        "Wind spreads dust containing iron oxides, giving Mars its reddish appearance."
+      ],
+      "content": [
+        {
+          "text": "Dry air on Earth contains about 78 percent nitrogen and 21 percent oxygen. Most of the rest is argon, with small amounts of carbon dioxide and other gases. The amount of water vapor varies from place to place. The thin air on Mars is about 95 percent carbon dioxide, with smaller amounts of nitrogen and argon and traces of oxygen and water vapor."
+        },
+        {
+          "text": "Earth’s atmosphere is about one-fifth oxygen. Oxygen is very active chemically and combines with most other elements. Plants, algae and certain bacteria release oxygen during photosynthesis. This helps replenish oxygen as it reacts with other substances, including iron in the ground. No comparable source is known on Mars."
+        },
+        {
+          "text": "Water is found in abundance on Earth. If Earth were a perfectly smooth globe and all the water from oceans, ice caps, glaciers, rivers, lakes, and all sources were spread evenly across its surface, the water would be about two miles deep. Mars has water, too, although not in as much abundance. Remote sensors show the white Martian polar regions contain water, as does the soil. Estimates of the total amount of water on Mars depend on how much ice lies buried underground. A layer spread over the whole planet would be much shallower than Earth’s."
+        },
+        {
+          "text": "A great deal of water at the Martian poles stays frozen throughout the year. Each winter, the polar cap in the colder hemisphere grows as carbon dioxide freezes out of the atmosphere. It can form frost on the ground or fall as dry-ice snow. As spring arrives, the dry ice changes directly back into gas."
+        },
+        {
+          "text": "These seasonal changes affect air pressure and winds. Windstorms pick up dust and carry it across the face of Mars. The dust is fine as flour. Iron oxides, related to the rust you see on iron, give the dust its reddish color. That is how Mars earned the name Red Planet."
+        }
+      ]
+    },
+    {
+      "id": "terrestrial-05",
+      "title": "Reading the planetary comparison table",
+      "keyIdeas": [
+        "An astronomical unit is based on the average Earth–Sun distance. A planet at 1.52 AU is about 52 percent farther from the Sun than Earth is.",
+        "A value relative to Earth uses Earth as 1. A gravity of 0.38 means an object weighs about 38 percent of its Earth weight.",
+        "Two planets can have similar surface gravity even when their masses and diameters differ, as Mercury and Mars do."
+      ],
+      "content": [
+        {
+          "text": "The table “Terrestrial Planets” compares Mercury, Venus, and Mars with Earth. The first entry is AU, an abbreviation that stands for astronomical unit. One AU is about 93 million miles, the average distance from Earth to the Sun. A distance of 1.52 AU is about one and a half times that far."
+        },
+        {
+          "file": "Chapter_3_Rocky_Planets.png",
+          "caption": "From left to right, Mercury, Venus, Earth and Mars. Earth and Venus are nearly the same size. Mercury is the smallest.",
+          "credit": "Terrestrial Planets, p. 33 (supplied PDF)"
+        },
+        {
+          "table": {
+            "title": "Terrestrial Planets",
+            "headers": [
+              "Property",
+              "Mercury",
+              "Venus",
+              "Earth",
+              "Mars"
+            ],
+            "rows": [
+              [
+                "Mean distance (AU)",
+                "0.39",
+                "0.72",
+                "1.00",
+                "1.52"
+              ],
+              [
+                "Orbital eccentricity",
+                "0.206",
+                "0.007",
+                "0.017",
+                "0.093"
+              ],
+              [
+                "Year (Earth days)",
+                "88",
+                "225",
+                "365.25",
+                "686.97"
+              ],
+              [
+                "Rotation period",
+                "58.65 days",
+                "243 days",
+                "23 h 56 min",
+                "24 h 37 min"
+              ],
+              [
+                "Equatorial diameter (miles)",
+                "3,032",
+                "7,522",
+                "7,926",
+                "4,221"
+              ],
+              [
+                "Diameter (Earth = 1)",
+                "0.38",
+                "0.95",
+                "1.00",
+                "0.53"
+              ],
+              [
+                "Axis tilt",
+                "0.03°",
+                "177°",
+                "23.5°",
+                "25.19°"
+              ],
+              [
+                "Mass (Earth = 1)",
+                "0.055",
+                "0.82",
+                "1.00",
+                "0.11"
+              ],
+              [
+                "Surface gravity (Earth = 1)",
+                "0.38",
+                "0.90",
+                "1.00",
+                "0.38"
+              ],
+              [
+                "Density (g/cm³)",
+                "5.43",
+                "5.24",
+                "5.52",
+                "3.95"
+              ],
+              [
+                "Bond albedo (approx.)",
+                "0.09",
+                "0.75",
+                "0.30",
+                "0.25"
+              ],
+              [
+                "Global internal magnetic field",
+                "Yes",
+                "No",
+                "Yes",
+                "No"
+              ]
+            ]
+          }
+        },
+        {
+          "text": "In rows marked Earth = 1, a value of 0.38 means 38 percent of Earth’s value. Compare the surface gravity on Mercury and Mars. Your weight would be about the same on both planets, even though Mars is larger and has about twice the mass of Mercury."
+        },
+        {
+          "text": "Density compares mass with volume. Bond albedo tells us the fraction of all incoming sunlight a planet reflects back into space. The values in the table are rounded. Venus reflects about three quarters of the sunlight it receives."
+        }
+      ]
+    },
+    {
+      "id": "terrestrial-06",
+      "title": "How stretched is an orbit?",
+      "keyIdeas": [
+        "Eccentricity measures how far an ellipse departs from a circle. A circle has zero eccentricity.",
+        "The sum of the distances from any point on an ellipse to its two foci stays constant. The Sun is at one focus of a planetary orbit.",
+        "Perihelion is the nearest point to the Sun and aphelion is the farthest. Greater eccentricity means a greater proportional change in distance."
+      ],
+      "content": [
+        {
+          "text": "The eccentricity of an orbit measures how much its shape differs from a circle. An ellipse looks like a stretched-out circle. Every point on a circle is the same distance from its center. An ellipse has a center too, but two other points help describe its shape. They are called foci (singular focus). Choose any point on the ellipse. Add its distance from one focus to its distance from the other. Move to another point on the ellipse and try again. The sum stays the same."
+        },
+        {
+          "file": "Chapter_3_Ellipse.png",
+          "caption": "Two segments from the black focal points meet at the edge of the ellipse. Their combined length stays constant as the meeting point moves along the curve.",
+          "credit": "Terrestrial Planets, p. 34 (supplied PDF)"
+        },
+        {
+          "text": "When both foci coincide, the orbit is a circle and its eccentricity is zero. As the foci move farther apart compared with the length of the ellipse, the eccentricity increases. For an ellipse it stays below 1. Most planets have an eccentricity near zero. But some comets have orbits that extend from near the Sun to far beyond the orbit of Pluto. Their orbits have an eccentricity of closer to one. The Sun occupies one focus of a planet’s elliptical orbit. The other focus is simply a point in space."
+        },
+        {
+          "text": "Because of a planet’s eccentricity, a planet will be closer to the Sun during part of its orbit. The closest approach to the Sun is called the perihelion. Helion is from helios, a Greek word meaning the Sun. (The Moon’s orbit is eccentric, too, but because it orbits the Earth, the Moon’s close approach to the Earth is called its perigee. Gee is a root word meaning Earth, as in geology.) The greatest distance a planet gets from the Sun is called the aphelion. Mars’ orbit is more eccentric than the Earth’s orbit, 0.093 versus 0.017."
+        },
+        {
+          "file": "Chapter_3_Orbits.png",
+          "caption": "The orbits of Mercury, Earth and Mars are compared with circles. The Sun is at one focus. Mercury has the largest eccentricity of the three.",
+          "credit": "Terrestrial Planets, p. 34 (supplied PDF)"
+        }
+      ]
+    },
+    {
+      "id": "terrestrial-07",
+      "title": "A spin, a day and a year",
+      "keyIdeas": [
+        "The orbital period measures one trip around the Sun. The rotation period measures one turn relative to distant stars.",
+        "Earth and Mars travel along their orbits as they spin, so each must turn a little farther for the Sun to return to the same position in the sky.",
+        "A planet can have magnetized rocks without having a global magnetic field like Earth’s."
+      ],
+      "content": [
+        {
+          "text": "The orbital period of a planet is the time to revolve around the Sun, while the rotation period is the time to rotate once on its axis. To measure one rotation, astronomers use distant stars as reference points. A solar day measures the time from one local noon to the next."
+        },
+        {
+          "text": "Picture Earth after one complete turn. In that time, Earth has moved a little way around the Sun. It must turn a bit farther for the Sun to reach the same place in the sky. For Earth, it takes about four minutes for the Sun to catch up. Earth’s day is four minutes longer than its rotation period. On Mars, a solar day lasts about 24 hours and 40 minutes, roughly two and a half minutes longer than one rotation."
+        },
+        {
+          "text": "The diameter of Mars is only about one-half the diameter of Earth (4,221 miles compared to 7,926 miles). The tilts of their axes are similar, about 25° for Mars and 23.5° for Earth. Mars has about one ninth of Earth’s mass and a little more than one third of Earth’s surface gravity. It is also less dense than Earth."
+        },
+        {
+          "text": "Mars has no global magnetic field like Earth’s. Some rocks in its crust still carry magnetism from long ago. A compass on Mars would not reliably point north."
+        }
+      ]
+    },
+    {
+      "id": "terrestrial-08",
+      "title": "The morning and evening star",
+      "keyIdeas": [
+        "Venus orbits closer to the Sun than Earth does, so it always appears relatively close to the Sun in our sky.",
+        "The morning star and evening star are the same planet seen at different times in its orbit.",
+        "Venus can be visible in daylight. The safer time to look for it is after sunset, with the Sun below the horizon."
+      ],
+      "content": [
+        {
+          "text": "The Red Planet is a colorful contrast to Venus, our nearest neighbor sunward. Venus shines with a brilliant white light. On a clear evening after the Sun sets, while the sky still glows, what appears to be a single bright star sometimes appears in the west. It comes out before any other stars. After the sky darkens it shines with a brilliant light far brighter than the brightest star. Under really dark skies without streetlights or the Moon to interfere, the “star” is so bright it can cast a shadow. The light is not a star. Instead it is Venus, the brightest object in the sky other than the Sun and Moon."
+        },
+        {
+          "text": "Because Venus orbits inside Earth’s orbit, it never appears far from the Sun in our sky. Venus first appears in the evening sky very low in the west shortly after the setting of the Sun. From night to night it appears higher in the sky after sunset. At favorable times it can remain visible for several hours after sunset. Later it draws closer to the Sun in our sky and disappears in the glare."
+        },
+        {
+          "file": "Chapter_3_Evening_Star.png",
+          "caption": "A bright point of light appears near the crescent Moon above a town at twilight. The bright point is Venus.",
+          "credit": "Terrestrial Planets, p. 35 (supplied PDF)"
+        },
+        {
+          "text": "On another part of its orbit, Venus appears in the east before sunrise. At first it rises just before the Sun. Later it rises well before dawn. Eventually it draws closer to the Sun in the sky again."
+        },
+        {
+          "text": "The names Morning Star and Evening Star describe these two appearances. At first, people believed the Morning and Evening Star were two different bodies. But the Greeks realized they were the same object. They identified it as a planet and gave it the name Aphrodite, the goddess of love. Venus is the Roman goddess of love. Of the eight planets, Venus is the only one whose English name comes from a goddess."
+        },
+        {
+          "text": "Venus can be so bright that people sometimes see it with their unaided eyes even in daylight. The nearby Moon can give observers a useful point of reference."
+        },
+        {
+          "text": "Safe observing: Wait until the Sun is fully below the horizon before looking for Venus or Mercury in the evening. Never look directly at the Sun or sweep the daytime sky with binoculars or a telescope. Sunlight through these instruments can permanently damage your eyes."
+        },
+        {
+          "text": "Other than tracking Venus and plotting its orbit, early astronomers could learn nothing more about Venus until the invention of the telescope."
+        }
+      ]
+    },
+    {
+      "id": "terrestrial-09",
+      "title": "Why Venus changes shape",
+      "keyIdeas": [
+        "Sunlight illuminates half of Venus. Our changing viewpoint reveals different fractions of that half.",
+        "Venus appears small and nearly full on the far side of the Sun. It appears larger and crescent-shaped when closer to Earth.",
+        "A bright planet can still hide its surface beneath clouds."
+      ],
+      "content": [
+        {
+          "text": "When Galileo turned his telescope to Venus, he saw it had phases like the Moon. The phases change as Venus orbits the Sun, from a thin crescent to a full phase. When Venus is on the far side of the Sun, its illuminated half faces Earth. At that distance its disk looks smallest. Near the exact full phase it is usually hidden in the Sun’s glare."
+        },
+        {
+          "text": "As Venus draws closer to Earth, its disk appears larger, but we see less of the sunlit half. Venus reaches its greatest brightness as a crescent, when its large apparent size makes up for the smaller fraction lit. As the crescent gets thinner still, the planet dims."
+        },
+        {
+          "file": "Chapter_3_Venus_Phases.jpg",
+          "caption": "A sequence of telescopic views shows Venus appearing larger as the sunlit fraction visible from Earth grows smaller. The curved arrangement combines separate observations.",
+          "credit": "Stéphane Gonzales (CC BY 4.0), via NASA APOD",
+          "source": "https://science.nasa.gov/image-article/apod-2024-january-8-the-phases-of-venus/"
+        },
+        {
+          "text": "Even a large crescent Venus appears only about one thirtieth as wide as the Moon. Venus is, of course, more than three times larger than the Moon, but because of the distance it seems far smaller. Some sharp-eyed observers claim to have seen the crescent horns of Venus with their eyes alone. Others dismiss such claims. A small telescope can show the crescent clearly after sunset. Greater magnification makes the planet appear larger, but its surface remains hidden beneath thick clouds."
+        },
+        {
+          "file": "Chapter_3_Venus_Clouds_Radar.png",
+          "caption": "The clouds of Venus hide its rocky surface in ordinary light. Radar reveals the landscape underneath.",
+          "credit": "NASA/JPL-Caltech / Terrestrial Planets, p. 36 (supplied PDF)",
+          "source": "https://science.nasa.gov/venus/venus-facts/"
+        }
+      ]
+    },
+    {
+      "id": "terrestrial-10",
+      "title": "A black dot crosses the Sun",
+      "keyIdeas": [
+        "A transit occurs when Venus passes directly between Earth and the Sun and appears against the Sun’s disk.",
+        "The tilt between the orbits usually takes Venus above or below the Sun as seen from Earth, making transits rare.",
+        "Horrocks checked an earlier prediction with new calculations and recorded the transit in 1639."
+      ],
+      "content": [
+        {
+          "text": "Despite its hidden face, Venus remained a fascinating object to astronomers, especially when they calculated its orbit and found that it would occasionally pass across in front of the Sun. Venus’ orbital plane is set at a small angle to Earth’s. They are inclined to one another by about 3.4 degrees. Most of the time, Venus passes above or below the Sun. On rare occasions, however, Venus passes across the face of the Sun, an event called a transit of Venus."
+        },
+        {
+          "text": "In England, a young astronomer named Jeremiah Horrocks devoted his spare time to studying the sky. Astronomers calculated that Venus would make a near miss of the Sun sometime in 1639. Horrocks redid the calculations and predicted a transit on November 24, 1639, by the calendar then used in England. That date corresponds to December 4 in today’s calendar."
+        },
+        {
+          "text": "Clouds and other duties kept him from observing until the afternoon. Horrocks watched a projected image of the Sun on paper instead of looking at it directly. This was a historical observing method. Do not try to copy the setup. At first he saw no evidence of the planet and thought he had missed it."
+        },
+        {
+          "text": "Finally, at 3:15 p.m., he saw the black dot of Venus moving across the face of the Sun. The tiny disk covered about one thousandth of the Sun’s face. He watched and took measurements until the Sun set. Horrocks and his friend William Crabtree made the first recorded observations of a transit of Venus from separate locations."
+        },
+        {
+          "file": "Chapter_3_Transit.png",
+          "caption": "At left, an illustration of Jeremiah Horrocks observing in 1639 and a drawing of the transit. At right, Venus appears as a black dot crossing the Sun in 2004.",
+          "credit": "Terrestrial Planets, p. 37 (supplied PDF)"
+        }
+      ]
+    },
+    {
+      "id": "terrestrial-11",
+      "title": "Using Venus to measure the solar system",
+      "keyIdeas": [
+        "Knowing relative orbital distances in AU gives the proportions of the solar system. Measuring one distance in miles sets the scale for the others.",
+        "Observers at different places on Earth see Venus trace slightly different paths across the Sun. This parallax can be used to estimate the Earth–Sun distance.",
+        "Of all the planets, Venus can come closest to Earth. That does not mean it is always the nearest planet."
+      ],
+      "content": [
+        {
+          "text": "At that time, astronomers gave solar system distances in astronomical units (AUs). They had developed a scale model of the solar system and could calculate the relative location of a planet compared to Earth’s distance. They needed to learn the distances in actual values such as millions of miles."
+        },
+        {
+          "text": "Horrocks used the 1639 transit to estimate the distance from Earth to the Sun. Later, Edmond Halley proposed a way to improve the estimate. Observers far apart on Earth would see Venus follow slightly different tracks across the face of the Sun. This apparent shift is parallax. Timing the transit from several locations would help astronomers measure the shift."
+        },
+        {
+          "text": "Transits come in pairs, eight years apart, with a long gap between the pairs. After 1639, the next transits occurred in 1761 and 1769, followed by pairs in 1874 and 1882, then 2004 and 2012. The next pair will occur in 2117 and 2125."
+        },
+        {
+          "text": "For the 1761 transit, astronomers traveled to distant observing sites, including Siberia and the Cape of Good Hope. They planned to accurately measure their location in latitude and longitude and exactly time the start of the transit. It was difficult to judge the exact instant when the small dark disk of Venus touched the edge of the Sun. Even small timing errors affected the answer."
+        },
+        {
+          "text": "In 1769, observers tried again. James Cook and Charles Green observed from Tahiti. By comparing observations from many locations, astronomers improved their estimate of the scale of the solar system. Today we know Earth’s average distance from the Sun is about 93 million miles."
+        },
+        {
+          "text": "Once Earth’s distance was known, astronomers calculated the size of the orbits of other planets, including Venus. Venus is about 67 million miles from the Sun. At closest approach, Venus can come within about 25 million miles of Earth. No other planet comes that close. Which planet is nearest at any particular time depends on where the planets are in their orbits."
+        }
+      ]
+    },
+    {
+      "id": "terrestrial-12",
+      "title": "What lies beneath the clouds of Venus?",
+      "keyIdeas": [
+        "Microwave observations and spacecraft measurements overturned the picture of Venus as a mild, wet world.",
+        "Carbon dioxide gas makes up most of the atmosphere. Droplets of sulfuric acid form the clouds.",
+        "The dense atmosphere slows the escape of heat, keeping the surface extremely hot even at night."
+      ],
+      "content": [
+        {
+          "text": "The surface of Venus remained a mystery for centuries. Clouds hid its face. Some astronomers imagined that the clouds were made of water droplets. Some thought the water evaporated from a gigantic ocean that covered the entire surface of the planet. Others predicted that an unbroken marsh and swamp covered its surface. In that imagined world, rain fell in a constant torrent. It became popular to think of Venus as a watery, warm, and humid Earth."
+        },
+        {
+          "text": "A telescope can collect forms of light our eyes cannot see. The visible spectrum consists of the colors red through violet. Infrared radiation (light waves longer than red and below red in the spectrum) is invisible to human eyes but can be felt as heat rays. In the 1950s radio astronomers detected surprisingly strong microwave radiation from Venus. It suggested that the planet might be much hotter than its cloudy appearance led people to expect."
+        },
+        {
+          "text": "In 1962 the United States spacecraft Mariner 2 flew past Venus. Its microwave and infrared measurements helped show that the intense heat came from below the much cooler cloud tops. Later probes measured the conditions directly."
+        },
+        {
+          "text": "The atmosphere of Venus consists mostly of carbon dioxide gas. Droplets of sulfuric acid make up the thick clouds. The pressure at the surface is about 90 times the air pressure at sea level on Earth."
+        },
+        {
+          "text": "Sunlight warms the surface. The hot ground gives off infrared radiation, and the thick atmosphere slows the escape of that energy into space. This powerful greenhouse effect helps keep the surface near 870°F, hot enough to melt lead. It stays extremely hot even through the long night."
+        },
+        {
+          "text": "The view from the surface of Venus would be a gloomy one. Anybody on its surface would have to take the word of other travelers that beyond the clouds were a Sun, planets, and stars. Venus has no Moon, but even if it did, a surface dweller would not be able to see it."
+        }
+      ]
+    },
+    {
+      "id": "terrestrial-13",
+      "title": "Landing on Venus and mapping it from orbit",
+      "keyIdeas": [
+        "The extreme heat and pressure on Venus limited how long the Venera landers could send pictures.",
+        "Radar can penetrate the clouds of Venus. Reflected signals reveal mountains, lava flows and craters.",
+        "Venus spins backward compared with Earth. A single rotation takes longer than a Venus year, while a solar day is shorter."
+      ],
+      "content": [
+        {
+          "text": "Getting pictures from the ground was a difficult challenge. In the 1960s, the United States and Soviet Union engaged in what became known as the Space Race. They sent unmanned vehicles to the Moon, Mars, Venus, and elsewhere."
+        },
+        {
+          "text": "In 1975, Soviet spacecraft Venera 9 and Venera 10 parachuted to the surface of Venus. They transmitted black-and-white photographs of a rocky landscape and sent data for roughly an hour each. In 1982 Venera 13 sent back color images and survived for about two hours. Extreme heat and pressure made it difficult to keep the instruments working."
+        },
+        {
+          "text": "A spacecraft in orbit avoids the conditions on the ground. Radar sends radio waves through the clouds and records their echoes. The time an echo takes to return helps reveal how high the ground is. The United States Magellan spacecraft made a radar map of the surface. The surface of Venus is rocky and much of its surface appears to be made of basalt — cooled lava. Like Mars and Earth, it has volcanoes, lava flows, craters, and two highlands that would be continents if it had a watery surface."
+        },
+        {
+          "file": "Chapter_3_Venus_Volcanoes.png",
+          "caption": "A perspective view made from Magellan radar data shows Sif Mons on the left and Gula Mons on the right. The vertical scale is exaggerated.",
+          "credit": "Terrestrial Planets, p. 38 (supplied PDF)"
+        },
+        {
+          "text": "Radar measurements also helped astronomers study the rotation of Venus. Venus takes 243 days to rotate once, far longer than the rotation rate of Mars and Earth. Yet it needs only 225 days to go around the Sun. Venus spins in the opposite direction from Earth. If you could see the Sun through the clouds, it would rise in the west and set in the east. With this backward spin and the planet’s motion around the Sun, one sunrise to the next takes about 117 Earth days."
+        },
+        {
+          "text": "Refer back to the table of terrestrial planets and see how Venus compares to Earth. Notice that the tilt of the axis is 177 degrees, nearly upside-down. (A tilt of 180 degrees would be exactly upside down.) Astronomers list the tilt this way to account for the backward rotation."
+        },
+        {
+          "text": "To demonstrate this, make a fist with your right hand with the thumb pointed up. As seen from above the fingers curl in a counterclockwise direction. Now turn your fist upside-down. The fingers curl in a clockwise direction, the same direction as Venus’ rotation. Astronomers think of Venus as an upside-down planet."
+        }
+      ]
+    },
+    {
+      "id": "terrestrial-14",
+      "title": "Mercury, the swift messenger",
+      "keyIdeas": [
+        "Mercury follows the shortest planetary orbit and travels fastest. Its year lasts about 88 Earth days.",
+        "Mercury appears close to the Sun in our sky, so twilight and obstacles on the horizon can hide it.",
+        "The name quicksilver recalls how quickly Mercury moves against the background sky."
+      ],
+      "content": [
+        {
+          "text": "The last of the four terrestrial planets we will visit is Mercury, the closest planet to the Sun. People of ancient times associated metals with the planets. They matched the Sun with gold, the Moon with silver and Mars with rusty iron."
+        },
+        {
+          "text": "Mercury reminded them of quicksilver, a liquid metal that darts about in little beads. We now call the metal mercury. It is poisonous. Never touch it or try to play with it. Like quicksilver, the planet Mercury seemed to move rapidly. The Greeks thought of Mercury as a runner carrying important messages. They pictured him with wings on his feet. Their name for Mercury was Hermes."
+        },
+        {
+          "text": "Mercury’s average distance from the Sun is about 36 million miles. It travels faster than any other planet. Like a fast runner on an inside track, Mercury whirls around the Sun in only 88 days."
+        },
+        {
+          "text": "Like Venus, Mercury is called a morning and evening star. But it does not share Venus’ brilliance nor does it rise as high in the sky. Mercury never appears more than about 28 degrees from the Sun in our sky. After sunset, it is low in the western sky. It must compete with twilight glow and is often hidden by mountains or tall trees. Before sunrise it can sometimes be seen low in the east."
+        },
+        {
+          "text": "For an evening view, wait until the Sun has completely set. Look for a clear western horizon with no mountains, buildings or tall trees in the way. The nearby Moon can sometimes help you find Mercury. Use your eyes alone and never search while the Sun is above the horizon."
+        },
+        {
+          "file": "Chapter_3_Mercury_Debussy.jpg",
+          "caption": "Bright rays extend from the crater Debussy near the bottom of this MESSENGER view of Mercury.",
+          "credit": "NASA/JHUAPL/Carnegie Institution of Washington",
+          "source": "https://science.nasa.gov/mercury/facts/"
+        }
+      ]
+    },
+    {
+      "id": "terrestrial-15",
+      "title": "A long day and hidden ice on Mercury",
+      "keyIdeas": [
+        "Radar measurements showed that Mercury turns three times in two trips around the Sun. A solar day lasts two Mercury years.",
+        "Mercury’s small axial tilt allows deep polar craters to shelter ice in permanent shadow even while sunlit ground becomes very hot.",
+        "Venus stays hotter than Mercury because of its dense atmosphere. Distance from the Sun alone does not determine surface temperature."
+      ],
+      "content": [
+        {
+          "text": "Studying the surface of Mercury from Earth-based telescopes is difficult. Its phases are easier to see than its surface markings. Early observers sometimes saw familiar markings in the same places on different visits. By the late 1800s many astronomers thought Mercury always kept the same side facing the Sun, much as the Moon keeps the same side facing Earth."
+        },
+        {
+          "text": "Imagine what that would mean. One turn relative to the stars would take exactly one orbit, or 88 Earth days. One side of Mercury would be in permanent daylight, and the other would face the cold darkness of space. No regular sunrise would break that night."
+        },
+        {
+          "text": "In 1965, astronomers bounced radar signals off Mercury from Earth and discovered that Mercury turns once in about 59 Earth days. More precise measurements give about 58.6 days. During the time to go around the Sun two times, Mercury spins on its axis three times. This pattern is called a 3-to-2 spin-orbit resonance. From one sunrise to the next, 176 Earth days pass. A solar day on Mercury lasts two Mercury years!"
+        },
+        {
+          "text": "Mariner 10, launched in 1973, went into orbit around the Sun in such a way as to pass close to Mercury on three occasions. It took pictures of the planet and sent back measurements of its temperature. Its pictures showed a heavily cratered landscape much like the Moon’s. Bright rays spread out from some craters. Most of the surface is dark and reflects little sunlight."
+        },
+        {
+          "text": "At midday some places on Mercury can reach about 800°F, hot enough to melt lead. At night, with almost no atmosphere to hold in heat, temperatures can fall to about −290°F. Venus is farther from the Sun but stays hotter because of its thick atmosphere."
+        },
+        {
+          "file": "Chapter_3_Mercury_North.png",
+          "caption": "Many craters overlap near the north pole of Mercury. Some deep crater floors never receive direct sunlight.",
+          "credit": "Terrestrial Planets, p. 40 (supplied PDF)"
+        },
+        {
+          "text": "Mercury’s axis is almost upright. Near the poles the Sun stays low in the sky. The rims of some deep craters block the sunlight all year, leaving parts of their floors in permanent shadow. Water ice can survive in those cold pockets."
+        },
+        {
+          "file": "Chapter_3_Mercury_Ice.jpg",
+          "caption": "Yellow marks radar evidence of water ice in craters near Mercury’s north pole. The yellow is an overlay, not the color of the ice.",
+          "credit": "NASA/JHUAPL/Carnegie Institution of Washington",
+          "source": "https://science.nasa.gov/photojournal/water-ice-on-mercury/"
+        },
+        {
+          "text": "Refer to the table of terrestrial planets for more information about Mercury. As you look at the table, compare and contrast the planets. Which has the highest gravity; which has the lowest? On which planet would you weigh about the same as you do on Earth?"
+        }
+      ]
+    }
+  ],
+  "appendix": [
+    "Discover (answers to Explore)",
+    "1. Mars has water ice at its poles and in the ground, along with water vapor in the air.\n2. Venus. For safe observing, wait until after sunset.\n3. Like drops of quicksilver, Mercury seems to move quickly.",
+    "Questions",
+    "1. List the four terrestrial planets in order from the Sun, separated by commas.",
+    "2. True or false? Lowell Crater on Mars is larger than Barringer Crater on Earth.",
+    "3. True or false? The Grand Canyon on Earth is the largest in the solar system.",
+    "4. The most common gas in the atmosphere of Mars is _______________.\n   A. carbon dioxide\n   B. nitrogen\n   C. oxygen\n   D. water vapor",
+    "5. The chemical compound that gives Mars its red color is\n   A. iron oxide\n   B. sulfur",
+    "6. Mars travels around the Sun in _____ orbit.\n   A. a circular\n   B. an elliptical",
+    "7. The larger planet is\n   A. Earth\n   B. Mars",
+    "8. The brightest object in the sky other than the Sun and Moon is _______________.",
+    "9. True or false? Of the eight planets, Venus is the only one with an English name taken from a goddess.",
+    "10. Galileo’s telescope showed that Venus has _______________ like the Moon.",
+    "11. Which of these planets can come closest to Earth?\n   A. Mars\n   B. Venus",
+    "12. Which condition, along with high pressure, limited how long the Venera landers worked on Venus?\n   A. acid rain\n   B. high temperature\n   C. intense cold\n   D. lack of sunlight to power solar cells",
+    "13. Mercury takes _______ days to orbit the Sun.\n   A. 88\n   B. 225\n   C. 365\n   D. 687",
+    "14. True or false? At one time, astronomers incorrectly believed Mercury kept the same side facing the Sun.",
+    "Explore More",
+    "Research the life of Copernicus and write a two-page biography that summarizes his astronomical achievements.",
+    "The gravity on Venus is about 0.90 times Earth’s gravity, and its year is 225 days. Calculate your weight on Venus. How many times has Venus gone around the Sun since you were born?",
+    "Mars and Mercury both have impact and volcanic craters. How do impact and volcanic craters differ in shape? Draw each in profile (side view), and from above.",
+    "Which terrestrial planet other than Earth would be the easiest place to build a permanent settlement? The hardest? Research some of the plans for making interplanetary voyages and permanent settlements on Mars.",
+    "Using an appropriate scale based on the size of the paper you have, draw circles to model the size of the terrestrial planets. Nest the circles inside one another with a common center. Label each circle to show the planet it represents. As a guide to diameter use the table of terrestrial planets. Color each circle based on the color that you think best represents that planet."
+  ],
+  "chapterReview": {
+    "discoverAnswers": [
+      {
+        "number": 1,
+        "text": "Mars has water ice at its poles and in the ground, along with water vapor in the air."
+      },
+      {
+        "number": 2,
+        "text": "Venus. For safe observing, wait until after sunset."
+      },
+      {
+        "number": 3,
+        "text": "Like drops of quicksilver, Mercury seems to move quickly."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ch3-q1",
+        "number": 1,
+        "prompt": "List the four terrestrial planets in order from the Sun, separated by commas.",
+        "answer": "Mercury, Venus, Earth, Mars",
+        "explanation": "Starting at the Sun, the four rocky planets are Mercury, Venus, Earth and Mars.",
+        "relatedChunkId": "terrestrial-01",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "Mercury Venus Earth Mars",
+          "Mercury, Venus, Earth, Mars",
+          "Mercury, Venus, Earth, and Mars",
+          "Mercury, Venus, Earth and Mars",
+          "Mercury Venus Earth and Mars",
+          "Mercury,Venus,Earth,Mars",
+          "Mercury Venus Earth Mars.",
+          "Mercury, Venus, Earth, Mars."
+        ]
+      },
+      {
+        "id": "ch3-q2",
+        "number": 2,
+        "prompt": "Lowell Crater on Mars is larger than Barringer Crater on Earth.",
+        "answer": "True",
+        "explanation": "Lowell Crater on Mars is about 125 miles across, while Barringer Crater on Earth is about one mile across.",
+        "relatedChunkId": "terrestrial-02",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch3-q3",
+        "number": 3,
+        "prompt": "The Grand Canyon on Earth is the largest in the solar system.",
+        "answer": "False",
+        "explanation": "Valles Marineris on Mars stretches about 2,500 miles, roughly nine times the length of the Grand Canyon.",
+        "relatedChunkId": "terrestrial-02",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch3-q4",
+        "number": 4,
+        "prompt": "The most common gas in the atmosphere of Mars is _______________.",
+        "answer": "A",
+        "explanation": "Carbon dioxide makes up about 95 percent of the Martian atmosphere.",
+        "relatedChunkId": "terrestrial-04",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "carbon dioxide"
+          },
+          {
+            "key": "B",
+            "label": "nitrogen"
+          },
+          {
+            "key": "C",
+            "label": "oxygen"
+          },
+          {
+            "key": "D",
+            "label": "water vapor"
+          }
+        ]
+      },
+      {
+        "id": "ch3-q5",
+        "number": 5,
+        "prompt": "The chemical compound that gives Mars its red color is",
+        "answer": "A",
+        "explanation": "Iron oxides in the dust give Mars its reddish color.",
+        "relatedChunkId": "terrestrial-04",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "iron oxide"
+          },
+          {
+            "key": "B",
+            "label": "sulfur"
+          }
+        ]
+      },
+      {
+        "id": "ch3-q6",
+        "number": 6,
+        "prompt": "Mars travels around the Sun in _____ orbit.",
+        "answer": "B",
+        "explanation": "Mars follows an ellipse with the Sun at one focus.",
+        "relatedChunkId": "terrestrial-06",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "a circular"
+          },
+          {
+            "key": "B",
+            "label": "an elliptical"
+          }
+        ]
+      },
+      {
+        "id": "ch3-q7",
+        "number": 7,
+        "prompt": "The larger planet is",
+        "answer": "A",
+        "explanation": "Earth is about 7,926 miles across at the equator. Mars is about 4,221 miles across.",
+        "relatedChunkId": "terrestrial-07",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Earth"
+          },
+          {
+            "key": "B",
+            "label": "Mars"
+          }
+        ]
+      },
+      {
+        "id": "ch3-q8",
+        "number": 8,
+        "prompt": "The brightest object in the sky other than the Sun and Moon is _______________.",
+        "answer": "Venus",
+        "explanation": "Venus is the brightest planet in our sky. Its clouds reflect a large share of the sunlight they receive.",
+        "relatedChunkId": "terrestrial-08",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "Venus",
+          "the planet Venus",
+          "Venus."
+        ]
+      },
+      {
+        "id": "ch3-q9",
+        "number": 9,
+        "prompt": "Of the eight planets, Venus is the only one with an English name taken from a goddess.",
+        "answer": "True",
+        "explanation": "Venus takes its English name from the Roman goddess of love.",
+        "relatedChunkId": "terrestrial-08",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch3-q10",
+        "number": 10,
+        "prompt": "Galileo’s telescope showed that Venus has _______________ like the Moon.",
+        "answer": "phases",
+        "explanation": "As Venus travels around the Sun, we see different amounts of its illuminated half.",
+        "relatedChunkId": "terrestrial-09",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "phases",
+          "phases.",
+          "different phases",
+          "a cycle of phases"
+        ]
+      },
+      {
+        "id": "ch3-q11",
+        "number": 11,
+        "prompt": "Which of these planets can come closest to Earth?",
+        "answer": "B",
+        "explanation": "Venus can come closer to Earth than Mars can. The distance changes as the planets move.",
+        "relatedChunkId": "terrestrial-11",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Mars"
+          },
+          {
+            "key": "B",
+            "label": "Venus"
+          }
+        ]
+      },
+      {
+        "id": "ch3-q12",
+        "number": 12,
+        "prompt": "Which condition, along with high pressure, limited how long the Venera landers worked on Venus?",
+        "answer": "B",
+        "explanation": "The intense heat, together with high pressure, limits the working lives of landers on Venus.",
+        "relatedChunkId": "terrestrial-13",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "acid rain"
+          },
+          {
+            "key": "B",
+            "label": "high temperature"
+          },
+          {
+            "key": "C",
+            "label": "intense cold"
+          },
+          {
+            "key": "D",
+            "label": "lack of sunlight to power solar cells"
+          }
+        ]
+      },
+      {
+        "id": "ch3-q13",
+        "number": 13,
+        "prompt": "Mercury takes _______ days to orbit the Sun.",
+        "answer": "A",
+        "explanation": "Mercury travels the shortest path around the Sun and has the fastest orbital speed. Its year lasts about 88 Earth days.",
+        "relatedChunkId": "terrestrial-14",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "88"
+          },
+          {
+            "key": "B",
+            "label": "225"
+          },
+          {
+            "key": "C",
+            "label": "365"
+          },
+          {
+            "key": "D",
+            "label": "687"
+          }
+        ]
+      },
+      {
+        "id": "ch3-q14",
+        "number": 14,
+        "prompt": "At one time, astronomers incorrectly believed Mercury kept the same side facing the Sun.",
+        "answer": "True",
+        "explanation": "Radar observations in 1965 showed that Mercury rotates about once every 59 Earth days. It makes three turns in two orbits.",
+        "relatedChunkId": "terrestrial-15",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      }
+    ],
+    "exploreMore": [
+      {
+        "index": 0,
+        "text": "Research the life of Copernicus and write a two-page biography that summarizes his astronomical achievements."
+      },
+      {
+        "index": 1,
+        "text": "The gravity on Venus is about 0.90 times Earth’s gravity, and its year is 225 days. Calculate your weight on Venus. How many times has Venus gone around the Sun since you were born?"
+      },
+      {
+        "index": 2,
+        "text": "Mars and Mercury both have impact and volcanic craters. How do impact and volcanic craters differ in shape? Draw each in profile (side view), and from above."
+      },
+      {
+        "index": 3,
+        "text": "Which terrestrial planet other than Earth would be the easiest place to build a permanent settlement? The hardest? Research some of the plans for making interplanetary voyages and permanent settlements on Mars."
+      },
+      {
+        "index": 4,
+        "text": "Using an appropriate scale based on the size of the paper you have, draw circles to model the size of the terrestrial planets. Nest the circles inside one another with a common center. Label each circle to show the planet it represents. As a guide to diameter use the table of terrestrial planets. Color each circle based on the color that you think best represents that planet."
+      }
+    ]
+  },
+  "reviewPolicy": {
+    "method": "socratic",
+    "scope": "Use only completed chunks from this sitting. Use their key ideas as goals and their content as context. Exclude the appendix and preview questions.",
+    "modes": [
+      "recall",
+      "understanding",
+      "application",
+      "explanation"
+    ],
+    "guidance": "Invite the learner to explain in their own words. Ask one short follow-up at a time, choosing it from what the learner has already said. Accept evidence across multiple ideas in one response. Probe gaps with hints or a new example. Do not require exact wording, visual identification, or a separate question for every idea.",
+    "assessment": "For each idea, use evidence from the learner alone. Distinguish demonstrated, partial, misconception and not yet evidenced. A missing answer is not evidence of a misconception. Record a brief reason for each judgment."
+  }
+}

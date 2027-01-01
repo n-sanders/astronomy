@@ -1,0 +1,303 @@
+{
+  "chapter": 3,
+  "title": "Chapter 3 - Terrestrial Planets",
+  "placement": "Slots follow the order of image descriptions in the reading edition.",
+  "images": [
+    {
+      "slot": 1,
+      "file": "images/Chapter_3_Telescope.png",
+      "title": "A handheld telescope",
+      "description": "The nested tubes of a brass spyglass extend from the eyepiece to the front lens.",
+      "width": 1536,
+      "height": 1024,
+      "sources": [
+        {
+          "credit": "AI illustration reused from Chapter 1"
+        }
+      ],
+      "chunkId": "terrestrial-01"
+    },
+    {
+      "slot": 2,
+      "file": "images/Chapter_3_Giant_Planets.png",
+      "title": "Two kinds of giant planets",
+      "description": "Jupiter and Saturn are gas giants. Uranus and Neptune are ice giants. All four have thick atmospheres. The portraits use different scales and color processing.",
+      "width": 1920,
+      "height": 1132,
+      "sources": [
+        {
+          "credit": "Kevin M. Gill (CC BY), NASA/JPL-Caltech/SwRI/MSSS",
+          "url": "https://science.nasa.gov/jupiter/facts/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2024/03/jupiter-marble-pia22946-16x9-1.jpg"
+        },
+        {
+          "credit": "NASA/JPL-Caltech/Space Science Institute",
+          "url": "https://science.nasa.gov/saturn/facts/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2024/03/saturn-farewell-pia21345.jpg"
+        },
+        {
+          "credit": "NASA/JPL-Caltech",
+          "url": "https://science.nasa.gov/uranus/facts/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2024/03/uranus-pia18182-16x9-1.jpg"
+        },
+        {
+          "credit": "NASA/JPL-Caltech",
+          "url": "https://science.nasa.gov/neptune/neptune-facts/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2024/03/pia01492-neptune-full-disk-16x9-1.jpg"
+        }
+      ],
+      "chunkId": "terrestrial-01"
+    },
+    {
+      "slot": 3,
+      "file": "images/Chapter_3_Craters.png",
+      "title": "Impact craters on two planets",
+      "description": "These craters are shown at different scales. Lowell Crater on Mars is about 125 times as wide as Barringer Crater in Arizona.",
+      "width": 1720,
+      "height": 780,
+      "sources": [
+        {
+          "credit": "Terrestrial Planets, p. 31 (supplied PDF)"
+        }
+      ],
+      "chunkId": "terrestrial-02"
+    },
+    {
+      "slot": 4,
+      "file": "images/Chapter_3_Mars_Valles_Marineris.jpg",
+      "title": "Valles Marineris",
+      "description": "A long, branching canyon system cuts across the middle of this mosaic of Viking orbiter images of Mars.",
+      "width": 1280,
+      "height": 1208,
+      "sources": [
+        {
+          "credit": "NASA/JPL/USGS",
+          "url": "https://science.nasa.gov/photojournal/valles-marineris-hemisphere/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia00/pia00003/PIA00003.jpg"
+        }
+      ],
+      "chunkId": "terrestrial-02"
+    },
+    {
+      "slot": 5,
+      "file": "images/Chapter_3_Canyon_Profiles.png",
+      "title": "Comparing canyon profiles",
+      "description": "The Grand Canyon profile fits inside the much wider Valles Marineris profile. The diagram stretches the vertical scale four times and uses rounded dimensions for selected sections.",
+      "width": 1318,
+      "height": 372,
+      "sources": [
+        {
+          "credit": "Terrestrial Planets, p. 31 (supplied PDF)"
+        }
+      ],
+      "chunkId": "terrestrial-02"
+    },
+    {
+      "slot": 6,
+      "file": "images/Chapter_3_Mountain_Profiles.png",
+      "title": "Three ways to measure a mountain",
+      "description": "The broad profile of Olympus Mons dwarfs Everest and Mauna Kea. The diagram shows Everest above sea level and Mauna Kea from the ocean floor. Heights are exaggerated tenfold.",
+      "width": 876,
+      "height": 442,
+      "sources": [
+        {
+          "credit": "Terrestrial Planets, p. 32 (supplied PDF)"
+        }
+      ],
+      "chunkId": "terrestrial-03"
+    },
+    {
+      "slot": 7,
+      "file": "images/Chapter_3_Olympus_Mons.png",
+      "title": "A volcano the size of a state",
+      "description": "The outline of Arizona over Olympus Mons shows how far the volcano spreads across Mars.",
+      "width": 264,
+      "height": 206,
+      "sources": [
+        {
+          "credit": "Terrestrial Planets, p. 32 (supplied PDF)"
+        }
+      ],
+      "chunkId": "terrestrial-03"
+    },
+    {
+      "slot": 8,
+      "file": "images/Chapter_3_Polar_Cap.png",
+      "title": "Ice on Mars",
+      "description": "Dark spiral troughs interrupt the bright ice of a Martian polar cap.",
+      "width": 546,
+      "height": 413,
+      "sources": [
+        {
+          "credit": "Terrestrial Planets, p. 32 (supplied PDF)"
+        }
+      ],
+      "chunkId": "terrestrial-03"
+    },
+    {
+      "slot": 9,
+      "file": "images/Chapter_3_Rocky_Planets.png",
+      "title": "The four rocky planets",
+      "description": "From left to right, Mercury, Venus, Earth and Mars. Earth and Venus are nearly the same size. Mercury is the smallest.",
+      "width": 787,
+      "height": 302,
+      "sources": [
+        {
+          "credit": "Terrestrial Planets, p. 33 (supplied PDF)"
+        }
+      ],
+      "chunkId": "terrestrial-05"
+    },
+    {
+      "slot": 10,
+      "file": "images/Chapter_3_Ellipse.png",
+      "title": "Two focal points",
+      "description": "Two segments from the black focal points meet at the edge of the ellipse. Their combined length stays constant as the meeting point moves along the curve.",
+      "width": 835,
+      "height": 525,
+      "sources": [
+        {
+          "credit": "Terrestrial Planets, p. 34 (supplied PDF)"
+        }
+      ],
+      "chunkId": "terrestrial-06"
+    },
+    {
+      "slot": 11,
+      "file": "images/Chapter_3_Orbits.png",
+      "title": "How circular are the orbits?",
+      "description": "The orbits of Mercury, Earth and Mars are compared with circles. The Sun is at one focus. Mercury has the largest eccentricity of the three.",
+      "width": 760,
+      "height": 720,
+      "sources": [
+        {
+          "credit": "Terrestrial Planets, p. 34 (supplied PDF)"
+        }
+      ],
+      "chunkId": "terrestrial-06"
+    },
+    {
+      "slot": 12,
+      "file": "images/Chapter_3_Evening_Star.png",
+      "title": "Venus near the Moon",
+      "description": "A bright point of light appears near the crescent Moon above a town at twilight. The bright point is Venus.",
+      "width": 904,
+      "height": 419,
+      "sources": [
+        {
+          "credit": "Terrestrial Planets, p. 35 (supplied PDF)"
+        }
+      ],
+      "chunkId": "terrestrial-08"
+    },
+    {
+      "slot": 13,
+      "file": "images/Chapter_3_Venus_Phases.jpg",
+      "title": "A changing crescent",
+      "description": "A sequence of telescopic views shows Venus appearing larger as the sunlit fraction visible from Earth grows smaller. The curved arrangement combines separate observations.",
+      "width": 1280,
+      "height": 985,
+      "sources": [
+        {
+          "credit": "Stéphane Gonzales (CC BY 4.0), via NASA APOD",
+          "url": "https://science.nasa.gov/image-article/apod-2024-january-8-the-phases-of-venus/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2024/january/VenusPhases_Gonzales_1280.jpg"
+        }
+      ],
+      "chunkId": "terrestrial-09"
+    },
+    {
+      "slot": 14,
+      "file": "images/Chapter_3_Venus_Clouds_Radar.png",
+      "title": "Looking through the clouds",
+      "description": "The clouds of Venus hide its rocky surface in ordinary light. Radar reveals the landscape underneath.",
+      "width": 1700,
+      "height": 960,
+      "sources": [
+        {
+          "credit": "NASA/JPL-Caltech",
+          "url": "https://science.nasa.gov/venus/venus-facts/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2024/03/venus-mariner-10-pia23791-fig2.jpg"
+        },
+        {
+          "credit": "Terrestrial Planets, p. 36 (supplied PDF)"
+        }
+      ],
+      "chunkId": "terrestrial-09"
+    },
+    {
+      "slot": 15,
+      "file": "images/Chapter_3_Transit.png",
+      "title": "Two transits centuries apart",
+      "description": "At left, an illustration of Jeremiah Horrocks observing in 1639 and a drawing of the transit. At right, Venus appears as a black dot crossing the Sun in 2004.",
+      "width": 1560,
+      "height": 1016,
+      "sources": [
+        {
+          "credit": "Terrestrial Planets, p. 37 (supplied PDF)"
+        }
+      ],
+      "chunkId": "terrestrial-10"
+    },
+    {
+      "slot": 16,
+      "file": "images/Chapter_3_Venus_Volcanoes.png",
+      "title": "Volcanoes beneath the clouds",
+      "description": "A perspective view made from Magellan radar data shows Sif Mons on the left and Gula Mons on the right. The vertical scale is exaggerated.",
+      "width": 541,
+      "height": 433,
+      "sources": [
+        {
+          "credit": "Terrestrial Planets, p. 38 (supplied PDF)"
+        }
+      ],
+      "chunkId": "terrestrial-13"
+    },
+    {
+      "slot": 17,
+      "file": "images/Chapter_3_Mercury_Debussy.jpg",
+      "title": "Bright rays on Mercury",
+      "description": "Bright rays extend from the crater Debussy near the bottom of this MESSENGER view of Mercury.",
+      "width": 1920,
+      "height": 640,
+      "sources": [
+        {
+          "credit": "NASA/JHUAPL/Carnegie Institution of Washington",
+          "url": "https://science.nasa.gov/mercury/facts/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2023/05/mercury-from-messenger-pia15160-1920x640-1.jpg"
+        }
+      ],
+      "chunkId": "terrestrial-14"
+    },
+    {
+      "slot": 18,
+      "file": "images/Chapter_3_Mercury_North.png",
+      "title": "Mercury’s north polar region",
+      "description": "Many craters overlap near the north pole of Mercury. Some deep crater floors never receive direct sunlight.",
+      "width": 858,
+      "height": 539,
+      "sources": [
+        {
+          "credit": "Terrestrial Planets, p. 40 (supplied PDF)"
+        }
+      ],
+      "chunkId": "terrestrial-15"
+    },
+    {
+      "slot": 19,
+      "file": "images/Chapter_3_Mercury_Ice.jpg",
+      "title": "Ice close to the Sun",
+      "description": "Yellow marks radar evidence of water ice in craters near Mercury’s north pole. The yellow is an overlay, not the color of the ice.",
+      "width": 1280,
+      "height": 697,
+      "sources": [
+        {
+          "credit": "NASA/JHUAPL/Carnegie Institution of Washington",
+          "url": "https://science.nasa.gov/photojournal/water-ice-on-mercury/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia19/pia19411/PIA19411.jpg"
+        }
+      ],
+      "chunkId": "terrestrial-15"
+    }
+  ]
+}

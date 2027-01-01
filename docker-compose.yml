@@ -1,0 +1,19 @@
+services:
+  astronomy:
+    build: .
+    container_name: astronomy-platform
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      HOST: "0.0.0.0"
+      CONTENT_DIR: /app/content
+      DATA_DIR: /app/data
+      # Optional: pre-seed PIN or OpenRouter key (otherwise set in /parent UI)
+      # PARENT_PIN: "1234"
+      # OPENROUTER_API_KEY: "sk-or-..."
+    volumes:
+      - ./content:/app/content:ro
+      - ./data:/app/data

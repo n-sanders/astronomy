@@ -1,0 +1,718 @@
+{
+  "title": "Chapter 1 - Exploring the Moon",
+  "source": "Chapter_1_Exploring_the_Moon_Reading_Edition.txt",
+  "sourceSHA256": "bcef0abc3d31acfb2e5db217c36ff02bd333bb3657a15d144c0c7254e8cd5853",
+  "chunks": [
+    {
+      "id": "moon-01",
+      "title": "Reading the night sky",
+      "content": [
+        {
+          "file": "Chapter_1_Telescope.png",
+          "caption": "A handheld telescope extends diagonally across the opening illustration. Its nested tubes widen from a narrow eyepiece to a broad lens."
+        },
+        {
+          "text": "Explore"
+        },
+        {
+          "text": "1. What is the moon’s terminator?\n2. What was the Great Moon Hoax?\n3. What is a blue moon?"
+        },
+        {
+          "text": "Astronomy is basically the study of the night sky — the moon, planets, stars, and deep space objects. Whether pursued as a profession or a hobby, astronomy is a fascinating subject filled with unexpected discoveries and delightful sights. This book will look at all aspects of observational astronomy and will offer examples of how personally to learn more about the night sky with nothing more than the unaided eyes, binoculars, and a small telescope."
+        },
+        {
+          "text": "As a form of recreation, astronomy can be enjoyed with simple equipment. The unaided eyes are capable of wide-angle views and of rapid movement that cannot be matched by any other optical instruments."
+        },
+        {
+          "text": "The eyes can follow the swift passage of shooting stars. The eyes can scan the Milky Way and search out star patterns."
+        },
+        {
+          "text": "Only with the eyes is it possible to see constellations in their entirety — the regal head of Leo the Lion and his hunched hindquarters, the symmetry of the twins of Gemini, the quick curl of the Scorpion’s stinging tail to his red heart. The Milky Way, star groupings, meteorites, comets, and other subjects can be seen and explored by merely going out on a dark night and looking to the heavens."
+        },
+        {
+          "file": "Chapter_1_Constellations.png",
+          "caption": "Three star charts connect bright points with straight lines. From left to right, the Scorpion has a hooked tail, Leo has a curved head and a triangular hindquarter, and Gemini has two long, nearly parallel figures."
+        },
+        {
+          "text": "Even the moon is a satisfying subject to first explore with the eyes alone."
+        },
+        {
+          "text": "The moon in its cradle of stars is the favorite object of beginning astronomers. Even experienced professionals cannot resist viewing the moon time and again. Galileo said, “It is the most beautiful and delightful sight.” The moon is a rugged and grand place. It has sharp peaks, dust-covered plains, and ring-shaped craters."
+        },
+        {
+          "text": "Mountains reflect light like crinkled aluminum foil."
+        },
+        {
+          "text": "Vast dark plains, called maria (singular mare), cover part of its surface."
+        }
+      ],
+      "keyIdeas": [
+        "The unaided eye takes in a wide field, making it useful for following constellations. Magnification reveals finer detail in a smaller area.",
+        "Stars in a constellation keep their apparent pattern as the group moves across the night sky."
+      ]
+    },
+    {
+      "id": "moon-02",
+      "title": "Finding the lunar seas",
+      "content": [
+        {
+          "text": "The moon has many interesting features visible to the eyes alone. At first, the moon’s surface may seem a baffling confusion of craters, seas, and mountains. But once an outstanding feature is found, it can serve as a guide to other sights. Such a guidepost is Mare Crisium — the Sea of Crises."
+        },
+        {
+          "text": "Here’s the way to find Mare Crisium. Look at the moon when it rises in the east. Imagine the moon as a clock face with twelve o’clock at the top. Let your eye travel along the curve of the disk. At about two o’clock you will find a small, dark oval."
+        },
+        {
+          "text": "Anyone with normal eyesight can find the spot quite easily. The dark oval is Mare Crisium, one of the many seas of the moon. It is a great plain, three hundred miles in diameter, surrounded on all sides by mountains."
+        },
+        {
+          "text": "Mare is Latin for sea, but in the case of the moon, the maria are bleak plains of lava. The moon is a harsh body. The temperature soars to more than 250°F during the day, then plunges to a couple hundred degrees below zero at night. In addition, the moon has no atmosphere. Astronauts who walk upon its surface wear space suits both as protection from heat and cold and to also provide oxygen to breathe. The first people on the moon were Neil Armstrong and Buzz Aldrin, United States astronauts. On July 20, 1969, they landed on the Sea of Tranquility."
+        },
+        {
+          "text": "You can find the Sea of Tranquility very easily with the unaided eyes. Use Mare Crisium as a guide. The Sea of Tranquility is the large, dark plain located halfway along a line connecting Mare Crisium to the center of the moon. The Sea of Tranquility is larger than Mare Crisium, but irregular in shape."
+        },
+        {
+          "text": "Not only is the Sea of Tranquility the first place astronauts landed, but also it is the site of the first church service on the moon. Because they landed on Sunday, Astronaut Aldrin thought it appropriate to hold a worship service to God. In the one-sixth gravity he read a verse from the Bible, said a short prayer, and took communion."
+        },
+        {
+          "file": "Chapter_1_Apollo_11_Site.jpg",
+          "caption": "Apollo 11 from lunar orbit. Look near the center for the bright descent stage and its long shadow.",
+          "credit": "NASA/GSFC/Arizona State University",
+          "source": "https://science.nasa.gov/resource/apollo-11-landing-site/"
+        },
+        {
+          "text": "Above the Sea of Tranquility is the Sea of Serenity. It can be seen with the unaided eyes, too."
+        },
+        {
+          "text": "When the line between light and dark cuts across the sea of Serenity it looks like a giant crater. High mountains rim it all around. The range of mountains circling the Sea of Serenity can just be seen with the unaided eyes under the right conditions. Look when the moon is half full (first or third quarter moon). The mountains curve like a silver sword cutting into the dark side of the moon."
+        },
+        {
+          "file": "Chapter_1_Lunar_Features.png",
+          "caption": "A photograph of the full moon shows dark plains against lighter, cratered terrain. In this view, Plato Crater is near the top left and Mare Crisium is close to the upper right edge. The Sea of Serenity lies above the Sea of Tranquility, both to the right of center. Copernicus Crater is left of center. Bright streaks radiate from Tycho Crater near the bottom."
+        }
+      ],
+      "keyIdeas": [
+        "The lunar seas, or maria, are dark plains of hardened lava. Their names reflect how they looked to early observers.",
+        "A familiar feature such as Mare Crisium can serve as a landmark for describing where other features lie.",
+        "The Sea of Tranquility is where Apollo 11 astronauts first walked on the Moon."
+      ]
+    },
+    {
+      "id": "moon-03",
+      "title": "Reading shadows and craters",
+      "content": [
+        {
+          "text": "Shadows are as important as light to reveal small features on the moon. Shadows make details more easily seen. Watch for smaller features when they fall along the terminator — the line dividing light from dark. Near the terminator, shadows give a contrast that makes details more easily seen."
+        },
+        {
+          "file": "Chapter_1_Terminator.jpg",
+          "caption": "The terminator separates day from night. Where do the crater rims stand out most?",
+          "credit": "Talha Zia (copyright), NASA APOD.",
+          "source": "https://science.nasa.gov/image-article/apod-2018-may-22-craters-and-shadows-at-the-lunar-terminator/"
+        },
+        {
+          "text": "When Galileo turned his first telescope to the moon, he was astonished at the number of craters. They crowded over each other, spilled across each other, and even fell inside one another. Craters of all sizes are sprinkled everywhere across the moon, even in the maria."
+        },
+        {
+          "file": "Chapter_1_Galileo.png",
+          "caption": "Two long, narrow telescopes belonging to Galileo rest diagonally on an ornate stand. Four circular drawings by Galileo show the moon under different lighting. Shading along the uneven boundary between light and dark reveals the rough surface."
+        },
+        {
+          "text": "Ordinary binoculars are as powerful as Galileo’s first telescope. They are powerful enough to reveal craters, including three that are easy to find. Tycho Crater near the lower edge of the moon is named after a famous astronomer, Tycho Brahe. The crater has long white rays spreading out from it. The white streamers can be seen running halfway across the moon."
+        },
+        {
+          "file": "Chapter_1_Binocular_View.svg",
+          "caption": "A simulated binocular view. Across a 5-degree field, the Moon takes up about one tenth of the width. Actual views vary.",
+          "credit": "Field simulation with NASA/GSFC/Arizona State University imagery.",
+          "source": "https://science.nasa.gov/moon/viewing-tips/"
+        },
+        {
+          "text": "Astronomers believe the white rays are material thrown out as the craters formed due to an impact by a large meteor or comet. Over time, small meteors bombard the rays, and the moon’s intense temperature changed their color. The rays faded away. If this idea is true, then Tycho is a relatively young crater."
+        },
+        {
+          "text": "Copernicus Crater, named after the Polish astronomer, is found near the center of the moon."
+        },
+        {
+          "text": "It is a blaze of white. Compare it with the inky black of the third well-known crater, Plato, which is at the top of the moon. Plato is named after one of the great ancient Greek thinkers."
+        },
+        {
+          "text": "Once you find these craters with binoculars, you will be able to glimpse them with the unaided eye. They are best seen when the line dividing light from dark passes through them. The longer shadows make the crater walls stand out better. One rim is thrust into bright sunlight, while the other rim is still inky black in darkness."
+        },
+        {
+          "file": "Chapter_1_Lunar_Terrain.png",
+          "caption": "An oblique view across the lunar surface shows craters of many sizes. Sunlight catches raised rims while long shadows obscure parts of the crater floors."
+        },
+        {
+          "text": "Watch from night to night as the moon changes phases and the line dividing light from dark marches across the face of the moon. The inky blackness of new moon changes to the bleached raw whites of full moon. Mountain peaks catch the light first. With binoculars, you can spot the jagged peaks of the mountains. In a telescope, the peaks seem to float like pyramids of flame because of the bright sunlight. See if you can spot the speckle of a peak poking out of darkness into light."
+        },
+        {
+          "text": "Despite its smaller size, the moon’s mountains are as tall as those on earth. Galileo measured one of the mountains on the moon to be four miles high. When the light is right, a high mountain can have shadows one hundred miles long. It seems strange that we can look up and see the mountains of another world hanging over our heads."
+        }
+      ],
+      "keyIdeas": [
+        "The terminator is the boundary between lunar day and night.",
+        "Near the terminator, low sunlight casts long shadows that reveal raised crater rims and mountains. A partly lit Moon can show more relief than a full Moon."
+      ]
+    },
+    {
+      "id": "moon-04",
+      "title": "Can a spacecraft stand on lunar dust?",
+      "content": [
+        {
+          "text": "In the 1960s, the United States prepared for astronauts to land on the moon. Before the moon shot, the United States sent unmanned vehicles to test the moon’s surface."
+        },
+        {
+          "text": "Cameras would transmit photos, and instruments would test the mineral content of its surface. The first unmanned probe sent to land on the moon was Surveyor 1. Some scientists expressed concern that the moon’s surface would not support a vehicle."
+        },
+        {
+          "text": "Without an atmosphere, meteorites that impacted its surface would have turned bedrock into powder. The extremes of heat and cold would have done the same thing. The best, smoothest landing sites would be the ones most likely covered by powder."
+        },
+        {
+          "text": "Some scientists feared Surveyor 1 would land in a sea of soft powder. It would be swallowed up as if by quicksand when it touched down."
+        },
+        {
+          "text": "On June 2, 1966, Surveyor 1 touched down on the moon. The landing pads sank only a couple of inches into the loose surface, hardly more than it would have on earth. The probe’s camera sent back 11,150 photographs before it shut down for the long night on the moon."
+        },
+        {
+          "text": "The flat areas of the moon are covered with a layer of fine particles. It is as much as 5 to 20 feet deep in some places. However, the particles stick together. They make a firm surface."
+        },
+        {
+          "file": "Chapter_1_Bootprint.jpg",
+          "caption": "A bootprint from Apollo 11. Look at how sharply the lunar soil holds the tread pattern.",
+          "credit": "NASA, Apollo 11, AS11-40-5878",
+          "source": "https://science.nasa.gov/resource/apollo-11-bootprint/"
+        },
+        {
+          "file": "Chapter_1_Surveyor_1.png",
+          "caption": "The Surveyor 1 lunar lander stands on widely spaced legs with flat footpads. A tall mast supports rectangular panels above the open frame and instruments."
+        }
+      ],
+      "keyIdeas": [
+        "Scientists worried that loose lunar dust might be too deep to support a lander.",
+        "Surveyor 1 tested that prediction. Its footpads sank only a few inches, evidence that the soil at that site could support the spacecraft."
+      ]
+    },
+    {
+      "id": "moon-05",
+      "title": "The Great Moon Hoax",
+      "content": [
+        {
+          "text": "One of the most outlandish and famous hoaxes of all time involved the moon. The word hoax means to trick people into believing as true something that is false. The moon has no seas of water, although early astronomers did not know this. The fact that the features were named maria, meaning seas, caused some people to think there might be life on the moon. In 1835, a New York newspaper took advantage of this interest in the moon to boost sales of the paper."
+        },
+        {
+          "text": "The New York Sun newspaper printed a series of reports about life on the moon. According to the Sun, the famous British astronomer Sir John Herschel had invented a new type of telescope."
+        },
+        {
+          "text": "John Herschel was the son of William Herschel who discovered the planet Uranus. Like his father, he was an accomplished and well-respected astronomer. The newspaper claimed that John Herschel turned his powerful telescope to the moon. He saw beaches, trees, animals and birds. Finally, he saw bat-like moon people."
+        },
+        {
+          "text": "John Herschel could not be questioned. He was on an expedition to South Africa. The Sun newspaper claimed to base its stories upon articles that appeared in the Edinburgh Journal of Science, a Scottish scientific magazine."
+        },
+        {
+          "text": "Other newspapers could not find the Scottish journal. Rather than questioning the astonishing story, they pretended to have access to the original articles in the journal. They simply rewrote the Sun articles and passed them off as their own as if they had independently verified the story."
+        },
+        {
+          "text": "Finally, after many months, John Herschel was reached in South Africa. He had no super telescope, nor had he written about the moon. The Scottish journal did not exist. Instead, a reporter for the Sun had written the stories to boost newspaper circulation. The Sun enjoyed the largest circulation of any newspaper in the world at that time."
+        },
+        {
+          "file": "Chapter_1_Great_Moon_Hoax.png",
+          "caption": "The Great Moon Hoax lithograph of “ruby amphitheater” for New York Sun, August 28, 1835, depicts an imaginary lunar landscape. Winged humanlike figures fly above a valley enclosed by steep cliffs and waterfalls. The scene illustrates the newspaper hoax."
+        }
+      ],
+      "keyIdeas": [
+        "The Great Moon Hoax used a real astronomer's reputation to lend credibility to invented discoveries and sell newspapers.",
+        "Several newspapers repeating a single story provide no independent confirmation. Checking the supposed source exposed the hoax."
+      ]
+    },
+    {
+      "id": "moon-06",
+      "title": "Why eclipses happen",
+      "content": [
+        {
+          "text": "The moon is earth’s only natural satellite. The moon is unusual because of its large size. Its diameter, 2,160 miles across, is a little more than one-fourth the diameter of the earth. Our moon is unusually large compared to the planet it revolves around. When seen from another planet such as Mars, it and the earth would appear as a double planet, unlike anything else in the solar system."
+        },
+        {
+          "text": "Mercury has no moon and neither does Venus. Mars has two satellites, but they are exceptionally small, being about 5 and 10 miles in diameter. They would easily fit in some of the smaller craters on the moon. The four gas giant planets — Jupiter, Saturn, Uranus, and Neptune — have many satellites. Three of the satellites of Jupiter, and one of the satellites of Saturn are larger than the moon. But Jupiter and Saturn are big planets and about 20 times larger than their satellites. Overall, the moon is the fifth largest satellite in the solar system."
+        },
+        {
+          "text": "The sun is 400 times the diameter of the moon, but it is also 400 times farther away. For that reason, the moon appears to be about the same size as the sun when viewed from the earth. The moon can exactly blot out the light of the sun. No other moon can do that. The moons of Mars are too small and only take a small bite out of the sun. The moons of Jupiter and the other more distant planets are too far away from the sun to cover it despite their larger size."
+        },
+        {
+          "text": "An eclipse of the sun can only take place during new moon, when the moon is between the earth and the sun. The moon blocks part or all of the sun’s light. An eclipse does not take place every new moon. The tilt of the moon’s orbit explains why it does not do so. It passes above or below the sun."
+        },
+        {
+          "text": "The earth’s orbit takes it around the sun, and the surface containing the orbit is known as the ecliptic plane. If the moon’s orbit were also in the ecliptic plane, then there would be a solar eclipse every month. However, the moon’s orbit is slanted by about five degrees. The tilt sends it above the ecliptic plane for part of its orbit and below the ecliptic plane for the rest of the orbit."
+        },
+        {
+          "text": "Eclipses of the sun do occur fairly often somewhere on earth, but not every month."
+        }
+      ],
+      "keyIdeas": [
+        "The Sun and Moon look similar in size from Earth because the much larger Sun is also much farther away.",
+        "A solar eclipse requires the Moon to pass between Earth and the Sun along the observer's line of sight.",
+        "The Moon's tilted orbit usually carries it above or below that line at new moon, so eclipses do not happen every month."
+      ]
+    },
+    {
+      "id": "moon-07",
+      "title": "Three kinds of solar eclipse",
+      "content": [
+        {
+          "text": "A solar eclipse occurs when the shadow of the moon is cast on the earth. People inside the shadow have the light of the sun blocked. The shadow often misses blocking the sun entirely because its orbit may be slightly above or below the ecliptic. The moon blocks part of the sun. It looks like the moon took a bite out of the sun. The result is a partial solar eclipse."
+        },
+        {
+          "text": "The two other types of eclipses are total and annular. Neither the earth nor the moon’s orbits are perfectly circular. They are elliptical. The path along an elliptical orbit changes how far the earth is from the sun, and how far the moon is from the earth. On occasion, the earth and the moon are farther from the sun, and the moon is not quite large enough to completely cover the sun as seen from earth. The result is a ring of sunlight around the moon. The eclipse is an annular eclipse. Annular means ring."
+        },
+        {
+          "text": "When conditions are right, however, the moon’s apparent size is large enough to completely blot out the sun — a total solar eclipse. A total solar eclipse is a dramatic event. Daylight slowly fades, the land becomes dusty looking, wind blows uncertainly, and the temperature drops. Birds become confused and fly away to find a place to roost for the night. Suddenly all sunlight fades. Brighter stars shine in a purple sky."
+        },
+        {
+          "file": "Chapter_1_Eclipse_Types.jpg",
+          "caption": "From left to right, a total eclipse, an annular eclipse and a partial eclipse. Which one shows a ring?",
+          "credit": "NASA/MSFC/Joseph Matus, NASA/Bill Dunford and NASA/Bill Ingalls",
+          "source": "https://science.nasa.gov/eclipses/types/"
+        },
+        {
+          "file": "Chapter_1_Solar_Eclipse.png",
+          "caption": "A diagram places the moon between the sun and Earth. Dashed lines trace the narrowing shadow behind the moon. The small region where it meets Earth is labeled Area of Totality."
+        },
+        {
+          "file": "Chapter_1_Solar_Eclipse_Photo.png",
+          "caption": "The bright solar corona surrounds the dark disk of the Moon."
+        },
+        {
+          "text": "The earth’s rotation limits how long the eclipse lasts. The moon’s shadow sweeps across the rotating earth. In any one location, a total eclipse lasts only about five minutes. The longest time possible is seven minutes, and no eclipses of that length will occur during all of the years from 2000 to 2100."
+        },
+        {
+          "text": "Often, a solar eclipse is only visible in out of the way places, or over the ocean. In any one location, it may be 400 years between a total eclipse. Amateur astronomers, and professionals, too, fly halfway around the globe to be in the right place to see a total eclipse."
+        },
+        {
+          "text": "In ancient times, when people did not travel, an eclipse was a frightful event. To avoid a panic, kings hired skilled astronomers to calculate the times of eclipses to forewarn the people."
+        }
+      ],
+      "keyIdeas": [
+        "In a partial eclipse the Moon covers part of the Sun's bright disk. In a total eclipse it covers the entire bright disk.",
+        "An annular eclipse leaves a bright ring because the Moon appears too small to cover the Sun even when their centers line up.",
+        "Observers in the area of totality see a total eclipse while others nearby may see only a partial eclipse."
+      ]
+    },
+    {
+      "id": "moon-08",
+      "title": "The pull of the tides",
+      "content": [
+        {
+          "text": "The earth’s moon is large enough and close enough to affect the earth itself. It can produce tides. The satellites around other planets are too small, or the planet is too large for the satellite to affect their surface. Not the earth. Our moon can produce tides. (The sun has a role, too.)"
+        },
+        {
+          "text": "Anybody who has been to the ocean has marveled at an incoming tide. They listen to the rhythm of the pounding surf, feel the cool shower of spray, and step back as waves crash against rocks."
+        },
+        {
+          "text": "Isaac Newton discovered the cause of tides. The moon’s gravity attracts two heaps of water that seem to move as the earth rotates. Twice each day the water rises for six hours and then ebbs for the next six hours. The sun enters the picture, too. Highest high tide and lowest low tide occur one after another when sun, moon, and earth are in a straight line."
+        },
+        {
+          "file": "Chapter_1_Spring_Tides.png",
+          "caption": "Two views show how the positions of the Sun and Moon affect the difference between high and low tide on Earth. In the upper view, Earth lies between the Sun and the Moon. Their tidal effects reinforce each other, producing larger tidal bulges on opposite sides of Earth. These are spring tides, with higher high tides and lower low tides. In the lower view, the directions from Earth to the Sun and to the Moon form roughly a right angle. Their tidal effects partly cancel each other, so the bulges are smaller. These are neap tides, with less difference between high and low tide."
+        },
+        {
+          "text": "Along the United States coastline tides average about four feet. The land it strikes controls the size of a tide. Some bays are long and sloping with funnel-shaped shores. The shores tighten together and squeeze water into smaller bays. Tides in the Bay of Fundy on the northeast coast of Canada can reach 50 feet or more. In the open ocean where there is no land to cause the water to pile up, tides are about two feet. Lake Michigan has tides of two inches."
+        },
+        {
+          "file": "Chapter_1_Bay_of_Fundy.png",
+          "caption": "Two photographs show the same harbor in Canada’s Bay of Fundy. At high tide, boats float alongside the docks. At low tide, the boats sit far below the docks on the exposed harbor floor."
+        }
+      ],
+      "keyIdeas": [
+        "The Moon's gravity contributes to tidal bulges on opposite sides of Earth. As Earth rotates, many coasts experience alternating high and low water.",
+        "The Sun and Moon reinforce each other's tidal effects when aligned, producing a larger tidal range. At right angles the range is smaller.",
+        "The shape of a coastline can amplify the tidal range, as in the Bay of Fundy."
+      ]
+    },
+    {
+      "id": "moon-09",
+      "title": "Does the far side get sunlight?",
+      "content": [
+        {
+          "text": "If you watch the moon from one night to the next night, you will discover two facts. First, it rises later each night. Second, the moon’s appearance changes. The moon goes through phases that depend upon the position of the sun and moon."
+        },
+        {
+          "text": "You will also notice that you always see the same side of the moon. It rotates on its axis and revolves around the earth in such a way to always keep the same side facing the earth. The earth’s gravity has locked onto the moon and prevents it from looking away."
+        },
+        {
+          "text": "You may have heard the expression “the dark side of the moon.” In this case, the word “dark” means hidden from view and unknown. Before space probes orbited the moon, astronomers did not know what the back side of the moon looked like. The features of the far side of the moon were a mystery. In 1959, the Soviet spacecraft Luna-3 returned the first images of the hidden side of the moon. It proved to have craters, mountains, and lava plains similar to the visible side, although not as rough overall."
+        },
+        {
+          "file": "Chapter_1_Far_Side.png",
+          "caption": "A view of the far side of the moon shows overlapping craters, especially near the shadowed edge. Sunlight illuminates much of this side even though it faces away from Earth."
+        },
+        {
+          "text": "The “dark” side of the moon may be hidden from view, but it does receive sunlight. Half of the moon is always in sunlight, just as half of the earth has day while the other half has night. Only during a full moon, when the side facing earth is fully lighted, is the back side fully plunged in darkness. The rest of the time at least some of the back side of the moon has its surface in sunlight."
+        },
+        {
+          "file": "Chapter_1_Two_Sides.svg",
+          "caption": "Which side has more large, dark lava plains? Both sides receive sunlight.",
+          "credit": "Near side: NASA/GSFC/Arizona State University. Far side: Chapter 1 textbook.",
+          "source": "https://science.nasa.gov/moon/viewing-tips/"
+        }
+      ],
+      "keyIdeas": [
+        "The Moon turns once on its axis in the time it takes to orbit Earth, keeping nearly the same side facing us.",
+        "The far side faces away from Earth but still receives sunlight. Spacecraft could photograph terrain hidden from observers on Earth."
+      ]
+    },
+    {
+      "id": "moon-10",
+      "title": "Phases and earthshine",
+      "content": [
+        {
+          "text": "The phases of the moon depend on how much of its lighted side is visible from earth. When the moon is between the sun and the earth, the lighted side faces away from earth, and the unlighted side faces us. It rises with the sun and sets with the sun. This phase is the new moon. The word “new” means a fresh start."
+        },
+        {
+          "text": "About two days after new moon, a thin crescent moon appears shortly after sunset in the west near where the sun has set. The illuminated portion that we can see from earth grows each night. The moon goes from new to waxing crescent (waxing means to increase slowly in size), then first quarter (half full), waxing gibbous, full moon, waning gibbous (waning means to decrease slowly in size), last quarter, waning crescent, then new moon again."
+        },
+        {
+          "file": "Chapter_1_Moon_Phases.png",
+          "caption": "Earth is at the center of the diagram. Sunlight comes from the right and illuminates the sunward half of the moon at each orbital position. The outer circles show the view from Earth in sequence: new moon, waxing crescent, first quarter, waxing gibbous, full moon, waning gibbous, third quarter and waning crescent. The new moon is on the sunward side of Earth and the full moon is on the opposite side."
+        },
+        {
+          "text": "The size of a crescent moon is measured by how many hours have passed since new moon. A one-day-old crescent moon is one day past new. It becomes visible low in the west just as the sun sets. The crescent is extremely thin. Sometimes the rest of the unlighted portion is faintly visible. It is illuminated from sunlight that strikes the earth, reflects out into space, shines on the moon, and reflects back to earth. The faint light is called earthglow."
+        },
+        {
+          "file": "Chapter_1_Earthshine.jpg",
+          "caption": "Earthshine lights the faint part of the Moon. This composite brings out detail that is hard to see with your eyes.",
+          "credit": "Miguel Claro (copyright), NASA APOD. HDR composite.",
+          "source": "https://science.nasa.gov/image-article/apod-2020-august-24-crescent-moon-hdr/"
+        },
+        {
+          "text": "The moon goes around the earth in a little over 27 days, 7 hours. However, during that time, the earth continues ahead in its travels around the sun, carrying the moon with it. Because sunlight causes the phases of the moon, the moon has to travel a little farther to get in the right position to start the next series of phases. The moon needs about 29 days, 12 hours to go from new moon to new moon again."
+        },
+        {
+          "text": "The description of the phases of the moon can be misleading. The first quarter moon is not one-fourth full. Instead, it is half full. “Quarter” refers to the fact that the moon is one-quarter of its way through its complete cycle of phases."
+        },
+        {
+          "file": "Chapter_1_Waxing_Moon.png",
+          "caption": "A strip of photographs against a black sky shows a thin bright crescent growing to a half-lit disk, then a nearly full disk and finally a full moon."
+        }
+      ],
+      "keyIdeas": [
+        "Phases depend on how much of the Moon's sunlit half faces Earth. Waxing means that visible lit portion grows and waning means it shrinks.",
+        "At first quarter the Moon has traveled a quarter of the way through its phase cycle, so half its visible disk looks bright.",
+        "Earthshine is sunlight reflected by Earth onto the dim part of the Moon and then back to us.",
+        "Earth moves around the Sun as the Moon orbits Earth, so returning to the same phase takes longer than one orbit."
+      ]
+    },
+    {
+      "id": "moon-11",
+      "title": "Harvest moons and blue moons",
+      "content": [
+        {
+          "text": "On average, the moon rises 50 minutes later each night. However, the delay in rising changes throughout the year. In the fall, the earth’s daylight hours and nighttime hours are equal, but the moon’s orbit is tilted. It is higher in the northern hemisphere at the start of fall, which makes the delay in its rise from one day to the next to be only 30 minutes."
+        },
+        {
+          "text": "The full moon nearest to the first day of autumn (about September 23) rises in the east just as the sun sets in the west. The next night it rises only 30 minutes later and continues to do so for several nights. Before twilight ends, the moon provides its glow. Farmers welcomed the extra illumination of the full moon because they can continue to bring in their crops after the sun has set. They called it the harvest moon."
+        },
+        {
+          "text": "The next full moon is similar to a harvest moon. It is known as the hunter’s moon."
+        },
+        {
+          "text": "Usually, only one full moon occurs in each month. At about 29.5 days per lunar cycle, 12 complete cycles take about 354 days. A calendar year has 365 days, or 366 in a leap year. Eventually, a year gains an extra full moon, and two full moons occur in the same month. A second full moon in the same month is called a blue moon. A blue moon is, of course, the same color as any other full moon. The expression “once in a blue moon” means that something is rare. Smoke from a forest fire can cause the moon to have a dusty, blue color. That seldom happens — it is a rare occurrence — and such a rare blue moon due to smoke gives its name to the extra moon in a month."
+        }
+      ],
+      "keyIdeas": [
+        "Moonrise generally gets later each day, but the delay varies. Near the harvest moon, short delays provide several evenings of early moonlight.",
+        "The harvest moon is the full moon nearest the start of autumn. The hunter's moon follows it.",
+        "A lunar phase cycle lasts about 29.5 days, so two full moons can fit into some calendar months. The chapter calls the second a blue moon, regardless of color."
+      ]
+    },
+    {
+      "id": "moon-12",
+      "title": "How far, how big, how heavy?",
+      "content": [
+        {
+          "text": "The table “Moon Facts” provides a summary of the data about the moon. The average distance of the moon from the earth is about 240,000 miles, about 10 times around the earth at the equator."
+        },
+        {
+          "file": "Chapter_1_Earth_Moon_Scale.svg",
+          "caption": "The dots use the same scale for size and distance. The centers are about 30 Earth diameters apart.",
+          "credit": "Original diagram using NASA Moon Facts.",
+          "source": "https://science.nasa.gov/moon/facts/"
+        },
+        {
+          "text": "This is a small distance as astronomical distances go, and even as ordinary distances. For instance, a big rig trucker will drive his 18-wheeler about half that distance in a year. Some cars such as taxis will put more than 240,000 miles on them before they are worn out. The perigee distance is the nearest the moon comes to the earth, and the apogee is the farthest."
+        },
+        {
+          "text": "Orbital period, about 27.25 earth days, is the time for the moon to go around the earth once."
+        },
+        {
+          "text": "A day on the moon, about 29.5 earth days, is the time from one sunrise on the moon to the next sunrise on the moon. A day on the moon is also the time from new moon to new moon."
+        },
+        {
+          "text": "The moon is about 0.27 the diameter of earth, or slightly more than one-fourth. Diameter can be misleading because surface area increases by the square of the diameter and volume by the cube of the diameter. The earth has a surface area 13 times greater than the moon’s surface area. The continent of Asia has about the same surface area as the moon. The earth has a volume 50 times the volume of the moon."
+        },
+        {
+          "text": "Mass is a measure of the amount of matter in an object. The earth is 81 times more massive than the moon. If balance scales could be built to weigh them, it would take 81 moons on one side to balance the weight of the earth on the other side."
+        },
+        {
+          "text": "Gravity is a measure of the force of attraction."
+        },
+        {
+          "text": "If we set the force of gravity on the surface of the earth equal to 1.0, then the force of gravity on the moon is about 0.17, or 1/6 the earth’s gravity. A person who can lift 100 pounds on earth would be able to lift 600 pounds on the moon. A person could hit an object farther, too. Astronaut Alan Shepard of the Apollo 14 moon mission attached a golf club head to the handle of a sampling arm and hit two golf balls. If he could hit them at the same speed as on earth, they would go about a mile, maybe farther without air resistance. But Shepard was hampered by thick gloves and an awkward spacesuit. He had to use one arm to swing at the ball. No one knows how far the ball went. But most people agree he holds the record for the longest golf shot."
+        }
+      ],
+      "keyIdeas": [
+        "The Moon averages about 240,000 miles from Earth. Its distance varies from the closest point, perigee, to the farthest, apogee.",
+        "The Moon is a little over one quarter of Earth's diameter. Its volume is a much smaller fraction because volume depends on three dimensions.",
+        "An object keeps its mass on the Moon but weighs about one sixth as much because lunar surface gravity is weaker."
+      ]
+    },
+    {
+      "id": "moon-13",
+      "title": "Light, heat and lunar facts",
+      "content": [
+        {
+          "text": "Density is a measure of mass compared to volume. Water has a density of 1.0 grams per cubic centimeter. The earth has a density 5.5 times that of water, and the moon has a density of 3.3 times that of water. A representative sample of moon material would weigh less than a similarly sized sample of earth material."
+        },
+        {
+          "text": "Albedo is how well the surface reflects light. The word is Latin for “whiteness.” A perfectly reflective surface would have an albedo of 100 percent (1.00). A surface that absorbs all the light that hits it would have an albedo of 0 percent (0.00). The earth has an albedo of about 30 percent (0.30), although that can change depending upon cloud cover, snow, and time of year. The moon’s albedo is 14 percent (0.14). It is a dark object and absorbs 86 percent of the light that falls on it."
+        },
+        {
+          "text": "The moon lacks both an atmosphere and water to moderate its temperature. The moon’s surface temperature swings from scorching hot in the day to bitterly cold at night."
+        },
+        {
+          "text": "The moon also has no magnetic field. A compass could not be used to give direction on the moon."
+        },
+        {
+          "text": "Table of Moon Facts"
+        },
+        {
+          "text": "- Average distance from earth\t238,854 miles\n- Perigee\t225,291 miles\n- Apogee\t251,910 miles\n- Orbital period\t27 days, 7 hours, 43 minutes\n- Day\t29 days, 12 hours, 44 minutes\n- Diameter\t2,160 miles\n- Mass\t1/81 the earth’s mass\n- Gravity\t0.17 earth normal (1/6th)\n- Density\t3.3 g/cm³\n- Albedo\t0.14\n- Day temperature\t261°F\n- Night temperature\t-279°F\n- Magnetic field\tnone"
+        }
+      ],
+      "keyIdeas": [
+        "Density compares mass with volume. Equal volumes of average lunar and Earth material have different masses because the Moon is less dense.",
+        "Albedo measures the fraction of incoming light reflected. A lower albedo means less light is reflected under the same illumination.",
+        "The Moon has almost no atmosphere to moderate heating and cooling, so its surface experiences large temperature swings."
+      ]
+    }
+  ],
+  "appendix": [
+    "Discover (answers to Explore)",
+    "1. The line between light and dark\n2. A hoax to sell more newspapers\n3. The second full moon in the same month",
+    "Questions",
+    "1. True or false? The only features on the moon visible with the eyes alone are the maria.",
+    "2. The seas of the moon are made of _______________.\n   A. dried up lake beds\n   B. lava\n   C. soot-covered ice\n   D. vast deserts",
+    "3. True or false? The first moon landing by astronauts was in the Sea of Tranquility.",
+    "4. The United States spacecraft Surveyor 1\n   A. sank out of sight in a deep dust layer on the moon\n   B. successfully landed and took several thousand photographs",
+    "5. The diameter of the moon is a little more than _________ the diameter of the earth.\n   A. one-tenth\n   B. one-fourth\n   C. one-half\n   D. twice",
+    "6. True or false? The moon’s tallest mountains are about one-fourth the size of those on earth.",
+    "7. True or false? An eclipse of the sun can only take place when the moon is between the earth and the sun.",
+    "8. The three types of solar eclipses are partial, annular, and _______________.",
+    "9. The earth’s moon is unusually _______ compared to the planet it revolves around.\n   A. large\n   B. tiny",
+    "10. The time from new moon to new moon is _______________.\n   A. 24 hours\n   B. seven days\n   C. 29.5 days\n   D. 365.24 days",
+    "11. The full moon nearest to the first day of autumn is called the ______________ moon.",
+    "12. True or false? The average distance of the moon from the earth is about 240,000 miles.",
+    "Explore More",
+    "From a map of the moon, select a feature named after a person, research his or her life, and write a two-page report that summarizes the individual’s achievements.",
+    "What is the difference between a solar eclipse and a lunar eclipse?",
+    "Sketch the features that you can see when the moon is half full and again when it is full. What type of features did you see better under each phase?",
+    "Observe the full moon rising and later in the night. Some people say the moon appears larger when on the horizon than when overhead. What causes this optical illusion?",
+    "For the Math Whiz: Calculate the speed of the moon in its orbit around earth. Speed = distance/time. Distance is the circumference of the orbit given by C = 2πr, with r the moon’s distance from earth. Time is the number of hours in a complete orbit. Refer to the table of moon facts for the needed information.\n"
+  ],
+  "chapterReview": {
+    "discoverAnswers": [
+      { "number": 1, "text": "The line between light and dark" },
+      { "number": 2, "text": "A hoax to sell more newspapers" },
+      { "number": 3, "text": "The second full moon in the same month" }
+    ],
+    "questions": [
+      {
+        "id": "ch1-q1",
+        "number": 1,
+        "type": "true_false",
+        "prompt": "The only features on the moon visible with the eyes alone are the maria.",
+        "options": [
+          { "key": "True", "label": "True" },
+          { "key": "False", "label": "False" }
+        ],
+        "answer": "False",
+        "explanation": "Besides the dark maria, the mountain ring around the Sea of Serenity can be glimpsed under the right lighting, and once you find bright craters like Tycho, Copernicus, and Plato with binoculars you can glimpse them with the unaided eye.",
+        "relatedChunkId": "moon-03"
+      },
+      {
+        "id": "ch1-q2",
+        "number": 2,
+        "type": "multiple_choice",
+        "prompt": "The seas of the moon are made of _______________.",
+        "options": [
+          { "key": "A", "label": "dried up lake beds" },
+          { "key": "B", "label": "lava" },
+          { "key": "C", "label": "soot-covered ice" },
+          { "key": "D", "label": "vast deserts" }
+        ],
+        "answer": "B",
+        "explanation": "Mare is Latin for sea, but on the moon the maria are dark plains of hardened lava.",
+        "relatedChunkId": "moon-02"
+      },
+      {
+        "id": "ch1-q3",
+        "number": 3,
+        "type": "true_false",
+        "prompt": "The first moon landing by astronauts was in the Sea of Tranquility.",
+        "options": [
+          { "key": "True", "label": "True" },
+          { "key": "False", "label": "False" }
+        ],
+        "answer": "True",
+        "explanation": "On July 20, 1969, Apollo 11 astronauts Neil Armstrong and Buzz Aldrin landed on the Sea of Tranquility.",
+        "relatedChunkId": "moon-02"
+      },
+      {
+        "id": "ch1-q4",
+        "number": 4,
+        "type": "multiple_choice",
+        "prompt": "The United States spacecraft Surveyor 1",
+        "options": [
+          { "key": "A", "label": "sank out of sight in a deep dust layer on the moon" },
+          { "key": "B", "label": "successfully landed and took several thousand photographs" }
+        ],
+        "answer": "B",
+        "explanation": "Surveyor 1's footpads sank only a couple of inches into the firm lunar soil and its camera sent back 11,150 photographs.",
+        "relatedChunkId": "moon-04"
+      },
+      {
+        "id": "ch1-q5",
+        "number": 5,
+        "type": "multiple_choice",
+        "prompt": "The diameter of the moon is a little more than _________ the diameter of the earth.",
+        "options": [
+          { "key": "A", "label": "one-tenth" },
+          { "key": "B", "label": "one-fourth" },
+          { "key": "C", "label": "one-half" },
+          { "key": "D", "label": "twice" }
+        ],
+        "answer": "B",
+        "explanation": "At 2,160 miles across, the moon's diameter is about 0.27—a little more than one-fourth—of Earth's diameter.",
+        "relatedChunkId": "moon-06"
+      },
+      {
+        "id": "ch1-q6",
+        "number": 6,
+        "type": "true_false",
+        "prompt": "The moon’s tallest mountains are about one-fourth the size of those on earth.",
+        "options": [
+          { "key": "True", "label": "True" },
+          { "key": "False", "label": "False" }
+        ],
+        "answer": "False",
+        "explanation": "Despite the moon's smaller size, its mountains are as tall as mountains on Earth—Galileo measured one lunar mountain to be four miles high.",
+        "relatedChunkId": "moon-03"
+      },
+      {
+        "id": "ch1-q7",
+        "number": 7,
+        "type": "true_false",
+        "prompt": "An eclipse of the sun can only take place when the moon is between the earth and the sun.",
+        "options": [
+          { "key": "True", "label": "True" },
+          { "key": "False", "label": "False" }
+        ],
+        "answer": "True",
+        "explanation": "A solar eclipse can only happen at new moon, when the moon passes between Earth and the Sun and blocks part or all of the Sun's light.",
+        "relatedChunkId": "moon-06"
+      },
+      {
+        "id": "ch1-q8",
+        "number": 8,
+        "type": "fill_blank",
+        "prompt": "The three types of solar eclipses are partial, annular, and _______________.",
+        "answer": "total",
+        "acceptableAnswers": ["total", "total eclipse", "total solar eclipse"],
+        "explanation": "The three types of solar eclipses are partial, annular (ring), and total.",
+        "relatedChunkId": "moon-07"
+      },
+      {
+        "id": "ch1-q9",
+        "number": 9,
+        "type": "multiple_choice",
+        "prompt": "The earth’s moon is unusually _______ compared to the planet it revolves around.",
+        "options": [
+          { "key": "A", "label": "large" },
+          { "key": "B", "label": "tiny" }
+        ],
+        "answer": "A",
+        "explanation": "Our moon is over one-fourth Earth's diameter—unusually large relative to its host planet compared with other moons in the solar system.",
+        "relatedChunkId": "moon-06"
+      },
+      {
+        "id": "ch1-q10",
+        "number": 10,
+        "type": "multiple_choice",
+        "prompt": "The time from new moon to new moon is _______________.",
+        "options": [
+          { "key": "A", "label": "24 hours" },
+          { "key": "B", "label": "seven days" },
+          { "key": "C", "label": "29.5 days" },
+          { "key": "D", "label": "365.24 days" }
+        ],
+        "answer": "C",
+        "explanation": "Because Earth moves around the Sun as the Moon orbits Earth, a full cycle from new moon to new moon takes about 29.5 days (29 days, 12 hours, 44 minutes).",
+        "relatedChunkId": "moon-10"
+      },
+      {
+        "id": "ch1-q11",
+        "number": 11,
+        "type": "fill_blank",
+        "prompt": "The full moon nearest to the first day of autumn is called the ______________ moon.",
+        "answer": "harvest",
+        "acceptableAnswers": ["harvest", "harvest moon"],
+        "explanation": "The full moon nearest the first day of autumn (about September 23) is the harvest moon because its early evening light helped farmers bring in crops.",
+        "relatedChunkId": "moon-11"
+      },
+      {
+        "id": "ch1-q12",
+        "number": 12,
+        "type": "true_false",
+        "prompt": "The average distance of the moon from the earth is about 240,000 miles.",
+        "options": [
+          { "key": "True", "label": "True" },
+          { "key": "False", "label": "False" }
+        ],
+        "answer": "True",
+        "explanation": "The Moon averages 238,854 miles—about 240,000 miles—from Earth.",
+        "relatedChunkId": "moon-12"
+      }
+    ],
+    "exploreMore": [
+      {
+        "index": 0,
+        "text": "From a map of the moon, select a feature named after a person, research his or her life, and write a two-page report that summarizes the individual’s achievements."
+      },
+      {
+        "index": 1,
+        "text": "What is the difference between a solar eclipse and a lunar eclipse?"
+      },
+      {
+        "index": 2,
+        "text": "Sketch the features that you can see when the moon is half full and again when it is full. What type of features did you see better under each phase?"
+      },
+      {
+        "index": 3,
+        "text": "Observe the full moon rising and later in the night. Some people say the moon appears larger when on the horizon than when overhead. What causes this optical illusion?"
+      },
+      {
+        "index": 4,
+        "text": "For the Math Whiz: Calculate the speed of the moon in its orbit around earth. Speed = distance/time. Distance is the circumference of the orbit given by C = 2πr, with r the moon’s distance from earth. Time is the number of hours in a complete orbit. Refer to the table of moon facts for the needed information."
+      }
+    ]
+  },
+  "reviewPolicy": {
+    "method": "socratic",
+    "scope": "Use only completed chunks from this sitting. Use their key ideas as goals and their content as context. Exclude the appendix and preview questions.",
+    "modes": [
+      "recall",
+      "understanding",
+      "application",
+      "explanation"
+    ],
+    "guidance": "Invite the learner to explain in their own words. Ask one short follow-up at a time, choosing it from what the learner has already said. Accept evidence across multiple ideas in one response. Probe gaps with hints or a new example. Do not require exact wording, visual identification, or a separate question for every idea.",
+    "assessment": "For each idea, use evidence from the learner alone. Distinguish demonstrated, partial, misconception and not yet evidenced. A missing answer is not evidence of a misconception. Record a brief reason for each judgment."
+  }
+}

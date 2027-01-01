@@ -1,0 +1,264 @@
+{
+  "chapter": 2,
+  "title": "Mars",
+  "placement": "Slot numbers count image descriptions starting at 1 in the reading edition. For supplemental images, match afterParagraphStarting and insert after the complete paragraph. Use description as the updated caption.",
+  "images": [
+    {
+      "slot": 1,
+      "afterParagraphStarting": null,
+      "file": "images/Chapter_2_Telescope.png",
+      "title": "The handheld telescope",
+      "description": "An extended brass spyglass with a narrow eyepiece and a wide front lens.",
+      "width": 1536,
+      "height": 1024,
+      "sources": [
+        {
+          "credit": "AI illustration reused from Chapter 1, based on the textbook opener."
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "afterParagraphStarting": null,
+      "file": "images/Chapter_2_Mars_Hill.png",
+      "title": "Mars Hill in Athens",
+      "description": "The rocky Areopagus rises above the buildings of Athens. Its name links the Greek god Ares to the Roman god Mars.",
+      "width": 859,
+      "height": 666,
+      "sources": [
+        {
+          "credit": "Chapter 2, Mars, printed page 19 (supplied PDF)"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "afterParagraphStarting": null,
+      "file": "images/Chapter_2_Hubble_Syrtis_Major.jpg",
+      "title": "The dark wedge of Syrtis Major",
+      "description": "A bright polar cap appears at the top of the disk. The dark marking reaching up from the lower half is Syrtis Major. Compare its outline with the sketch by Huygens.",
+      "width": 800,
+      "height": 800,
+      "sources": [
+        {
+          "credit": "Steve Lee, Jim Bell, Mike Wolff and NASA",
+          "url": "https://science.nasa.gov/photojournal/a-closer-hubble-encounter-with-mars-syrtis-major/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia01/pia01592/PIA01592.jpg"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "afterParagraphStarting": null,
+      "file": "images/Chapter_2_Twin_Peaks.jpg",
+      "title": "Twin Peaks from Mars Pathfinder",
+      "description": "Two low hills rise beyond a field of rocks. Part of the lander is visible at the bottom of this color view.",
+      "width": 1280,
+      "height": 960,
+      "sources": [
+        {
+          "credit": "NASA/JPL",
+          "url": "https://science.nasa.gov/resource/twin-peaks-in-360-degree-panorama/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/mars/resources/detail_files/8/8528_PIA00765-full2.jpg"
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "afterParagraphStarting": null,
+      "file": "images/Chapter_2_Planetary_Models.png",
+      "title": "Two models of the planetary system",
+      "description": "The lower diagram centers the orbits on the Sun. The upper diagram places Earth at the center and shows small circles called epicycles.",
+      "width": 1711,
+      "height": 828,
+      "sources": [
+        {
+          "credit": "Chapter 2, Mars, printed page 22 (supplied PDF)"
+        }
+      ]
+    },
+    {
+      "slot": 6,
+      "afterParagraphStarting": null,
+      "file": "images/Chapter_2_Huygens.png",
+      "title": "Huygens and his aerial telescope",
+      "description": "On the left, a cord stretches from the observer to the elevated lens. On the right, the dark shape records what Huygens saw on Mars.",
+      "width": 1680,
+      "height": 936,
+      "sources": [
+        {
+          "credit": "Chapter 2, Mars, printed page 23 (supplied PDF)"
+        }
+      ]
+    },
+    {
+      "slot": 7,
+      "afterParagraphStarting": null,
+      "file": "images/Chapter_2_Naval_Observatory.png",
+      "title": "The telescope used by Asaph Hall",
+      "description": "The group seated beside the mount gives a sense of the size of the 26-inch refractor at the U.S. Naval Observatory.",
+      "width": 796,
+      "height": 554,
+      "sources": [
+        {
+          "credit": "Chapter 2, Mars, printed page 24 (supplied PDF)"
+        }
+      ]
+    },
+    {
+      "slot": 8,
+      "afterParagraphStarting": null,
+      "file": "images/Chapter_2_Martian_Moons.png",
+      "title": "Two moons, two surfaces",
+      "description": "Two enhanced-color views of Deimos show smoother terrain. Phobos has grooves and a prominent crater near its right edge. The views use different scales.",
+      "width": 2060,
+      "height": 928,
+      "sources": [
+        {
+          "credit": "NASA/JPL/University of Arizona",
+          "url": "https://science.nasa.gov/resource/martian-moon-deimos-in-high-resolution/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/p/i/a/1/PIA11826.jpg"
+        },
+        {
+          "credit": "NASA/JPL-Caltech/University of Arizona",
+          "url": "https://science.nasa.gov/resource/mars-moon-phobos/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/mars/resources/detail_files/6/6989_Phobos-Mars-Moon-HIRISE-MRO-PIA10368-full2.jpg"
+        }
+      ]
+    },
+    {
+      "slot": 9,
+      "afterParagraphStarting": null,
+      "file": "images/Chapter_2_Mars_Maps.png",
+      "title": "Lines on a map and landforms on Mars",
+      "description": "The old chart shows a network of narrow lines. The relief map below shows broad plains, craters and canyons. The two maps cover different areas and scales.",
+      "width": 1580,
+      "height": 1266,
+      "sources": [
+        {
+          "credit": "Chapter 2, Mars, printed page 26 (supplied PDF)"
+        }
+      ]
+    },
+    {
+      "slot": 10,
+      "afterParagraphStarting": null,
+      "file": "images/Chapter_2_Lowell.png",
+      "title": "Percival Lowell at the eyepiece",
+      "description": "Lowell sits in an elevated observing chair beside the 24-inch Clark refractor at Lowell Observatory.",
+      "width": 400,
+      "height": 499,
+      "sources": [
+        {
+          "credit": "Chapter 2, Mars, printed page 26 (supplied PDF)"
+        }
+      ]
+    },
+    {
+      "slot": 11,
+      "afterParagraphStarting": null,
+      "file": "images/Chapter_2_Surface_Views.png",
+      "title": "Evidence of wind on Mars",
+      "description": "From left to right, rocks on a plain, long wind streaks, and dunes interrupted by a crater. Look for the sheltered strip behind the crater.",
+      "width": 2000,
+      "height": 864,
+      "sources": [
+        {
+          "credit": "Chapter 2, Mars, printed page 27 (supplied PDF)"
+        }
+      ]
+    },
+    {
+      "slot": 12,
+      "afterParagraphStarting": null,
+      "file": "images/Chapter_2_Rover_Panorama.png",
+      "title": "A view from the rover",
+      "description": "Rover equipment fills the foreground of a wide panorama. Scattered rocks extend toward low ridges on the horizon.",
+      "width": 1281,
+      "height": 359,
+      "sources": [
+        {
+          "credit": "Chapter 2, Mars, printed page 28 (supplied PDF)"
+        }
+      ]
+    },
+    {
+      "slot": null,
+      "afterParagraphStarting": "The best time to examine Mars",
+      "file": "images/Chapter_2_Oppositions.jpg",
+      "title": "Mars at seven oppositions",
+      "description": "Hubble recorded Mars at different apparent sizes between 1995 and 2007. Even at opposition, the distance between Earth and Mars varies.",
+      "width": 1280,
+      "height": 853,
+      "sources": [
+        {
+          "credit": "NASA, ESA and Z. Levay (STScI)",
+          "url": "https://science.nasa.gov/asset/hubble/mars-oppositions-1995-2007/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2007/12/STScI-01EVT6QKEQDRMGF5E4G75AMYXS.jpg"
+        }
+      ]
+    },
+    {
+      "slot": null,
+      "afterParagraphStarting": "Its motion puzzled them",
+      "file": "images/Chapter_2_Retrograde.jpg",
+      "title": "The loop of Mars",
+      "description": "The bright dots mark one planet photographed on different nights against the same stars. The loop records a change in our line of sight as Earth overtakes Mars.",
+      "width": 1024,
+      "height": 683,
+      "sources": [
+        {
+          "credit": "Copyright Tunc Tezel (TWAN), via NASA APOD",
+          "url": "https://science.nasa.gov/image-article/apod-2018-november-8-mars-in-the-loop/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2018/november/Ma2018La_tezelN1024.jpg"
+        }
+      ]
+    },
+    {
+      "slot": null,
+      "afterParagraphStarting": "In the sun-centered planetary system",
+      "file": "images/Chapter_2_Parallax.png",
+      "title": "One star seen from two viewpoints",
+      "description": "Trace each colored sight line from Earth through the same nearby star. Its apparent position shifts against the background as Earth moves.",
+      "width": 1800,
+      "height": 1020,
+      "sources": [
+        {
+          "credit": "Original schematic based on Chapter 2, page 22."
+        }
+      ]
+    },
+    {
+      "slot": null,
+      "afterParagraphStarting": "Phobos is oblong",
+      "file": "images/Chapter_2_Stickney.jpg",
+      "title": "Inside Stickney crater",
+      "description": "The rim of the crater cuts diagonally across the image. This close view shows streaks on the inner wall of the crater on Phobos.",
+      "width": 480,
+      "height": 480,
+      "sources": [
+        {
+          "credit": "NASA/JPL/Malin Space Science Systems",
+          "url": "https://science.nasa.gov/photojournal/high-resolution-moc-image-of-phobos-stickney-crater/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia01/pia01335/PIA01335.jpg"
+        }
+      ]
+    },
+    {
+      "slot": null,
+      "afterParagraphStarting": "During spring, the color of Mars",
+      "file": "images/Chapter_2_Dust_Storm.jpg",
+      "title": "Mars before and during a dust storm",
+      "description": "The same planet in June and September 2001. Dust in the atmosphere hides familiar surface markings in the second view. The images have been scaled to the same disk size.",
+      "width": 1280,
+      "height": 720,
+      "sources": [
+        {
+          "credit": "NASA, James Bell, Michael Wolff and the Hubble Heritage Team (STScI/AURA)",
+          "url": "https://science.nasa.gov/image-detail/0131-pdf/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2023/07/45940079074-62e525b01d-o.jpg"
+        }
+      ]
+    }
+  ]
+}

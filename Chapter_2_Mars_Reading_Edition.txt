@@ -1,0 +1,231 @@
+Chapter 2 - Mars
+
+[Image description: A handheld telescope has a series of nested tubes that widen from a small eyepiece to a broad front lens.]
+
+Explore
+
+1. Why did Christiaan Huygens use an “aerial” telescope?
+2. Why did so many astronomers turn telescopes to Mars in 1877?
+3. Why were the moons of Mars so difficult to discover?
+
+Ancient stargazers did not have to contend with streetlights or the glow of large cities. When the sun set and twilight faded, the sky became a black expanse filled with a glittering spray of stars. Those who kept lonely vigils at night — shepherds, hunters, and sailors — became well acquainted with the night sky. The star patterns became easy to remember because they did not change. As the stars marched across the sky because of the earth’s rotation, they remained locked in position with one another.
+
+However, five objects moved against the background of fixed stars. Ancient Greeks called the objects aster planetes, meaning “wandering stars.” The word planets means “wandering,” and the word aster means “star.” It is also found in asteroid (star-like) and asterisk (the * symbol found on a keyboard). The five planets did move. They followed the same path across the sky as the moon and tracked through the same constellations.
+
+At first, planets received names linked to their color. Venus shown with a brilliant white; Mars a vivid red. About 700 B.C. the Greeks gave Venus the name Phosphorus — the light-bearing one. Mars earned the name Pyroesis — the fiery one. Later, Venus became Aphrodite, the Greek goddess of love. Mars became Ares, the Greek god of war. Its red color matched the rusty red of iron swords stained with blood.
+
+The Romans renamed the planets after their mythological beings. Venus is the Roman name for the goddess of love. Ares became Mars, the Roman god of war. By about 150 B.C., the planets had received the names by which they are still known today: Mercury, Venus, Mars, Jupiter, and Saturn. The remaining two planets, Uranus and Neptune, had not yet been discovered.
+
+The Bible relates that during the Apostle Paul’s second missionary journey, he traveled to Athens, the chief city of Greece. He spoke to the learned men of Athens from the Areopagus, a word in Greek that means “Ares’ Rock.” Because Mars was the Roman counterpart of the Greek god Ares, Areopagus is sometimes translated as Mars’ Hill as it is in the King James Version of the Bible. “When Paul stood in the midst of Mars’ hill . . .” (Acts 17:22; KJV).
+
+[Image description: A photograph looks across the rocky outcrop of Mars Hill, where the chapter places the preaching of the Apostle Paul, toward the densely built city of Athens.]
+
+The first five planets can easily be seen with the unaided eyes, although not all are visible at the same time. Their orbits sometimes take them into the daytime sky and close to the sun. When in the night sky, they are easy to detect. All five are brighter than Sirius, the brightest star.
+
+In addition to being so bright, planets move slightly against the background of stars from one night to the next. They shine with a steady light and seldom twinkle as stars do.
+
+Why do stars twinkle but not planets? Stars are so distant they appear as points of light in the night sky. Rising heat currents cause turbulence in the air. Starlight shining through the unsteady air flickers. Even on nights with the air unusually clear and steady, the stars shine with a pinpoint brilliance that is quite unlike the planets.
+
+Planets are far closer to the earth than the stars. They have a disk, not quite visible to the unaided eyes, but large enough to shine with a more steady light.
+
+Mars is the fourth planet from the sun. It lies outside the orbit of earth. When it is closest to earth, the sun illuminates its full face, and it shines brighter than any star. Because of its distinctive color, Mars is often called the Red Planet. Its only rivals in color are Aldebaran, a red star in the constellation of Taurus the Bull and Antares in Scorpus the Scorpion. The name Antares in Greek means “anti-Ares,” or “Rival of Mars.”
+
+[Image description: A Hubble Space Telescope image shows Mars as a round disk with a bright patch at the top. Irregular dark markings cross the lighter surface, including a broad wedge that extends upward from the lower half.]
+
+In some ways, Mars is similar to earth. Mars spins once on its axis relative to the distant stars in about 24 hours and 37 minutes. A solar day on Mars, called a sol, lasts about 24 hours, 39 minutes and 35 seconds. Its axis tilts 25 degrees, while earth tilts 23 degrees. The tilt gives Mars four seasons like the earth. But Mars is 1.5 times as far from the sun as the earth, so it has a colder climate. Mars’ year — the time it takes to go around the sun — is 687 days. That is about twice as long as earth’s year.
+
+Mars is only 4,220 miles in diameter. It is the second-smallest planet — Mercury is smaller. (So is Pluto, but Pluto is no longer considered a major planet.) Mars has a surface area about equal to the dry land on earth.
+
+[Image description: In a wide panorama from Mars Pathfinder, scattered boulders and smaller stones cover windblown sand. Two low hills called Twin Peaks rise above the distant horizon.]
+
+Because of its small size, no additional detail can be seen in binoculars than can be seen with the eyes alone. Binoculars do enhance its color. Instead of uniform red, Mars takes on a deep reddish-yellow color. Mars often passes near other sky objects such as the moon, one of the other planets, or a bright star. Binoculars then make a nice sight with Mars and the moon or Mars and another planet in the same field of view.
+
+In a telescope, the color becomes less red and more like butterscotch. Seeing detail on the Martian surface is a challenge for earth-based telescopes. The largest ones reveal features only about 200 miles across. It is an even more difficult subject for small telescopes.
+
+The best time to examine Mars in any telescope is when it is opposite the earth from the sun. This close approach is known as opposition. When in opposition, Mars presents a fully lighted face to earth. Even during the most favorable condition, Mars is 70 times smaller than the full moon. Amateur astronomers with ordinary-size telescopes report seeing the white caps at the north and south poles of Mars. Sometimes they get faint glimpses of surface features.
+
+Ancient astronomers observed two puzzling aspects of Mars. During its travels across the sky, Mars would change in brightness. When well placed high in the sky at midnight, it would be far brighter than Sirius. Later, as it moved closer to the sun, it would grow dimmer than the top 25 brightest stars. Why did it change in brightness?
+
+Its motion puzzled them, too. Normally, it traveled in a counterclockwise direction against the background of stars. But occasionally, just before it became its brightest, it would slow down, stop, and go in a backward direction, and then move forward again. Mars would travel in reverse for about 72 days before going forward again. What could explain the backward or retrograde motion?
+
+Until the 1500s, most people, and astronomers, too, believed the sun, moon, and planets traveled around the earth. They put the earth at the center of the planetary system, and had everything else going around the earth in circular orbits. Ptolemy, a Greek scientist, lived about A.D. 100. He took the planetary observations of Hipparchus, who lived about 100 years earlier, and worked out the earth-centered system in mathematical detail.
+
+In a simple earth-centered system, Mars would stay the same distance from the earth and would be equally bright during all its travels. Yet, during a period of two years Mars faded from a bright red object to a much dimmer one. Mars changed in brightness by a factor of about 75 — a big difference.
+
+To account for changes in brightness and backward motion, Ptolemy used a system of smaller circles called epicycles. Mars traveled around a small circle whose center traveled around a larger circle surrounding the earth. This allowed Mars to move closer to and farther from the earth, accounting for changes in its brightness. However, the system was complicated and required tedious mathematical calculations.
+
+Ptolemy could predict with reasonably good success eclipses, alignments of the planets, and other celestial events. For the next 1,400 years, astronomers stayed with his system.
+
+Nicolas Copernicus looked for a better way. Copernicus was a Polish astronomer who lived in the 1500s. He found the math was easier if he switched the location of earth and sun. He put the sun at the center of the planetary system. The earth and planets traveled around the sun in circular orbits. His system made the calculations easier, but did not give any better results when predicting events. Both Ptolemy and Copernicus based their systems on the same old star charts of Hipparchus. The old charts gave inaccurate results by either method.
+
+[Image description: Two diagrams compare models of the planetary system. In the sun-centered model, Mercury, Venus, Earth, Mars, Jupiter and Saturn orbit the sun in that order. The moon circles Earth. In the earth-centered model, the moon, Mercury, Venus, the sun, Mars, Jupiter and Saturn follow paths around Earth. Small loops on the planetary paths represent epicycles.]
+
+However, the sun at the center of the planetary system explained why Mars changed in brightness. Sometimes the orbits of earth and Mars put them near one another and Mars looked brighter. At other times, Mars was on the other side of the sun from earth, and it became dimmer because of the greater distance.
+
+Retrograde motion could be easily explained, too. Earth followed an orbit nearer the sun than Mars and traveled around the sun more quickly. Because of its speedier course, earth overtook Mars. For an observer on earth, Mars fell behind and appeared to travel in reverse.
+
+Astronomers did not instantly accept the sun-centered planetary system. They based one objection on parallax. Parallax is the apparent movement of an object caused by the actual movement of the observer. You can demonstrate parallax by making a thumbs-up fist in front of your eyes at arm’s length. If you close one eye, you will see the thumb against some object in the background. If you hold your thumb steady and close the other eye instead, you will see a change in your thumb’s apparent position against the background. This change in position is parallax.
+
+In the sun-centered planetary system, earth traveled around the sun. Because of this motion, astronomers should see the stars shift in position. That did not happen. Copernicus could only suggest that the stars were so far away that parallax became so slight as to be unnoticed.
+
+One hundred years passed before the idea that the earth traveled around the sun became more widely accepted. In 1609, astronomers tried to detect parallax with the newly invented telescope but once again failed. Galileo’s telescope did not have the power to show parallax. Astronomers could only conclude, as Copernicus had, that the stars occupied a vast distance from the earth. Eventually, they would succeed in measuring parallax, and learn that stars are much farther away than anyone imagined.
+
+In 1609, Galileo’s telescope revealed a multitude of new discoveries, but Mars proved a difficult subject. The best of his telescopes magnified 33 times. It was not up to the task of showing any details on Mars.
+
+The first telescopes gave narrow views, low magnification, and created distracting color fringes around bright objects. Fifty years after Galileo made his first telescope, Christiaan Huygens, a Dutch astronomer, overcame some of the problems.
+
+In 1659, he built exceptionally long telescopes that gave higher magnification and clearer views than Galileo’s telescope. The unusual design had no tube. Instead, a long cord kept the eyepiece at the right distance from the lens, which was 123 feet in the air. It was so high people called it an aerial telescope.
+
+With the long telescope, Huygens managed to make the first drawing of a feature on Mars. He saw a large V-shaped dark area, shaped like the subcontinent of India. He called it Syrtis Major, or “large bog.” The feature is still a prominent one on Mars, although we know today it is not a bog.
+
+[Image description: An engraving shows Christiaan Huygens observing from ground level. A long diagonal cord links the eyepiece to a lens mounted high on a pole. An inset shows his drawing of Mars with the dark, tapered marking called Syrtis Major.]
+
+If you look at photos of Mars, in some the V of Syrtis Major points up and in other photos it points down. Syrtis Major doesn’t flip flop. Instead, some maps and photos of Mars (and other planets, too) have north at the top, while others have south at the top. Most telescopes used for astronomy give an upside-down view. Binoculars and terrestrial telescopes such as spotting scopes give right side up views. Turning the image right side up takes extra lenses that can reduce sharpness. Astronomers prefer a sharper view and leave the image upside-down. Some astronomy books and websites display photos that are upside-down so they will agree with what the astronomers see.
+
+Very little was discovered about Mars until its close approach to earth in 1877. In the two hundred years since Huygens, telescopes had been improved to give sharper and more highly magnified views.
+
+In 1877, Mars came within 35 million miles of earth, one of its closest approaches. Astronomers all over the world turned their telescopes to Mars to see what they could discover. However, except for one astronomer in the United States, no one looked for a satellite of Mars. They knew that Mars had no moon.
+
+Despite careful study, no telescope user had ever seen a moon around Mars. In the 1860s, an astronomer in Europe explained why. He calculated where a moon, should it exist, would have to be located. A moon too far from Mars would be pulled away from the planet by the sun. A moon too close to Mars would be torn apart by tidal forces. Only within a certain band around Mars could a moon be found. Astronomers had already carefully inspected the area around Mars within that range. They found no moon.
+
+The United States Naval Observatory in Washington, DC, had the largest telescope in the world at that time. It was a refractor with the main lens 26 inches in diameter. Its chief purpose was to gather information of interest to mariners (sailors), but it could be used for other observations as time allowed.
+
+[Image description: A long telescope tube points upward inside a domed observatory. A seated group beside the tall supporting pier gives a sense of scale. The caption identifies this as the telescope Asaph Hall used to discover Phobos and Deimos. It credits his wife with assisting in the calculations and discovery and reports that the instrument was still in use and shown on public tours of the U.S. Naval Observatory.]
+
+Asaph Hall worked at the Naval Observatory. Hall came from a poor family and was largely self-taught. For a short time he did attend McGrawville College, a rural college in upstate New York. There he met Angeline Stickney, who taught mathematics. They married, and she encouraged her husband to pursue a career in astronomy.
+
+In 1876, Asaph Hall used the Naval Observatory telescope to measure the rotation of Saturn. The planet had a great white spot, similar to the Great Red Spot of Jupiter. By timing the motion of the white spot, Hall calculated the rotation period of Saturn. He found it to differ by 15 minutes from the value stated in leading textbooks.
+
+Hall was appalled that astronomers had not noticed such a large error. Shortly after this, he came across the statement, “Mars has no moon.” He began to doubt that statement, too.
+
+In 1877, during the close approach to earth, Hall decided to use the powerful Naval telescope to search for a moon of Mars. He began the search early in August. The moon had to be small and dim, otherwise, it would already have been discovered. Hall began at the maximum possible distance for a moon and worked toward the planet.
+
+He saw nothing that could be a moon. His last sweep took him so close to the bright planet that its glare had become a major interference. He closed the observatory, went home, and told his wife no moon could possibly exist.
+
+While he had searched, his wife had redone the calculations. She was an especially skillful mathematician. Her calculations showed that a moon could orbit much closer to the planet than had been previously believed. Angeline Hall said, “Try it just one more night.”
+
+With her encouragement, he tried again. The next night, August 11, 1877, the seeing was horrible. The image of the planet bobbled about in air currents. Well after midnight, the seeing improved.
+
+Searching near the planet presented its own problems. Hall kept the bright planet just outside the field of view to overcome the glare. The Naval Observatory was along the Potomac River in a location known as Foggy Bottom. Hall was in a race against developing fog. At 2:30 a.m., he found a suspicious object. He barely had time to mark its position before the fog rolled in and obscured the view.
+
+Good weather did not return until August 16. He spotted the object again. It traveled with Mars, so it was a satellite of that planet. The next night, while he waited for it to appear, he noticed another object close to the planet. It, too, proved to be a natural satellite of Mars.
+
+In the space of a week, Asaph Hall had found two satellites of Mars. He named them Phobos (fear), and Deimos (panic). These are suitable names to accompany Mars, the god of war.
+
+[Image description: Separate photographs show the irregular outlines of the two Martian moons against black backgrounds. Deimos has a relatively smooth, rounded surface. Phobos has a rougher surface with numerous pits and a large crater.]
+
+Jonathan Swift, an Irish-English writer, made an unusual prediction about the Martian moons in his book Gulliver’s Travels. The book, published in 1726 and 150 years before Asaph Hall discovered the moons, tells the extraordinary adventures of the fictional character Lemuel Gulliver. In one of his travels, Gulliver visits the flying island of Laputa, inhabited entirely by scientists. He learns that “the Laputians have likewise discovered two lesser stars, or satellites, which revolve about Mars; whereof the innermost is distant from the center of the primary planet exactly three of his diameters, and the outermost five; the former revolves in the space of ten hours, and the latter in twenty-one and a half.”
+
+Jonathan Swift’s description of the two moons made 150 years before their discovery turned out to be startlingly accurate. According to the fictional Laputian scientists, the closer moon was at a distance three times the diameter of Mars. Phobos is actually 1.4 times the diameter of Mars from its center. They said it traveled around Mars in 10 hours; its actual period is 7.7 hours.
+
+Swift’s Laputians did as well with the outer satellite. They said that it orbited at five times the diameter of Mars from its center. Deimos actually orbits at 3.5 times that diameter. They had it orbiting the planet in 21.5 hours. Deimos actually orbits in 30.3 hours.
+
+Swift was as close as the usual experimental error in a new discovery. Was it just a coincidence, or did Swift know about the moons before the rest of the world? Actually, careful reasoning probably accounts for his unexpectedly accurate prediction.
+
+Mars orbits between earth and Jupiter. Earth had one large moon, and Jupiter had four large moons. It seemed reasonable to Swift that Mars would have two moons. The telescopes of his day would have revealed larger moons, so he predicted exceptionally small ones hidden close to the planet. Swift took the time to figure their orbital periods, which gave his predictions a scientific basis.
+
+Phobos is oblong and measures about 17 miles by 14 miles by 11 miles. Viking 1 Orbiter photographed Phobos in 1976. The photo showed a large crater about 6 miles across. A large space rock struck it. A widespread system of fractures shows that the impact nearly shattered the moon. The crater was named Stickney to honor Asaph Hall’s wife, Angeline Stickney. After Hall discovered the satellites, she applied her mathematical skills in calculating their orbits.
+
+Deimos is the smaller and more distant of the two moons of Mars. It is potato shaped, with dimensions of about 10 miles by 6 miles. It has such a weak gravity that a person could achieve escape velocity by sprinting and jumping off the surface. It has a dull gray surface that reflects only 7 percent of the light that strikes it. That makes it one of the darkest objects in the solar system.
+
+Because of their near distance to Mars, Phobos and Deimos appear as unusual objects in its sky. Like our moon, they travel around Mars in a counterclockwise direction. Our moon travels so slowly that the rotation of the earth causes it to rise in the east and set in the west. But to an observer on Mars, speedy Phobos rises in the west, sets in the east, and rises again in just 11 hours on the same day. It skims around the equator of Mars at a height of only 3,700 miles above the surface. The orbit is so close to Mars that from the poles it cannot be seen. It is below the horizon all the time.
+
+Deimos is farther away and travels more slowly at almost the same speed as the rotation of the planet. An observer on Mars would see the moon rise in the east and make a slow trip across the sky. Despite its 30-hour orbit, it takes 65 hours to set in the west as it slowly falls behind the rotation of Mars. Because of its small size, it looks more like a bright star than a moon.
+
+During the same year that Hall found the moons, an Italian astronomer, Giovanni Schiaparelli looked at the surface of Mars. His goal was to make a map of its surface. His telescope could see features no smaller than 200 miles across. Nevertheless, he marked narrow, dark lines on his map. He called them canali, the Italian word for channels, and gave them names of rivers on earth.
+
+[Image description: A shaded map of Mars shows broad plains, clusters of circular craters and a long system of branching canyons. An inset shows an older map with named regions crossed by a network of narrow lines.]
+
+The word canali was mistranslated into English as canal. In English, a channel is a natural waterway, but a canal is an artificial waterway. Someone has to dig it. Most astronomers could not see the channels, but Schiaparelli’s discovery gained the attention of newspaper reporters and writers of popular fiction. Reporters wrote stories claiming that intelligent beings lived on Mars. To survive on their desert-like planet, they had built a worldwide system of irrigation canals. Many people, including some astronomers, took the stories seriously.
+
+A young American businessman named Percival Lowell read the reports. He had graduated with honors from Harvard. He was wealthy enough to pursue whatever interested him. He decided to build an observatory and dedicate it to the study of the Red Planet. He found a site with air clear and still near Flagstaff, Arizona. He called the location Mars Hill.
+
+[Image description: Percival Lowell sits in an elevated observing chair beneath the long tube of the 24-inch Alvan Clark & Sons refracting telescope. Lowell established the Lowell Observatory, and the telescope was installed in 1896.]
+
+Even before the dome was finished to cover the telescope, Lowell was in the chilly air peering at Mars. Yes, he could see the long straight lines. He charted more than four hundred canals, and marked where the lines met as oases. He wrote several books about Mars. He argued that Mars changed color with the seasons because the Martians were growing crops.
+
+Because detail was so difficult to see, astronomers could only speculate as to the meaning of what they saw — and often did. Their guesswork fueled speculation about Mars. Before long, many people became convinced that Martians existed. In 1898, H.G. Wells published The War of the Worlds. The book portrayed the Martians as invaders of earth who were trying to escape from their dying planet.
+
+No earth-based telescope could settle the matter, so the idea of Mars as an abode of life of some people until the 1960s. In 1965, a United States space probe passed by the planet. The photographs it sent back of the surface showed no canals. In 1971, Mariner 9 took up an orbit around Mars. It photographed the entire surface of the planet. Scientists saw many spectacular features — but no canals.
+
+The dark, narrow lines that astronomers had marked on Martian maps as channels did not exist. In some cases, several smaller features blurred together to appear as longer ones. Generally, however, nothing existed where channels had been seen. Trained observers had been fooled by optical illusions or wishful thinking.
+
+[Image description: Three views show how spacecraft reveal Martian terrain. A photograph from the Spirit rover shows rocks scattered across a plain. A Mars Odyssey image shows long wind streaks that indicate wind direction. A Mars Global Surveyor image shows a crater surrounded by dunes. A sheltered strip downwind of the crater is largely free of dunes.]
+
+In the 50 years after the first Mars probe, about 50 unmanned spacecraft were launched toward Mars, although a distressing number failed to reach their goal. But 21 made it all the way. Some took up orbits around Mars to photograph its surface. Others landed on Mars to test the composition of its soil. In 2012, no fewer than five Mars craft were actively seeking information about Mars — three orbiters and two remotely controlled vehicles on the surface. The answers to century-old questions started to come in.
+
+[Image description: A panorama shows a rocky plain extending toward low ridges, with spacecraft hardware visible in the foreground. The caption reports volcanic rocks, evidence of sulfur-rich minerals and rocks that scientists think may be meteorites.]
+
+Mars had vivid white caps at the poles. They appeared to change shape with the seasons, growing bigger in winter and smaller in summer. Were the polar caps made of water ice?
+
+During spring, the color of Mars took on a deeper red. Features became blurred as if covered by blowing clouds of red dust. What caused the changing color, and did Mars have an atmosphere?
+
+Mars is an interesting and exciting world, but vastly different from what astronomers originally imagined. We will look at the surface of Mars in more detail in the next chapter.
+
+Discover (answers to Explore)
+
+1. For higher magnification and clearer images
+2. Mars made a close approach to earth
+3. They were small and close to the planet
+
+Questions
+
+1. The Greek words aster planetes mean _______________ stars.
+
+2. The five planets visible to the unaided eyes are Mercury, Venus, Mars, Jupiter, and
+   A. Neptune
+   B. Pluto
+   C. Saturn
+   D. Uranus
+
+3. True or false? To ancient astronomers, two puzzling aspects of Mars were that it changed in brightness and sometimes appeared to move backward.
+
+4. The astronomer who developed the sun-centered planetary system was
+   A. Copernicus
+   B. Galileo
+   C. Newton
+   D. Ptolemy
+
+5. True or false? Parallax of stars was easily visible in Galileo’s telescope.
+
+6. The first feature on Mars seen with a telescope was named
+   A. Ursa Minor
+   B. Syrtis Major
+
+7. At first, the moons of Mars escaped detection because they were too _______ from the planet.
+   A. close
+   B. far
+
+8. Of Mars and Earth, the one farthest from the sun is _______________.
+
+9. True or false? Phobos means “far away” and Deimos means “delight.”
+
+10. Compared to the other satellites in the solar system, the two moons of Mars are exceptionally
+   A. large
+   B. small.
+
+11. Phobos, the larger moon of Mars, has a crater named Stickney to honor Asaph Hall’s
+   A. daughter
+   B. father
+   C. mother
+   D. wife.
+
+12. The person who built an observatory devoted to studying Mars was
+   A. Percival Lowell
+   B. Giovanni Schiaparelli.
+
+13. True or false? Photos taken by Mariner 9 in 1971 showed that Mars was covered by a vast network of artificial waterways.
+
+14. The person who wrote about the two moons of Mars before they were discovered was
+   A. Christiaan Huygens
+   B. Percival Lowell
+   C. Jonathan Swift
+   D. H.G. Wells
+
+Explore More
+
+Research the life of Johannes Kepler and write a two-page biography that summarizes his astronomical achievements.
+
+The gravity on Mars is about 0.38 earth normal, and its year is 687 days. Calculate your weight on Mars. How many Martian years old are you?
+
+How do you think the lower gravity of Mars would change a sport such as football or basketball? Imagine the game being played on Mars in a domed stadium with the atmosphere and temperature the same as on earth. Would the rules need to be adjusted? Would the playing field need to be modified? How do you think the lower gravity of Mars would change Olympic records in the shot put and high jump? Use current values for those records and the gravity on Mars to calculate what you think would be the Martian records for the same events. Would the time for the 100-meter dash be different on Mars?
