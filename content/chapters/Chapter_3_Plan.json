@@ -1,5 +1,7 @@
 {
   "title": "Chapter 3 - Terrestrial Planets",
+  "coverImage": "Chapter_3_Mars_Valles_Marineris.jpg",
+  "openerFit": "contain",
   "source": "Chapter_3_Terrestrial_Planets_Reading_Edition.txt",
   "sourceSHA256": "b5f2ad8c39528d5b19bca4012a8e5082708426b2bd9bcaabf0e6a2df0d5c139e",
   "chunks": [
@@ -17,11 +19,6 @@
         "Uranus and Neptune contain a greater proportion of substances such as water, ammonia and methane. Astronomers call these ices even when they form a hot fluid inside a planet."
       ],
       "content": [
-        {
-          "file": "Chapter_3_Telescope.png",
-          "caption": "The nested tubes of a brass spyglass extend from the eyepiece to the front lens.",
-          "credit": "AI illustration reused from Chapter 1"
-        },
         {
           "text": "Explore"
         },

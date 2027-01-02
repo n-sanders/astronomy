@@ -107,4 +107,39 @@ describe('contentParser', () => {
       }
     }
   });
+
+  it('removes duplicated opening telescope figures and resolves unique cover and non-repeating opener media for every chapter', () => {
+    const contentRoot = path.resolve(process.cwd(), 'content');
+    const imagesDir = path.join(contentRoot, 'images');
+    const loader = new ContentLoader(contentRoot);
+    const chapters = loader.getAll();
+    expect(chapters).toHaveLength(13);
+
+    const seenCovers = new Set<string>();
+
+    for (const chapter of chapters) {
+      const firstChunk = chapter.chunks[0];
+      const firstChunkImages = firstChunk.blocks.filter((b) => b.kind === 'image');
+
+      // No duplicated Chapter_*_Telescope.png block or caption leakage on Part 1
+      for (const img of firstChunkImages) {
+        expect(img.file).not.toMatch(/Telescope\.png$/i);
+      }
+      expect(firstChunk.reviewableText).not.toMatch(/brass spyglass|handheld telescope extends diagonally|narrow eyepiece and large front lens/i);
+
+      // Unique, existing coverImage for /course cards
+      expect(chapter.coverImage).toBeTruthy();
+      expect(seenCovers.has(chapter.coverImage!)).toBe(false);
+      seenCovers.add(chapter.coverImage!);
+      const coverFile = decodeURIComponent(chapter.coverImage!.replace(/^\/content\/images\//, ''));
+      expect(fs.existsSync(path.join(imagesDir, coverFile))).toBe(true);
+
+      // Valid, existing openerMedia that does not repeat an inline image in Part 1
+      expect(chapter.openerMedia).toBeDefined();
+      const openerUrl = chapter.openerMedia!.url;
+      const openerFile = decodeURIComponent(openerUrl.replace(/^\/content\/images\//, ''));
+      expect(fs.existsSync(path.join(imagesDir, openerFile))).toBe(true);
+      expect(firstChunkImages.some((img) => img.url === openerUrl)).toBe(false);
+    }
+  });
 });

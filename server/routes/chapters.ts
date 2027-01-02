@@ -55,6 +55,7 @@ export function registerChapterRoutes(
           chapterNumber: chapter.chapterNumber,
           title: chapter.title,
           coverImage: chapter.coverImage,
+          openerMedia: chapter.openerMedia ?? null,
           chunks: chapter.chunks.map((c) => ({
             id: c.id,
             index: c.index,

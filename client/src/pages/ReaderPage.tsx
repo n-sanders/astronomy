@@ -1,8 +1,14 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import type { ChapterProgressSummary, ParsedBlock, ReviewSessionDetail } from '@shared/types';
+import type {
+  ChapterOpenerMedia,
+  ChapterProgressSummary,
+  ParsedBlock,
+  ReviewSessionDetail
+} from '@shared/types';
 import { apiFetch } from '../api';
 import { AppHeader } from '../components/AppHeader';
+import { ChapterOpener } from '../components/ChapterOpener';
 import { TextbookBlocks } from '../components/TextbookBlock';
 import { TocDrawer, type TocChunkItem } from '../components/TocDrawer';
 import { useLearner } from '../context/LearnerContext';
@@ -12,6 +18,8 @@ interface ChapterDetailResponse {
     id: string;
     chapterNumber: number;
     title: string;
+    coverImage?: string;
+    openerMedia?: ChapterOpenerMedia | null;
     chunks: TocChunkItem[];
     hasChapterReview: boolean;
   };
@@ -182,6 +190,11 @@ export function ReaderPage() {
       ? chapterMeta.chunks.find((c) => c.id === progress.nextChunkId) ?? null
       : null;
 
+  const isChapterOpeningChunk = chunkData?.chunk.index === 0;
+  const totalChapterMinutes = chapterMeta
+    ? chapterMeta.chunks.reduce((sum, c) => sum + c.estimatedMinutes, 0)
+    : 0;
+
   return (
     <>
       <AppHeader
@@ -339,6 +352,16 @@ export function ReaderPage() {
             )}
 
             <article className="textbook-article">
+              {isChapterOpeningChunk && chapterMeta && (
+                <ChapterOpener
+                  chapterNumber={chapterMeta.chapterNumber}
+                  chapterTitle={chapterMeta.title}
+                  totalChunks={chunkData.totalChunks}
+                  totalMinutes={totalChapterMinutes}
+                  openerMedia={chapterMeta.openerMedia}
+                />
+              )}
+
               <div className="row-between" style={{ marginBottom: 4 }}>
                 <span className="eyebrow">
                   Part {chunkData.chunk.index + 1} of {chunkData.totalChunks}
@@ -348,7 +371,11 @@ export function ReaderPage() {
                 </span>
               </div>
 
-              <h1 className="textbook-title">{chunkData.chunk.title}</h1>
+              {isChapterOpeningChunk ? (
+                <h2 className="textbook-section-title">{chunkData.chunk.title}</h2>
+              ) : (
+                <h1 className="textbook-title">{chunkData.chunk.title}</h1>
+              )}
 
               <TextbookBlocks blocks={chunkData.chunk.blocks} />
 

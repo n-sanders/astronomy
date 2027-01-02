@@ -113,7 +113,7 @@ export function CoursePage() {
                   {ch.coverImage && (
                     <div
                       style={{
-                        background: 'var(--figure-bg)',
+                        background: '#02050b',
                         height: 185,
                         display: 'flex',
                         alignItems: 'center',
@@ -124,7 +124,15 @@ export function CoursePage() {
                       <img
                         src={ch.coverImage}
                         alt={ch.title}
-                        style={{ width: '100%', height: '100%', objectFit: 'contain' }}
+                        style={{
+                          width: '100%',
+                          height: '100%',
+                          objectFit: /_M31\.jpg$|_Earthshine\.jpg$|_Whirlpool\.jpg$|_Orion\.jpg$|_Kepler62f\.jpg$/i.test(
+                            ch.coverImage
+                          )
+                            ? 'cover'
+                            : 'contain'
+                        }}
                       />
                     </div>
                   )}

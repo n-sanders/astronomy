@@ -1,0 +1,722 @@
+{
+  "title": "Chapter 12 - Extrasolar Planets",
+  "coverImage": "Chapter_12_Full_Disk_Kepler62f.jpg",
+  "openerFit": "cover",
+  "source": "Chapter_12_Extrasolar_Planets_Reading_Edition.txt",
+  "sourceSHA256": "22b1f33b6d9ac90852576cca27017c276018f630083d270e70687fb7e4f50196",
+  "chunks": [
+    {
+      "id": "exoplanets-01",
+      "title": "A star, a planet or something in between?",
+      "keyIdeas": [
+        "Define an exoplanet.",
+        "Explain how the Sun releases energy through fusion.",
+        "Distinguish temporary deuterium fusion from sustained hydrogen fusion."
+      ],
+      "content": [
+        {
+          "text": "Explore"
+        },
+        {
+          "text": "1. What is the zone of life?\n2. What is a hot Jupiter?\n3. Have extrasolar planets been discovered?"
+        },
+        {
+          "text": "An extrasolar planet, or exoplanet, is a planet outside our solar system. Imagine looking back at our solar system from a planet around another star. What would you see? The Sun would look like a star. Even Jupiter might be lost in its glare."
+        },
+        {
+          "text": "Our Sun shines because of nuclear fusion. Deep in its core, where the temperature is about 27 million degrees Fahrenheit, a series of reactions combines four hydrogen nuclei to make a helium nucleus. A small amount of mass is converted to energy."
+        },
+        {
+          "file": "Chapter_12_Sun.png",
+          "caption": "The cutaway places the core at the center, surrounded by the radiation and convection zones. The photosphere and chromosphere lie near the outside.",
+          "credit": "Extrasolar Planets, p. 143 (supplied PDF)"
+        },
+        {
+          "text": "How much mass does it take to keep this going? Roughly 75 to 80 times the mass of Jupiter. Some less massive objects, called brown dwarfs, can briefly use a special form of hydrogen called deuterium. That can happen at around 13 Jupiter masses. It takes much more mass to keep fusing ordinary hydrogen as the Sun does."
+        },
+        {
+          "file": "Chapter_12_Mass.png",
+          "caption": "Three examples compare Jupiter, a brown dwarf with 30 times its mass and a small star with 100 times its mass. Only the star sustains ordinary hydrogen fusion.",
+          "credit": "Original teaching diagram"
+        },
+        {
+          "text": "Planets shine by reflected starlight and give off heat of their own. Both kinds of light can help astronomers find them."
+        }
+      ]
+    },
+    {
+      "id": "exoplanets-02",
+      "title": "Following the star’s motion",
+      "keyIdeas": [
+        "Connect a repeating Doppler shift with orbital motion.",
+        "Explain why a massive planet close to its star is easier to detect.",
+        "Explain why the tilt of an orbit affects a mass estimate."
+      ],
+      "content": [
+        {
+          "text": "However, detecting a planet — even a large one — around a distant star is a difficult task. Viewed from Earth, the planet usually appears very close to its much brighter star. This makes it difficult to directly detect a planet with a telescope. One way to detect an extrasolar planet is by using the spectroscope."
+        },
+        {
+          "text": "Sometimes a star has a double set of spectral lines constantly shifting back and forth. We may be looking at a pair of stars. Because they are orbiting their common center of mass, one star is coming toward us while the other is moving the other way. Each star contributes its own pattern of lines."
+        },
+        {
+          "text": "Suppose, however, that instead of two stars, a star has a massive planet orbiting it. The planet is usually too faint for its lines to stand out. But the star and its planet move around the common center of mass. The star’s spectral lines shift back and forth due to the Doppler effect."
+        },
+        {
+          "file": "Chapter_12_Signal.png",
+          "caption": "Two positions of the same star show how its motion changes the spacing of light waves reaching Earth. The planet and the stellar motion are exaggerated.",
+          "credit": "Extrasolar Planets, p. 143 (supplied PDF)"
+        },
+        {
+          "text": "The star’s spectral lines shift first toward the red as it recedes from the Earth, then back toward the blue as it approaches the Earth. The spectroscope method is also known as the radial velocity method."
+        },
+        {
+          "file": "Chapter_12_Doppler.png",
+          "caption": "The same pattern shifts toward blue as the star approaches and red as it recedes. The middle row shows the pattern at rest.",
+          "credit": "Original Chapter 11 teaching diagram"
+        },
+        {
+          "text": "A massive planet in a tight orbit makes its star move faster and repeats the motion frequently. The higher the speed along our line of sight, the more the lines shift. But imagine looking straight down on the orbit like a dinner plate on a table. The star would move sideways without getting any nearer or farther away. Unless we know the tilt of the orbit, the shifts usually tell us only the least mass the planet could have."
+        }
+      ]
+    },
+    {
+      "id": "exoplanets-03",
+      "title": "A year lasting four days",
+      "keyIdeas": [
+        "Distinguish the pulsar discoveries from the discovery around 51 Pegasi.",
+        "Define a hot Jupiter by size and orbit.",
+        "Compare the orbit of 51 Pegasi b with Mercury’s."
+      ],
+      "content": [
+        {
+          "text": "In 1992 astronomers reported two planets orbiting a pulsar. A pulsar sends us pulses of radio waves with astonishing regularity. Sometimes the pulses arrived a little early, sometimes a little late. The planets were moving the pulsar nearer to us and farther away. What about planets around stars like our Sun?"
+        },
+        {
+          "text": "In the constellation of Pegasus there is a fifth-magnitude star about 50 light-years away. Its designation is 51 Pegasi. It belongs to spectral class G. Our Sun is also a spectral type G, and in many ways 51 Pegasi is similar to the Sun."
+        },
+        {
+          "file": "Chapter_12_Pegasus.png",
+          "caption": "The circle just outside the Great Square of Pegasus marks the star 51 Pegasi. Its planet is far too close to the star to show separately here.",
+          "credit": "Extrasolar Planets, p. 144 (supplied PDF)"
+        },
+        {
+          "text": "In October 1995 two Swiss astronomers, Michel Mayor and Didier Queloz, announced the discovery of a planet around this star. At the Haute-Provence Observatory in France they had measured tiny, regular shifts in its spectral lines. This was the first confirmed planet around a Sun-like star. It is called 51 Pegasi b. The lowercase b designates the first planet discovered in the system."
+        },
+        {
+          "file": "Chapter_12_Hot_Jupiter.jpg",
+          "caption": "An artist imagines 51 Pegasi b near the dazzling surface of its star. The planet completes an orbit in just over four Earth days.",
+          "credit": "NASA/JPL-Caltech",
+          "source": "https://science.nasa.gov/exoplanets/30-years-of-exoplanets-compilation/"
+        },
+        {
+          "text": "The surprise was where they found it. A planet with about half Jupiter’s mass was circling its star only about 4.9 million miles away. Its year lasts just over four Earth days! In comparison, the Sun’s closest planet, Mercury, is 36 million miles from the Sun and takes 88 days to make one complete orbit."
+        },
+        {
+          "file": "Chapter_12_Orbits.png",
+          "caption": "On the same distance scale, 51 Pegasi b is about 4.9 million miles from its star. Mercury is about 36 million miles from the Sun.",
+          "credit": "Original teaching diagram"
+        },
+        {
+          "text": "A giant planet like Jupiter orbiting very close to its star is called a hot Jupiter. Such close orbits made some of the first planets easier to detect than astronomers had expected. The race was on to find more planets. Astronomers devoted more time to planet searches, and looked for additional ways to detect them."
+        }
+      ]
+    },
+    {
+      "id": "exoplanets-04",
+      "title": "The winking star in Perseus",
+      "keyIdeas": [
+        "Describe Goodricke’s explanation for Algol’s changes.",
+        "Explain why the two eclipses differ in depth.",
+        "Distinguish an eclipse from a pulsation using a light curve."
+      ],
+      "content": [
+        {
+          "text": "A small planet farther away from a star would be more difficult to discover using the radial velocity method. But the planet’s existence can be detected in other ways. If we happen to be looking along the plane of its orbit, the planet can pass in front of the star and reduce the light reaching Earth. Astronomers knew of something like this long before they found an exoplanet."
+        },
+        {
+          "text": "In Perseus there is a star known as Algol. Observers had already noticed it changing brightness when a young English astronomer, John Goodricke, began watching it in 1782. Goodricke, who was deaf, worked out how regularly the star faded. He reported his findings to the Royal Society. A deep dip came about every two days, twenty hours and forty-nine minutes."
+        },
+        {
+          "text": "John Goodricke suggested that an invisible companion star periodically eclipsed it. The star came in front of Algol and blocked part of its light. The system does contain an eclipsing pair. We lose more light when the dimmer star passes in front of the brighter one. Later, when the brighter star blocks light from the dimmer one, the light diminishes once again, but this time the dip is smaller."
+        },
+        {
+          "file": "Chapter_12_Eclipse.png",
+          "caption": "The upper graph shows deep and shallow dips as two stars take turns passing in front. The lower graph shows the smoother rise and fall of a pulsating star.",
+          "credit": "Extrasolar Planets, p. 145 (supplied PDF)"
+        },
+        {
+          "text": "Compare the two graphs. The stars in the upper picture can shine steadily even while we see the dips. In the lower picture the star itself is pulsating, as Delta Cephei did in Chapter 11."
+        }
+      ]
+    },
+    {
+      "id": "exoplanets-05",
+      "title": "How much light goes missing?",
+      "keyIdeas": [
+        "Relate a transit to the alignment of a planet with its star.",
+        "Use a transit depth to compare planet diameters around the same star.",
+        "Explain how combining mass and radius gives a clue to composition."
+      ],
+      "content": [
+        {
+          "text": "When a planet passes across the face of its star as seen from Earth, we call the crossing a transit. The amount a planet dims the star depends on its size and the size of the star. Suppose the planet is one-tenth as wide as the star. How much light will it block?"
+        },
+        {
+          "file": "Chapter_12_Transit.png",
+          "caption": "Two planets cross identical, evenly bright stars. Doubling the diameter of the dark circle increases the area it covers from one percent to four percent.",
+          "credit": "Original teaching diagram"
+        },
+        {
+          "text": "Imagine cutting a small circle out of a much larger disk of evenly glowing paper. The light you lose depends on the area you cut away. A circle one-tenth as wide covers one-hundredth of the area. That gives a dip of only one percent. Double the planet’s width and you cover four times the area. The dip is now four percent."
+        },
+        {
+          "text": "The very same planet would cover a larger fraction of a smaller star. We need the size of the star to work out the size of the planet. Some planets can be explored by both the radial velocity method using the spectroscope and the transit method using eclipses. A transit also tells us that the orbit is nearly edge-on. Knowing its tilt helps us turn the radial velocity measurement into a mass. Divide the mass by the planet’s volume and we have its average density. A large planet of low density would probably be similar to Jupiter. A small, dense planet might be rocky like Earth."
+        }
+      ]
+    },
+    {
+      "id": "exoplanets-06",
+      "title": "Seeing a planet’s own light",
+      "keyIdeas": [
+        "Distinguish reflected light from thermal radiation.",
+        "Explain why infrared observations can help separate a planet from a star.",
+        "Recognize what a direct image reveals about a planet."
+      ],
+      "content": [
+        {
+          "text": "Using infrared light is another way to detect a planet. Infrared light has waves longer than red light, and it is invisible to the human eye. When planets absorb light from a star, some is changed into heat. The heat energy is emitted as infrared light. Hold your hand near a warm cup. Even after dark the cup gives off infrared radiation. A young giant planet may also glow with heat left over from its formation."
+        },
+        {
+          "text": "At some infrared wavelengths the difference in brightness between a planet and its star is much smaller than in visible light. Astronomers can block much of the star’s light with an instrument called a coronagraph. Then they look for faint points of light next to the star."
+        },
+        {
+          "file": "Chapter_12_Webb.jpg",
+          "caption": "In this processed Webb image the star symbol marks where the bright light of HR 8799 was suppressed. Four points labeled b, c, d and e are planets detected in infrared light.",
+          "credit": "NASA, ESA, CSA, STScI, W. Balmer, L. Pueyo and M. Perrin",
+          "source": "https://science.nasa.gov/missions/webb/nasas-webb-images-young-giant-exoplanets-detects-carbon-dioxide/"
+        },
+        {
+          "text": "Look at the four points around HR 8799. Each is light from a planet that reached the James Webb Space Telescope. The colors in this picture help us see differences in infrared light. We can tell where the planets appeared in the sky, but we cannot see continents or weather maps in those little dots."
+        }
+      ]
+    },
+    {
+      "id": "exoplanets-07",
+      "title": "Where is the balance point?",
+      "keyIdeas": [
+        "Locate the center of mass closer to the more massive body.",
+        "Explain why Jupiter moves the Sun.",
+        "Distinguish motion across the sky from motion along the line of sight."
+      ],
+      "content": [
+        {
+          "text": "An extrasolar planet does not have to be seen directly for its presence to be revealed. Astronomers have been able to detect dim companion stars that orbit distant stars. Remember Sirius? Its path across the sky gave away the presence of a white dwarf before anyone could see the companion. The same wobble can also reveal the presence of a planet, especially if it were a large one like Jupiter."
+        },
+        {
+          "text": "For example, we usually say that Jupiter orbits the Sun. Now picture the same system from a point high above the Sun’s north pole. Both the Sun and Jupiter orbit their common center of mass. If their masses were equal, the balance point would be midway between them. But Jupiter and the Sun are not equal in mass. The Sun is about 1,000 times more massive than Jupiter, so the balance point is much nearer the Sun."
+        },
+        {
+          "text": "At an average separation of about 484 million miles, the balance point lies about 460,000 miles from the Sun’s center. The Sun’s radius is about 432,000 miles. So the balance point can lie just outside the Sun! Its exact location changes as the distance changes. Here we have considered only the Sun and Jupiter."
+        },
+        {
+          "file": "Chapter_12_Wobble.png",
+          "caption": "A wavy track follows the motion of a star tugged by a companion. A straight arrow shows how the center of mass moves against background stars.",
+          "credit": "Extrasolar Planets, p. 147 (supplied PDF)"
+        },
+        {
+          "text": "Jupiter gives the Sun a very tiny, but distinct wobble. A wider orbit gives the star a larger path around the balance point, but the motion can take years to follow. Measuring a star’s changing position against distant stars is called astrometry. This time we are looking for motion across the sky. The spectroscope measured motion toward us or away from us."
+        }
+      ]
+    },
+    {
+      "id": "exoplanets-08",
+      "title": "The search at Barnard’s Star",
+      "keyIdeas": [
+        "Explain why a nearby low-mass star is a good target.",
+        "Distinguish ordinary proper motion from an orbital wobble.",
+        "Explain why the later discoveries do not confirm the old giant-planet claim."
+      ],
+      "content": [
+        {
+          "text": "In 1916 Edward E. Barnard called attention to the unusually rapid motion of a faint star. In a century it travels a little more than half the apparent width of the full Moon across the sky. Barnard’s Star is about six light-years away. It is the second-nearest star system to Earth. Only the Alpha Centauri system is closer to the solar system."
+        },
+        {
+          "text": "Barnard’s Star is a small red M dwarf. A planet of a given mass can move a lightweight star more easily than a heavyweight one. Because of its nearness and low mass, Barnard’s Star became a good candidate to be investigated for an extrasolar planet. Starting in 1937, Peter van de Kamp made a detailed record of the motion of Barnard’s Star. Over the next thirty years he collected thousands of photographs at the Sproul Observatory of Swarthmore College in Pennsylvania. He was looking for a tiny wiggle superimposed on that steady motion."
+        },
+        {
+          "text": "In the 1960s van de Kamp announced evidence for a planet more massive than Jupiter. Other observers could not confirm his result. Small changes in the telescope itself had affected the measurements."
+        },
+        {
+          "text": "Years later, astronomers studied tiny shifts in the star’s spectrum. By 2025 they had found evidence for four planets, each less massive than Earth. Did that prove van de Kamp was right? The new planets were much smaller and followed quite different orbits. His giant planet was still missing."
+        }
+      ]
+    },
+    {
+      "id": "exoplanets-09",
+      "title": "How common are planets?",
+      "keyIdeas": [
+        "Put the book’s discovery count in historical context.",
+        "Relate a detection method to the kinds of planets it favors.",
+        "Distinguish a list of detected planets from a complete census."
+      ],
+      "content": [
+        {
+          "text": "The book reports nearly 900 planet discoveries from 1995 through 2012. Most had turned up in radial velocity or transit searches. Since then the number of confirmed discoveries has passed 6,000."
+        },
+        {
+          "file": "Chapter_12_Survey.png",
+          "caption": "An artist adds orbital paths to a field of stars to illustrate how common planets are. The circles are imagined orbits, too small to see in a photograph like this.",
+          "credit": "Extrasolar Planets, p. 150 (supplied PDF)"
+        },
+        {
+          "text": "Suppose you watched a star for a month. A planet with a four-day year might cross its face seven or eight times. A planet like Jupiter, with a year nearly twelve Earth years long, might never cross during your watch. And even after twelve years the angle might be wrong for us to see a transit."
+        },
+        {
+          "text": "So a list of the first planets found would favor some kinds of planets over others. Astronomers take account of the ones their instruments are likely to miss. From surveys of many stars they have learned that planets are common in our Milky Way. Which of those worlds would you choose to visit?"
+        }
+      ]
+    },
+    {
+      "id": "exoplanets-10",
+      "title": "Planning an expedition",
+      "keyIdeas": [
+        "Define the zone of life in terms of possible surface liquid water.",
+        "Explain how the atmosphere affects surface water.",
+        "Use Venus, Earth and Mars to distinguish distance from surface conditions."
+      ],
+      "content": [
+        {
+          "text": "Human space travel to another star is beyond our reach today. Should it ever be possible, astronauts will most likely aim for a star that has a planet similar to Earth. Imagine you have been asked to help select the destination. Where would you look for a world with oceans?"
+        },
+        {
+          "text": "One place to begin is the zone of life, also called the habitable zone. Here a rocky planet with a suitable atmosphere could have liquid water on its surface. The zone is not a single orbit around the star, but a band with a width that can vary depending on the star."
+        },
+        {
+          "file": "Chapter_12_Kepler47.png",
+          "caption": "The book compares the shaded habitable zones of Kepler-47 and our solar system. The upper panel highlights two planets orbiting a pair of stars. Planet sizes and orbits use different scales. Astronomers later found a third planet in this system.",
+          "credit": "Extrasolar Planets, p. 146 (supplied PDF)"
+        },
+        {
+          "text": "Earth is about 93 million miles from the Sun. Here we can find ice, liquid water and water vapor all at the same time. Water vapor is invisible. When you see a cloud you are looking at tiny water droplets or ice crystals."
+        },
+        {
+          "text": "Venus, about 67 million miles from the Sun, has a thick atmosphere that traps so much heat that its surface is too hot for oceans. Mars averages about 142 million miles from the Sun. Much of its water is frozen. Its thin atmosphere provides so little pressure that liquid water cannot last long on most of its surface. Where we draw the edges of the zone depends in part on what sort of atmosphere we assume."
+        }
+      ]
+    },
+    {
+      "id": "exoplanets-11",
+      "title": "Will the star stay steady?",
+      "keyIdeas": [
+        "Explain why changes in luminosity matter to a planet.",
+        "Describe what happens to the habitable zone as a star brightens.",
+        "Locate a classical nova in a system containing a white dwarf."
+      ],
+      "content": [
+        {
+          "text": "Our Sun is a star whose output of energy in the form of light and heat is practically constant. That’s not the case for all stars. Think of Mira, the red giant that seems to disappear and come back again. Before booking passage to a planet we would want to know how much energy reaches it over the whole cycle. A big change in visible brightness alone cannot tell us exactly how many degrees warmer or colder the planet will get."
+        },
+        {
+          "text": "As a star like the Sun grows into a red giant, its outer layers expand and its luminosity increases. A planet that once received just enough warmth might get far too much. The band where liquid water could exist would move outward."
+        },
+        {
+          "file": "Chapter_12_Nova.jpg",
+          "caption": "In an artist’s view, gas from a red giant on the right streams into a disk around a white dwarf on the left. The eruption occurs on the white dwarf.",
+          "credit": "NASA/Goddard Space Flight Center",
+          "source": "https://science.nasa.gov/universe/whats-a-nova-inside-the-chaos-of-erupting-and-exploding-stars/"
+        },
+        {
+          "text": "In some pairs of stars a red giant supplies gas to a nearby white dwarf. Hydrogen collects on the white dwarf until a sudden burst of fusion makes the system flare brilliantly. This outburst is called a classical nova. The red giant in the picture supplies the fuel. The explosion takes place on the white dwarf."
+        }
+      ]
+    },
+    {
+      "id": "exoplanets-12",
+      "title": "A world with a permanent sunset",
+      "keyIdeas": [
+        "Connect low luminosity with a close habitable zone.",
+        "Explain why keeping one face toward a star takes one turn per orbit.",
+        "Describe how an atmosphere can redistribute heat."
+      ],
+      "content": [
+        {
+          "text": "A white dwarf may be very hot. Remember Sirius B? But with so little surface it gives off much less energy than the Sun. A planet would have to be very close to receive as much warmth as Earth does."
+        },
+        {
+          "text": "At close range the star’s gravity pulls much more strongly on the near side of a planet than on the far side. Over time tides can change the planet’s spin until it keeps one face toward its star. This is one form of tidal locking."
+        },
+        {
+          "file": "Chapter_12_Lock.png",
+          "caption": "Four snapshots show one planet. The marked point faces left, down, right and up as the planet circles the star. It always points inward.",
+          "credit": "Original teaching diagram"
+        },
+        {
+          "text": "Try it yourself. Walk around a chair, always facing the seat. By the time you get back to your starting place you have turned completely around. The Moon turns once each time it goes around Earth in just this way."
+        },
+        {
+          "text": "Imagine standing where day meets night on such a planet in a circular orbit with no tilt. The star would hang near the horizon. Farther into daylight it might be very hot. Across the dark half it could be bitterly cold. Winds in a thick atmosphere could carry some warmth from day to night."
+        }
+      ]
+    },
+    {
+      "id": "exoplanets-13",
+      "title": "Which stars would you investigate?",
+      "keyIdeas": [
+        "Relate stellar temperature and luminosity to the location of the habitable zone.",
+        "Weigh flare activity and stellar lifetime when choosing targets.",
+        "Explain how a planet can orbit a pair of stars."
+      ],
+      "content": [
+        {
+          "text": "Planets have been found around binary stars. Some circle both stars together. We call them circumbinary planets. We saw one example in the diagram of Kepler-47. Volunteers in the Planet Hunters project found another called PH1. This planet goes around two stars that belong to a system of four."
+        },
+        {
+          "file": "Chapter_12_PH1.png",
+          "caption": "An artist imagines the giant planet PH1 beside the two stars it orbits. A second, more distant pair belongs to the same system.",
+          "credit": "Extrasolar Planets, p. 149 (supplied PDF)"
+        },
+        {
+          "text": "What if you preferred a single main-sequence star? Recall the temperature sequence O, B, A, F, G, K, M. The hottest stars pour out ultraviolet light and use up their supply of hydrogen quickly. Even if a planet received just the right amount of warmth, how long would those conditions last?"
+        },
+        {
+          "text": "At the cool end, a faint M dwarf has its zone of life very close in. It’s like standing near a small fire. The planet may become tidally locked. Some red dwarfs also produce powerful flares, sudden bursts of radiation that can affect a nearby planet’s atmosphere."
+        },
+        {
+          "file": "Chapter_12_Flare.jpg",
+          "caption": "An artist depicts an active red dwarf and a nearby planet. A flare can expose a close planet to a sudden burst of energetic radiation.",
+          "credit": "NASA/ESA/STScI/G. Bacon",
+          "source": "https://science.nasa.gov/photojournal/flaring-red-dwarf-star-illustration/"
+        },
+        {
+          "text": "Many astronomers are interested in steady, long-lived G and K stars. Some F stars are interesting targets too. The letter is only a starting point. We would still want to measure the particular star’s activity and study its planets."
+        }
+      ]
+    },
+    {
+      "id": "exoplanets-14",
+      "title": "Would you choose Kepler-62 f?",
+      "keyIdeas": [
+        "Use Kepler-62 f as an example of a habitable-zone discovery.",
+        "Distinguish measured radius and orbit from a proposed surface appearance.",
+        "Explain what evidence is still needed to assess a planet for a visit."
+      ],
+      "content": [
+        {
+          "text": "The book looked forward to astronomers finding small planets in the zones of life of stars like the Sun or a little cooler. In 2013, just beyond the book’s 2012 tally, astronomers announced an especially interesting example."
+        },
+        {
+          "file": "Chapter_12_Comparison.jpg",
+          "caption": "The green bands mark estimated habitable zones. Kepler-62 f orbits its cooler star closer than Earth orbits the Sun. The planets are enlarged for comparison.",
+          "credit": "NASA/Ames/JPL-Caltech",
+          "source": "https://science.nasa.gov/resource/kepler-62-and-the-solar-system/"
+        },
+        {
+          "text": "Kepler-62 f goes around a K star in the constellation Lyra. It takes about 267 Earth days to complete one orbit. Its radius is about 40 percent larger than Earth’s. How can it be closer to its star than Earth is to the Sun and still be in the habitable zone? Its star gives off less light than the Sun."
+        },
+        {
+          "file": "Chapter_12_Full_Disk_Kepler62f.jpg",
+          "caption": "An artist imagines a partly illuminated world with a cloudy surface. Its size and orbit are measured. The appearance of the surface and clouds is speculative.",
+          "credit": "NASA/Ames/JPL-Caltech",
+          "source": "https://science.nasa.gov/resource/kepler-62f-a-small-habitable-zone-world-artist-concept/"
+        },
+        {
+          "text": "An artist had to make choices to paint this world. Which details would you keep if you could show only what the observations tell us? During a transit, a little starlight may filter through a planet’s atmosphere. By looking for the fingerprints of gases at different wavelengths, astronomers can sometimes learn what that atmosphere contains."
+        },
+        {
+          "text": "For our expedition we know how big Kepler-62 f is and can estimate how much starlight reaches it. We still don’t know whether it has oceans, whether we could breathe the air, or even whether there is air to breathe. What would you want to find out before you set out?"
+        }
+      ]
+    }
+  ],
+  "appendix": [
+    "Discover (answers to Explore)",
+    "1. The zone of life, or habitable zone, is the band around a star where a rocky planet with a suitable atmosphere could have liquid water on its surface.\n2. A hot Jupiter is a giant planet like Jupiter that orbits very close to its star.\n3. Yes. The book counted nearly 900 discoveries from 1995 through 2012. The total number of confirmed exoplanets has since passed 6,000.",
+    "Questions",
+    "1. What supplies the energy of a main-sequence star like the Sun?\n   A. Hydrogen fusion\n   B. Uranium fission",
+    "2. How did Mayor and Queloz discover 51 Pegasi b?\n   A. Radial velocity measurements\n   B. A transit\n   C. An ultraviolet photograph\n   D. Measuring motion across the sky",
+    "3. True or false? John Goodricke proposed that a companion periodically eclipses Algol.",
+    "4. Which planet would a small exoplanet with a high average density most likely resemble in composition?\n   A. Earth\n   B. Jupiter",
+    "5. Two dark planets pass fully across the same part of the same star. Which makes the deeper dip?\n   A. The smaller planet\n   B. The larger planet",
+    "6. True or false? The small planets found around Barnard’s Star confirmed van de Kamp’s giant planet.",
+    "7. What can help explain why a planet in the habitable zone lacks lasting surface liquid water?\n   A. A year shorter than Earth’s\n   B. Having a moon\n   C. An atmosphere that is too thin",
+    "8. Why might explorers be interested in a steady, long-lived star?\n   A. It guarantees breathable air.\n   B. It can supply fairly steady warmth for a long time.\n   C. It must have exactly one planet.\n   D. Its planets cannot be tidally locked.",
+    "9. What could a strong stellar flare do to a nearby planet?\n   A. Expose it to a burst of radiation\n   B. Immediately double its mass\n   C. Stop its orbital motion",
+    "10. What can we infer from Kepler-62 f being in its star’s habitable zone?\n   A. It has oceans.\n   B. Its air is safe to breathe.\n   C. Surface liquid water might be possible under suitable conditions.\n   D. It has the same climate as Earth.",
+    "Explore More",
+    "Research Hipparchus of Nicaea, Claudius Ptolemy, Nicolaus Copernicus, Tycho Brahe, Galileo Galilei, Johannes Kepler, Isaac Newton, Edmond Halley, William Herschel and Edwin Hubble. Write one line describing an important achievement of each. For example, Copernicus proposed a Sun-centered planetary system.",
+    "Newton used mathematics, Herschel made patient observations and Halley compared old records. Henrietta Leavitt and Clyde Tombaugh studied photographs. Think about your own interests and skills. Which kind of astronomy would you enjoy? What would you like to discover?",
+    "Investigate the connection between sunspots and solar flares. How does a burst of radiation differ from a stream of charged particles? Find out how particles help produce auroras, how space weather affects communications and satellites, and how astronauts prepare for solar storms. Who discovered the Van Allen radiation belts, and when?",
+    "Draw a landscape in color. Imagine sunrise on a moon of Jupiter, a planet near a red giant or a flare on an M dwarf seen from a nearby world. Or imagine Earth and Mars trading places. Which details in your picture come from observations, and which did you invent?"
+  ],
+  "chapterReview": {
+    "discoverAnswers": [
+      {
+        "number": 1,
+        "text": "The zone of life, or habitable zone, is the band around a star where a rocky planet with a suitable atmosphere could have liquid water on its surface."
+      },
+      {
+        "number": 2,
+        "text": "A hot Jupiter is a giant planet like Jupiter that orbits very close to its star."
+      },
+      {
+        "number": 3,
+        "text": "Yes. The book counted nearly 900 discoveries from 1995 through 2012. The total number of confirmed exoplanets has since passed 6,000."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ch12-q1",
+        "number": 1,
+        "prompt": "What supplies the energy of a main-sequence star like the Sun?",
+        "answer": "A",
+        "explanation": "Hydrogen nuclei combine to form helium in the core.",
+        "relatedChunkId": "exoplanets-01",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Hydrogen fusion"
+          },
+          {
+            "key": "B",
+            "label": "Uranium fission"
+          }
+        ]
+      },
+      {
+        "id": "ch12-q2",
+        "number": 2,
+        "prompt": "How did Mayor and Queloz discover 51 Pegasi b?",
+        "answer": "A",
+        "explanation": "They measured repeating Doppler shifts in the star’s spectrum.",
+        "relatedChunkId": "exoplanets-03",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Radial velocity measurements"
+          },
+          {
+            "key": "B",
+            "label": "A transit"
+          },
+          {
+            "key": "C",
+            "label": "An ultraviolet photograph"
+          },
+          {
+            "key": "D",
+            "label": "Measuring motion across the sky"
+          }
+        ]
+      },
+      {
+        "id": "ch12-q3",
+        "number": 3,
+        "prompt": "John Goodricke proposed that a companion periodically eclipses Algol.",
+        "answer": "True",
+        "explanation": "The primary dip happens when the dimmer companion hides part of the brighter star.",
+        "relatedChunkId": "exoplanets-04",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch12-q4",
+        "number": 4,
+        "prompt": "Which planet would a small exoplanet with a high average density most likely resemble in composition?",
+        "answer": "A",
+        "explanation": "A small dense planet is more likely to be rocky than a gas giant.",
+        "relatedChunkId": "exoplanets-05",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Earth"
+          },
+          {
+            "key": "B",
+            "label": "Jupiter"
+          }
+        ]
+      },
+      {
+        "id": "ch12-q5",
+        "number": 5,
+        "prompt": "Two dark planets pass fully across the same part of the same star. Which makes the deeper dip?",
+        "answer": "B",
+        "explanation": "The larger disk blocks more of the star’s light.",
+        "relatedChunkId": "exoplanets-05",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "The smaller planet"
+          },
+          {
+            "key": "B",
+            "label": "The larger planet"
+          }
+        ]
+      },
+      {
+        "id": "ch12-q6",
+        "number": 6,
+        "prompt": "The small planets found around Barnard’s Star confirmed van de Kamp’s giant planet.",
+        "answer": "False",
+        "explanation": "The later planets have much lower masses and different orbits.",
+        "relatedChunkId": "exoplanets-08",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch12-q7",
+        "number": 7,
+        "prompt": "What can help explain why a planet in the habitable zone lacks lasting surface liquid water?",
+        "answer": "C",
+        "explanation": "Water can be lost rapidly when the surface pressure is too low.",
+        "relatedChunkId": "exoplanets-10",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "A year shorter than Earth’s"
+          },
+          {
+            "key": "B",
+            "label": "Having a moon"
+          },
+          {
+            "key": "C",
+            "label": "An atmosphere that is too thin"
+          }
+        ]
+      },
+      {
+        "id": "ch12-q8",
+        "number": 8,
+        "prompt": "Why might explorers be interested in a steady, long-lived star?",
+        "answer": "B",
+        "explanation": "A steady supply of energy could help a suitable planet maintain liquid water.",
+        "relatedChunkId": "exoplanets-13",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "It guarantees breathable air."
+          },
+          {
+            "key": "B",
+            "label": "It can supply fairly steady warmth for a long time."
+          },
+          {
+            "key": "C",
+            "label": "It must have exactly one planet."
+          },
+          {
+            "key": "D",
+            "label": "Its planets cannot be tidally locked."
+          }
+        ]
+      },
+      {
+        "id": "ch12-q9",
+        "number": 9,
+        "prompt": "What could a strong stellar flare do to a nearby planet?",
+        "answer": "A",
+        "explanation": "An intense outburst can affect the planet’s atmosphere.",
+        "relatedChunkId": "exoplanets-13",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Expose it to a burst of radiation"
+          },
+          {
+            "key": "B",
+            "label": "Immediately double its mass"
+          },
+          {
+            "key": "C",
+            "label": "Stop its orbital motion"
+          }
+        ]
+      },
+      {
+        "id": "ch12-q10",
+        "number": 10,
+        "prompt": "What can we infer from Kepler-62 f being in its star’s habitable zone?",
+        "answer": "C",
+        "explanation": "The amount of starlight is promising, but we still need evidence about the atmosphere and surface.",
+        "relatedChunkId": "exoplanets-14",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "It has oceans."
+          },
+          {
+            "key": "B",
+            "label": "Its air is safe to breathe."
+          },
+          {
+            "key": "C",
+            "label": "Surface liquid water might be possible under suitable conditions."
+          },
+          {
+            "key": "D",
+            "label": "It has the same climate as Earth."
+          }
+        ]
+      }
+    ],
+    "exploreMore": [
+      {
+        "index": 0,
+        "text": "Research Hipparchus of Nicaea, Claudius Ptolemy, Nicolaus Copernicus, Tycho Brahe, Galileo Galilei, Johannes Kepler, Isaac Newton, Edmond Halley, William Herschel and Edwin Hubble. Write one line describing an important achievement of each. For example, Copernicus proposed a Sun-centered planetary system."
+      },
+      {
+        "index": 1,
+        "text": "Newton used mathematics, Herschel made patient observations and Halley compared old records. Henrietta Leavitt and Clyde Tombaugh studied photographs. Think about your own interests and skills. Which kind of astronomy would you enjoy? What would you like to discover?"
+      },
+      {
+        "index": 2,
+        "text": "Investigate the connection between sunspots and solar flares. How does a burst of radiation differ from a stream of charged particles? Find out how particles help produce auroras, how space weather affects communications and satellites, and how astronauts prepare for solar storms. Who discovered the Van Allen radiation belts, and when?"
+      },
+      {
+        "index": 3,
+        "text": "Draw a landscape in color. Imagine sunrise on a moon of Jupiter, a planet near a red giant or a flare on an M dwarf seen from a nearby world. Or imagine Earth and Mars trading places. Which details in your picture come from observations, and which did you invent?"
+      }
+    ]
+  },
+  "reviewPolicy": {
+    "method": "socratic",
+    "scope": "Use only completed chunks from this sitting. Use their key ideas as goals and their content as context. Exclude the appendix and preview questions.",
+    "modes": [
+      "recall",
+      "understanding",
+      "application",
+      "explanation"
+    ],
+    "guidance": "Invite the learner to explain in their own words. Ask one short follow-up at a time, choosing it from what the learner has already said. Accept evidence across multiple ideas in one response. Probe gaps with hints or a new example. Do not require exact wording, visual identification, or a separate question for every idea.",
+    "assessment": "For each idea, use evidence from the learner alone. Distinguish demonstrated, partial, misconception and not yet evidenced. A missing answer is not evidence of a misconception. Record a brief reason for each judgment."
+  }
+}

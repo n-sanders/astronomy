@@ -1,5 +1,8 @@
 {
   "title": "Chapter 7 - Plutoids and Denizens of Space",
+  "coverImage": "Chapter_7_Full_Disk_Pluto.jpg",
+  "openerImage": "Chapter_7_Nucleus.jpg",
+  "openerFit": "cover",
   "source": "Chapter_7_Plutoids_Reading_Edition.txt",
   "sourceSHA256": "d4f2fad05ba5e9cc556ca11ce5d5652fbefd85516949a64364bdec7ac2f0d57d",
   "chunks": [
@@ -12,11 +15,6 @@
         "Use orbital size to distinguish plutoids from other dwarf planets."
       ],
       "content": [
-        {
-          "file": "Chapter_7_Telescope.png",
-          "caption": "The narrow eyepiece and large front lens lie along the same straight tube.",
-          "credit": "AI illustration reused from Chapter 1"
-        },
         {
           "text": "Explore"
         },

@@ -1,5 +1,8 @@
 {
   "title": "Chapter 6 - Jovian Planets",
+  "coverImage": "Chapter_6_Full_Disk_Uranus.png",
+  "openerImage": "Chapter_6_Webb_Neptune.png",
+  "openerFit": "contain",
   "source": "Chapter_6_Ice_Giants_Reading_Edition.txt",
   "sourceSHA256": "55a88e29178e5fb99725fde7a17a3e0d591f69d6a1b78db697471fd89c2efcb5",
   "chunks": [
@@ -12,11 +15,6 @@
         "Explain why an ancient list of wandering lights differs from a modern planet list."
       ],
       "content": [
-        {
-          "file": "Chapter_6_Telescope.png",
-          "caption": "The narrow eyepiece and large front lens lie along the same straight tube.",
-          "credit": "AI illustration reused from Chapter 1"
-        },
         {
           "text": "Explore"
         },

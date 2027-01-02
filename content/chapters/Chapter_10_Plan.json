@@ -1,5 +1,7 @@
 {
   "title": "Chapter 10 - Deep Sky Wonders",
+  "coverImage": "Chapter_10_Full_Disk_Orion.jpg",
+  "openerFit": "cover",
   "source": "Chapter_10_Deep_Sky_Reading_Edition.txt",
   "sourceSHA256": "c5c24fedfc610315224a82bb105f61a1c6219a13dceed0b93480691084da75e3",
   "chunks": [
@@ -12,11 +14,6 @@
         "Relate circumpolar visibility to latitude and Earth’s rotation."
       ],
       "content": [
-        {
-          "file": "Chapter_10_Telescope.png",
-          "caption": "The narrow eyepiece and large front lens lie along the same straight tube.",
-          "credit": "AI illustration reused from Chapter 1"
-        },
         {
           "text": "Explore"
         },

@@ -1,0 +1,299 @@
+{
+  "chapter": 11,
+  "title": "Chapter 11 - Stars",
+  "placement": "Slots follow the order of image descriptions in the reading edition.",
+  "images": [
+    {
+      "slot": 1,
+      "file": "images/Chapter_11_Telescope.png",
+      "title": "The spyglass",
+      "description": "A small eyepiece and a larger lens share a straight tube. The front lens gathers starlight.",
+      "width": 1536,
+      "height": 1024,
+      "sources": [
+        {
+          "credit": "AI illustration reused from Chapter 1"
+        }
+      ],
+      "chunkId": "stars-01"
+    },
+    {
+      "slot": 2,
+      "file": "images/Chapter_11_Hydrogen.png",
+      "title": "Matching wavelengths",
+      "description": "A continuous rainbow has no gaps. Four bright hydrogen lines on black line up with four dark absorption lines in the bottom rainbow.",
+      "width": 1600,
+      "height": 840,
+      "sources": [
+        {
+          "credit": "Original teaching diagram"
+        }
+      ],
+      "chunkId": "stars-01"
+    },
+    {
+      "slot": 3,
+      "file": "images/Chapter_11_Sun.jpg",
+      "title": "Our nearest star",
+      "description": "Bright loops rise above the curved edge of the Sun. The gold in this solar image represents light outside our visible range.",
+      "width": 1024,
+      "height": 320,
+      "sources": [
+        {
+          "credit": "NASA Science, Types of Stars",
+          "url": "https://science.nasa.gov/universe/stars/types/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/astro/universe/2023/09/star-banner.webp?w=1024&h=320&fit=clip"
+        }
+      ],
+      "chunkId": "stars-02"
+    },
+    {
+      "slot": 4,
+      "file": "images/Chapter_11_Atmospheres.jpg",
+      "title": "Temperature changes the lines",
+      "description": "In this NASA diagram a hot blue star and a cool orange star produce quite different patterns of dark lines. The labels explain how temperature affects atoms and molecules.",
+      "width": 1024,
+      "height": 548,
+      "sources": [
+        {
+          "credit": "NASA, ESA, CSA, Leah Hustak (STScI)",
+          "url": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-beyond-temperature-and-composition/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/outreach/migrated/2021/STScI-01F9M91VFH42ST15FYYKX1QE10.png?w=1024&h=548&fit=clip"
+        }
+      ],
+      "chunkId": "stars-03"
+    },
+    {
+      "slot": 5,
+      "file": "images/Chapter_11_Classes.png",
+      "title": "The stellar temperature scale",
+      "description": "O, B, A, F, G, K and M run from the hottest blue stars to the coolest red stars in this sequence. The Sun is in class G.",
+      "width": 1600,
+      "height": 980,
+      "sources": [
+        {
+          "credit": "Original teaching diagram"
+        }
+      ],
+      "chunkId": "stars-04"
+    },
+    {
+      "slot": 6,
+      "file": "images/Chapter_11_Luminosity.png",
+      "title": "Temperature and light output",
+      "description": "The main sequence slopes from hot, luminous stars at upper left to cool, faint ones at lower right. White dwarfs sit below it on the hot side and red giants above it on the cool side.",
+      "width": 1600,
+      "height": 960,
+      "sources": [
+        {
+          "credit": "Original teaching diagram"
+        }
+      ],
+      "chunkId": "stars-05"
+    },
+    {
+      "slot": 7,
+      "file": "images/Chapter_11_Waves.png",
+      "title": "Adding waves",
+      "description": "In each column the white trace adds the two waves above it. Matching crests double the height. Equal waves exactly out of step cancel.",
+      "width": 1600,
+      "height": 840,
+      "sources": [
+        {
+          "credit": "Original teaching diagram"
+        }
+      ],
+      "chunkId": "stars-06"
+    },
+    {
+      "slot": 8,
+      "file": "images/Chapter_11_Beam.png",
+      "title": "Michelson and Pease’s interferometer",
+      "description": "A long beam spans the top of the telescope model. The spacing of the outer mirrors could be adjusted to compare light collected at different positions.",
+      "width": 700,
+      "height": 395,
+      "sources": [
+        {
+          "credit": "Stars, p. 133 (supplied PDF)"
+        }
+      ],
+      "chunkId": "stars-07"
+    },
+    {
+      "slot": 9,
+      "file": "images/Chapter_11_Sirius.png",
+      "title": "Sirius in a telescope",
+      "description": "The glare around Sirius A nearly hides Sirius B. Look for a separate faint point below and to the left of the bright center.",
+      "width": 545,
+      "height": 594,
+      "sources": [
+        {
+          "credit": "Stars, p. 134 (supplied PDF)"
+        }
+      ],
+      "chunkId": "stars-08"
+    },
+    {
+      "slot": 10,
+      "file": "images/Chapter_11_Refractor.png",
+      "title": "A giant refractor",
+      "description": "An observer sits beneath the long tube of the Naval Observatory’s 26-inch refractor. Clark used a different, smaller telescope to discover Sirius B.",
+      "width": 851,
+      "height": 658,
+      "sources": [
+        {
+          "credit": "Stars, p. 135 (supplied PDF)"
+        }
+      ],
+      "chunkId": "stars-08"
+    },
+    {
+      "slot": 11,
+      "file": "images/Chapter_11_Pair.jpg",
+      "title": "The Sirius system",
+      "description": "An artist places brilliant Sirius A at the left and tiny Sirius B at the right. The companion shines by its own light.",
+      "width": 1024,
+      "height": 768,
+      "sources": [
+        {
+          "credit": "NASA, ESA and G. Bacon (STScI)",
+          "url": "https://science.nasa.gov/asset/hubble/an-artists-impression-of-sirius-a-and-sirius-b/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2005/12/STScI-01EVT7Z416PH8S7BGJQZH87ARV.tif?w=1024&h=768&fit=clip"
+        }
+      ],
+      "chunkId": "stars-09"
+    },
+    {
+      "slot": 12,
+      "file": "images/Chapter_11_Variables.png",
+      "title": "Two kinds of change",
+      "description": "Above, a dimmer star crosses a brighter one and hides part of it. Below, one star expands and contracts. Its temperature also changes during a pulse.",
+      "width": 1600,
+      "height": 840,
+      "sources": [
+        {
+          "credit": "Original teaching diagram"
+        }
+      ],
+      "chunkId": "stars-10"
+    },
+    {
+      "slot": 13,
+      "file": "images/Chapter_11_Cetus.png",
+      "title": "Finding Mira",
+      "description": "The lines of Cetus connect the stars in the sea monster. Mira lies along the chain between its head and body.",
+      "width": 838,
+      "height": 645,
+      "sources": [
+        {
+          "credit": "Stars, p. 136 (supplied PDF)"
+        }
+      ],
+      "chunkId": "stars-11"
+    },
+    {
+      "slot": 14,
+      "file": "images/Chapter_11_Mira.jpg",
+      "title": "Mira’s wake",
+      "description": "The upper ultraviolet view reveals a long blue trail stretching left from Mira. In the visible view below, the same patch of sky gives little hint of that trail.",
+      "width": 1004,
+      "height": 1024,
+      "sources": [
+        {
+          "credit": "NASA/JPL-Caltech/POSS-II/DSS",
+          "url": "https://science.nasa.gov/photojournal/miras-tail-there-all-along/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia09/pia09961/PIA09961.jpg?w=1004&h=1024&fit=clip"
+        }
+      ],
+      "chunkId": "stars-11"
+    },
+    {
+      "slot": 15,
+      "file": "images/Chapter_11_Cepheus.png",
+      "title": "Finding Delta Cephei",
+      "description": "The chart marks the variable near one corner of the house-shaped constellation Cepheus.",
+      "width": 784,
+      "height": 861,
+      "sources": [
+        {
+          "credit": "Stars, p. 137 (supplied PDF)"
+        }
+      ],
+      "chunkId": "stars-13"
+    },
+    {
+      "slot": 16,
+      "file": "images/Chapter_11_Period.png",
+      "title": "The pulse of Delta Cephei",
+      "description": "Brightness peaks at days 0, 5.37 and 10.74. The star fades gradually and brightens more quickly. Smaller magnitudes appear higher on the graph.",
+      "width": 1600,
+      "height": 840,
+      "sources": [
+        {
+          "credit": "Original teaching diagram"
+        }
+      ],
+      "chunkId": "stars-13"
+    },
+    {
+      "slot": 17,
+      "file": "images/Chapter_11_Clouds.png",
+      "title": "The Magellanic Clouds",
+      "description": "The Large and Small Magellanic Clouds appear as two patches of light. Leavitt compared variable stars within the smaller galaxy.",
+      "width": 1112,
+      "height": 763,
+      "sources": [
+        {
+          "credit": "Supplied Chapter 9 illustration"
+        }
+      ],
+      "chunkId": "stars-14"
+    },
+    {
+      "slot": 18,
+      "file": "images/Chapter_11_Motion.png",
+      "title": "The Doppler effect",
+      "description": "Four dark lines shift toward shorter wavelengths for a star approaching us and toward longer wavelengths for one moving away. The shifts are exaggerated.",
+      "width": 1600,
+      "height": 840,
+      "sources": [
+        {
+          "credit": "Original teaching diagram"
+        }
+      ],
+      "chunkId": "stars-15"
+    },
+    {
+      "slot": 19,
+      "file": "images/Chapter_11_Distance.jpg",
+      "title": "The distance ladder",
+      "description": "The first panel shows parallax. The second links Cepheids to supernovae in other galaxies. The last extends the measurement to galaxies much farther away.",
+      "width": 1024,
+      "height": 870,
+      "sources": [
+        {
+          "credit": "NASA, ESA, A. Feild and A. Riess (STScI/JHU)",
+          "url": "https://science.nasa.gov/missions/hubble/improved-hubble-yardstick-gives-fresh-evidence-for-new-physics-in-the-universe/",
+          "asset": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2018/02/STScI-01EVT0XXS9RX8ZG6H874Y2Z4ZY.tif?w=1024&h=870&fit=clip"
+        }
+      ],
+      "chunkId": "stars-16"
+    },
+    {
+      "slot": 20,
+      "file": "images/Chapter_11_Full_Disk_NGC604.jpg",
+      "title": "A nursery in Triangulum",
+      "description": "In this Hubble view of NGC 604, clusters of bright stars illuminate a vast cloud of glowing gas in the Triangulum Galaxy.",
+      "width": 1179,
+      "height": 1346,
+      "sources": [
+        {
+          "credit": "NASA and Hubble Heritage Team (AURA/STScI), D. Garnett, J. Hester and J. Westphal",
+          "url": "https://science.nasa.gov/image-detail/9697_full_jpg/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2023/04/9697_full_jpg-jpg.webp"
+        }
+      ],
+      "chunkId": "stars-16"
+    }
+  ]
+}

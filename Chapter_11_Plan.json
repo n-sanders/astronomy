@@ -1,0 +1,796 @@
+{
+  "title": "Chapter 11 - Stars",
+  "source": "Chapter_11_Stars_Reading_Edition.txt",
+  "sourceSHA256": "b8de3ffea6ac8a00e4f61a424b9ae0f42107b660008c7a22cea2490563dc5a5a",
+  "chunks": [
+    {
+      "id": "stars-01",
+      "title": "Messages in starlight",
+      "keyIdeas": [
+        "Distinguish gathering light from spreading it into a spectrum.",
+        "Explain how bright and dark lines form.",
+        "Use a pattern of wavelengths to recognize an element."
+      ],
+      "content": [
+        {
+          "file": "Chapter_11_Telescope.png",
+          "caption": "A small eyepiece and a larger lens share a straight tube. The front lens gathers starlight.",
+          "credit": "AI illustration reused from Chapter 1"
+        },
+        {
+          "text": "Explore"
+        },
+        {
+          "text": "1. What are main sequence stars?\n2. Why did astronomers think the companion of Sirius was a dark star?\n3. Why are Cepheid variables called optical yardsticks?"
+        },
+        {
+          "text": "The spectroscope is one of the most powerful tools astronomers have. This instrument can analyze the light of a star and give information about the star’s chemical composition, temperature, relative motion with respect to the Earth, and how fast the star is rotating. The telescope gathers the light. A spectrograph records the spectrum, once on photographic plates and now usually with an electronic detector."
+        },
+        {
+          "text": "A spectroscope spreads the light of a star into the spectrum — the colors of the rainbow: red, orange, yellow, green, blue, and violet. If the colors blend smoothly from one to the next without gaps, we have a continuous spectrum. Bright and dark lines cross a star’s spectrum. A hot, thin gas can give off light at particular wavelengths. These appear as bright emission lines against a dark background. When light from a hotter, denser source passes through cooler gas, the gas absorbs some of the light at those same wavelengths. We see dark absorption lines."
+        },
+        {
+          "file": "Chapter_11_Hydrogen.png",
+          "caption": "A continuous rainbow has no gaps. Four bright hydrogen lines on black line up with four dark absorption lines in the bottom rainbow.",
+          "credit": "Original teaching diagram"
+        },
+        {
+          "text": "Each chemical element — hydrogen, helium, calcium, oxygen, etc. — has a different pattern of lines. Suppose you find four lines in a star’s spectrum that match the spacing of the four hydrogen lines in the picture. You have evidence for hydrogen in the star, even though no one has ever brought a sample of that star back to Earth."
+        }
+      ]
+    },
+    {
+      "id": "stars-02",
+      "title": "An element discovered on the Sun",
+      "keyIdeas": [
+        "Connect an unfamiliar spectral line to the search for a new element.",
+        "Explain why laboratory comparisons matter.",
+        "Describe how helium was recognized on Earth."
+      ],
+      "content": [
+        {
+          "text": "Astronomers collected light from the Sun and compared its spectrum with the spectra of elements studied in laboratories. One bright yellow line near the familiar yellow lines of sodium presented a puzzle. It was in the wrong place for sodium."
+        },
+        {
+          "file": "Chapter_11_Sun.jpg",
+          "caption": "Bright loops rise above the curved edge of the Sun. The gold in this solar image represents light outside our visible range.",
+          "credit": "NASA Science, Types of Stars",
+          "source": "https://science.nasa.gov/universe/stars/types/"
+        },
+        {
+          "text": "In 1868 the French astronomer Pierre Jules Janssen observed the spectrum of glowing gas at the edge of the Sun during a total eclipse in India. The English astronomer Joseph Norman Lockyer independently studied this gas. The strange yellow line pointed to an element then unknown on Earth. The name helium comes from Helios, the Greek word for the Sun."
+        },
+        {
+          "text": "How could anyone check the identification? In 1895 William Ramsay obtained a gas from a mineral here on Earth. Its spectrum showed the very yellow line that had puzzled the astronomers. Helium had been recognized in sunlight before it was isolated on Earth."
+        }
+      ]
+    },
+    {
+      "id": "stars-03",
+      "title": "The disappearing hydrogen lines",
+      "keyIdeas": [
+        "Distinguish the strength of a line from the abundance of an element.",
+        "Explain why both hot and cool stars can have weak visible hydrogen lines.",
+        "Relate the strongest visible hydrogen absorption to class A."
+      ],
+      "content": [
+        {
+          "text": "Hydrogen is the most common element in stars. Yet some stars have strong, dark hydrogen lines and others have hardly any visible at all. When astronomers sorted stellar spectra, the stars with the strongest visible hydrogen absorption went into class A. Did these stars simply contain the most hydrogen?"
+        },
+        {
+          "text": "An atom of hydrogen has one electron. To absorb one of the colors shown in our hydrogen picture, the electron must already be one step above its lowest energy level. In a cool star’s atmosphere most hydrogen atoms have their electrons on the lowest step. In a very hot atmosphere many hydrogen atoms have lost their electrons altogether. Either way, few are ready to absorb those particular colors."
+        },
+        {
+          "file": "Chapter_11_Atmospheres.jpg",
+          "caption": "In this NASA diagram a hot blue star and a cool orange star produce quite different patterns of dark lines. The labels explain how temperature affects atoms and molecules.",
+          "credit": "NASA, ESA, CSA, Leah Hustak (STScI)",
+          "source": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-beyond-temperature-and-composition/"
+        },
+        {
+          "text": "In A stars the temperature is just right for especially strong visible hydrogen lines. In cooler stars the lines of metals such as calcium and iron stand out. In the coolest atmospheres even molecules such as titanium oxide can survive and leave broad dark bands."
+        }
+      ]
+    },
+    {
+      "id": "stars-04",
+      "title": "Putting the stars in temperature order",
+      "keyIdeas": [
+        "Order the seven major spectral classes from hot to cool.",
+        "Place the Sun on the temperature scale.",
+        "Use color to compare stellar surface temperatures."
+      ],
+      "content": [
+        {
+          "text": "Astronomers recognized color as an indication of surface temperature. Blue stars have hotter surfaces than white stars, and orange and red stars have cooler surfaces. Once astronomers understood how temperature affected the lines, they rearranged the old letter classes. That is how we came to have the curious order O, B, A, F, G, K, M."
+        },
+        {
+          "file": "Chapter_11_Classes.png",
+          "caption": "O, B, A, F, G, K and M run from the hottest blue stars to the coolest red stars in this sequence. The Sun is in class G.",
+          "credit": "Original teaching diagram"
+        },
+        {
+          "text": "The chart uses kelvin, a temperature scale that starts at absolute zero. O stars are the hottest in this sequence. Spica in Virgo is a blue B star. Rigel, the bright blue star in Orion, also has a B spectral classification. Vega and Sirius A are white A stars. Procyon A is an F star."
+        },
+        {
+          "text": "Our Sun is a G star. Its visible surface is about 5,770 kelvin, or 5,500 degrees Celsius. That is about 10,000 degrees Fahrenheit. Although often called a yellow dwarf, the Sun gives off light that looks white from space. Pollux, one of the main stars in Gemini the Twins, is a cooler K-type star. Stars of class M are cooler and vary in color from orange to dull red. Betelgeuse in Orion and Antares in Scorpius are examples of red M stars."
+        }
+      ]
+    },
+    {
+      "id": "stars-05",
+      "title": "Giants, dwarfs and the main sequence",
+      "keyIdeas": [
+        "Define the main sequence by hydrogen fusion in the core.",
+        "Explain how a cool star can be luminous.",
+        "Recognize the bias in a survey of naked-eye stars."
+      ],
+      "content": [
+        {
+          "text": "Imagine moving all the stars to the same distance from Earth. The ones that looked brightest would then be the ones giving off the most light. The total energy a star radiates each second is its luminosity."
+        },
+        {
+          "text": "Both Antares and Betelgeuse are very luminous despite having a low surface temperature. Each square mile of a cool star’s surface gives off less energy than a square mile of a hot star’s surface. But these two red supergiants have an enormous number of square miles of surface!"
+        },
+        {
+          "file": "Chapter_11_Luminosity.png",
+          "caption": "The main sequence slopes from hot, luminous stars at upper left to cool, faint ones at lower right. White dwarfs sit below it on the hot side and red giants above it on the cool side.",
+          "credit": "Original teaching diagram"
+        },
+        {
+          "text": "On a graph of luminosity and surface temperature, most stars lie along a sloping band called the main sequence. They are fusing hydrogen into helium in their cores. The Sun belongs to this group. Red giants and white dwarfs have passed beyond this stage."
+        },
+        {
+          "text": "A casual survey of the night sky might show that the hotter stars are more common. But that is not the case. Cool, dim stars are harder to see. Make a list of all the stars in a small neighborhood around the Sun, including those you need a telescope to see. Small, faint red dwarfs of class M turn out to be the most common stars of all."
+        }
+      ]
+    },
+    {
+      "id": "stars-06",
+      "title": "When waves meet",
+      "keyIdeas": [
+        "Describe the effect of overlapping crests and troughs.",
+        "Explain how light can travel through empty space.",
+        "Connect interference with bright and dark fringes."
+      ],
+      "content": [
+        {
+          "text": "Even in a large telescope most stars look like points of light. How could anyone measure the width of a point? But Albert Michelson, American inventor and scientist, found a way to use light to reveal information about the size of a star. He graduated from the Naval Academy in 1873. He taught science there, but his passion was learning more about light."
+        },
+        {
+          "text": "When a pebble is tossed into a pond, the splash creates waves that radiate outward. The high part of a wave is a crest and the low part is a trough. If a second pebble is tossed into the water, it too causes waves. When the waves from the two pebbles meet, they will affect, or interfere, with one another. If they meet crest to crest, then they produce a higher crest. Where a crest meets an equally deep trough, the surface can be level for an instant. The waves go on traveling."
+        },
+        {
+          "file": "Chapter_11_Waves.png",
+          "caption": "In each column the white trace adds the two waves above it. Matching crests double the height. Equal waves exactly out of step cancel.",
+          "credit": "Original teaching diagram"
+        },
+        {
+          "text": "Sound travels in air, and waves on a pond travel in water. But light waves need no medium to carry them. They can travel in a vacuum. Light waves can interfere with one another as water waves do. About two thousand wavelengths of green light fit into one millimeter. Even on so tiny a scale we can see the result of interference when two beams from the same source overlap. Where light waves meet crest to crest, a bright fringe is seen. Where equal light waves meet crest to trough, a dark fringe appears. A row of alternating light and dark bands is called an interference pattern."
+        }
+      ]
+    },
+    {
+      "id": "stars-07",
+      "title": "Measuring Betelgeuse",
+      "keyIdeas": [
+        "Describe how separated mirrors collect starlight.",
+        "Connect fading fringe contrast with angular diameter.",
+        "Explain why physical diameter requires distance."
+      ],
+      "content": [
+        {
+          "text": "Albert Michelson became an expert at making equipment to reveal the interference of light waves. In 1920 Michelson and Francis Pease used a stellar interferometer on the 100-inch Hooker telescope at Mount Wilson in California. A beam 20 feet long carried a set of mirrors. The mirrors directed light to another pair of mirrors that reflected light down the tube to the eyepiece. The mirrors made a light path like a periscope set on its side."
+        },
+        {
+          "file": "Chapter_11_Beam.png",
+          "caption": "A long beam spans the top of the telescope model. The spacing of the outer mirrors could be adjusted to compare light collected at different positions.",
+          "credit": "Stars, p. 133 (supplied PDF)"
+        },
+        {
+          "text": "Both outer mirrors collected light from the whole star. Light from one edge of the star made a fringe pattern slightly displaced from the pattern made by the other edge. As the observers moved the mirrors farther apart, bright bands from some parts of the star began to fill in dark bands from others. It was very delicate work."
+        },
+        {
+          "text": "Pease measured the separation at which the fringes faded from view. From that separation and the wavelength of the light, the astronomers worked out the angle covered by Betelgeuse in the sky. It proved to have an apparent diameter of 0.045 seconds of arc. One second of arc is only 1/3,600 of a degree. To turn the angle into a width in miles they also needed the distance. Betelgeuse was far bigger than the Sun. Modern interferometers can combine light from separate telescopes."
+        }
+      ]
+    },
+    {
+      "id": "stars-08",
+      "title": "The unseen companion of Sirius",
+      "keyIdeas": [
+        "Infer an unseen companion from a repeating wobble.",
+        "Describe the motion of a pair around its common center of mass.",
+        "Explain how glare can hide a star."
+      ],
+      "content": [
+        {
+          "text": "Sirius, the Dog Star in Canis Major, is the brightest star in our night sky. After measuring the parallax of 61 Cygni, Friedrich Bessel continued to precisely measure the positions of other stars, including Sirius. Bessel noticed that Sirius did not follow a straight-line path. Even after allowing for Earth’s yearly motion, he found that Sirius swung first to one side and then to the other."
+        },
+        {
+          "text": "In 1844 Bessel offered an explanation. Friedrich Bessel concluded that it had a massive, but unseen, companion star. The companion pulled it off course. The two stars were going around their common center of gravity. However, none of the telescopes in use in the 1840s would show the star traveling through space with Sirius. People spoke of a dark companion. All they really knew was that something with considerable mass was there and they could not see it."
+        },
+        {
+          "file": "Chapter_11_Sirius.png",
+          "caption": "The glare around Sirius A nearly hides Sirius B. Look for a separate faint point below and to the left of the bright center.",
+          "credit": "Stars, p. 134 (supplied PDF)"
+        },
+        {
+          "text": "In 1862 the American telescope maker Alvan Graham Clark tested a new 18½-inch lens. When he turned the lens on Sirius, he saw what looked like a defect in his lens. Next to Sirius was a sparkle of light. The sparkle proved to be the missing star. It had been lost in the glare of its neighbor. We call the bright star Sirius A and its faint companion Sirius B. The pair take about 50 years to complete one orbit."
+        },
+        {
+          "file": "Chapter_11_Refractor.png",
+          "caption": "An observer sits beneath the long tube of the Naval Observatory’s 26-inch refractor. Clark used a different, smaller telescope to discover Sirius B.",
+          "credit": "Stars, p. 135 (supplied PDF)"
+        }
+      ]
+    },
+    {
+      "id": "stars-09",
+      "title": "How heavy is a white dwarf?",
+      "keyIdeas": [
+        "Use a shared distance to compare the luminosities of two stars.",
+        "Reconcile high temperature and faintness with a small surface.",
+        "Infer high density from a large mass in a small volume."
+      ],
+      "content": [
+        {
+          "text": "The discovery of Sirius B gave astronomers a new puzzle. Both stars are about 8.6 light-years away. Since one is just about as far from us as the other, distance cannot account for the tremendous difference in their apparent brightness."
+        },
+        {
+          "file": "Chapter_11_Pair.jpg",
+          "caption": "An artist places brilliant Sirius A at the left and tiny Sirius B at the right. The companion shines by its own light.",
+          "credit": "NASA, ESA and G. Bacon (STScI)",
+          "source": "https://science.nasa.gov/asset/hubble/an-artists-impression-of-sirius-a-and-sirius-b/"
+        },
+        {
+          "text": "The spectrum of Sirius B shows a surface temperature of about 25,000 kelvin, more than four times the Sun’s temperature on the kelvin scale. Every square mile of its surface pours out energy. Yet the whole star gives off much less light than the Sun. How little surface must it have?"
+        },
+        {
+          "text": "The orbit of the pair tells us that Sirius B has about as much mass as the Sun. Sirius B had to be a tiny, hot star, but with all of its mass packed into a small space. It had to be only about the size of Earth. Its average density is roughly a million times the Sun’s. Such a stellar remnant is called a white dwarf. Gravity has packed the matter so tightly that the way electrons share the available space helps keep the star from collapsing farther. Procyon, the brightest star in Canis Minor (Little Dog), also has a White Dwarf companion."
+        }
+      ]
+    },
+    {
+      "id": "stars-10",
+      "title": "Stars that change brightness",
+      "keyIdeas": [
+        "Distinguish eclipses from changes in a star’s own light output.",
+        "Describe what changes during a pulsation.",
+        "Recognize why a small variation can escape the eye."
+      ],
+      "content": [
+        {
+          "text": "Stars can change in brightness. Polaris is a variable star. You might watch the North Star night after night without ever noticing a difference. Its brightness changes only slightly in a cycle lasting about four days. However, other stars can vary in brightness by several magnitudes."
+        },
+        {
+          "text": "Imagine a pair of stars revolving about one another. If we see their orbit nearly edge-on, one may pass in front of the other. For a while we receive less light from the pair, even if each star shines as steadily as before. Stars of this type are called eclipsing binaries."
+        },
+        {
+          "file": "Chapter_11_Variables.png",
+          "caption": "Above, a dimmer star crosses a brighter one and hides part of it. Below, one star expands and contracts. Its temperature also changes during a pulse.",
+          "credit": "Original teaching diagram"
+        },
+        {
+          "text": "A star that actually grows dimmer and brighter is called an intrinsic variable. Polaris is one example. It pulsates. As its outer layers expand and contract, both its surface area and its temperature change. A larger surface can give off more light, but a cooler surface gives off less light per square mile. To find when the star is brightest, we have to take both effects into account."
+        }
+      ]
+    },
+    {
+      "id": "stars-11",
+      "title": "Mira the wonderful",
+      "keyIdeas": [
+        "Explain why Mira seems to disappear.",
+        "Interpret the reversed magnitude scale.",
+        "Use the interval between successive maxima to estimate a period."
+      ],
+      "content": [
+        {
+          "text": "One of the best-known variable stars is in Cetus the Whale, south of Pisces the Fish. In the old Greek story Cetus was a sea monster. In 1596, before the telescope came into use in astronomy, David Fabricius noticed a star there that faded from sight. Years later he saw it again."
+        },
+        {
+          "file": "Chapter_11_Cetus.png",
+          "caption": "The lines of Cetus connect the stars in the sea monster. Mira lies along the chain between its head and body.",
+          "credit": "Stars, p. 136 (supplied PDF)"
+        },
+        {
+          "text": "The variable star in Cetus was later named Mira, which means wonderful. It can brighten to magnitude two or even brighter and then fade to magnitude eight or ten. Remember that the smaller the magnitude, the brighter the star. A change of five magnitudes means a factor of 100 in brightness. A change of seven and a half magnitudes means a factor of 1,000."
+        },
+        {
+          "text": "The complete cycle from maximum brightness back to maximum brightness takes about 11 months. Because its period is long for a variable star, Mira is known as a long-period variable. Its average period is about 332 days. The dates and brightnesses of its peaks vary from cycle to cycle. This cool M star is an enormous red giant. As it travels through space it sheds material that leaves a long trail behind it."
+        },
+        {
+          "file": "Chapter_11_Mira.jpg",
+          "caption": "The upper ultraviolet view reveals a long blue trail stretching left from Mira. In the visible view below, the same patch of sky gives little hint of that trail.",
+          "credit": "NASA/JPL-Caltech/POSS-II/DSS",
+          "source": "https://science.nasa.gov/photojournal/miras-tail-there-all-along/"
+        }
+      ]
+    },
+    {
+      "id": "stars-12",
+      "title": "Keeping a record of a variable star",
+      "keyIdeas": [
+        "Estimate brightness using comparison stars.",
+        "Describe what the points on a light curve represent.",
+        "Explain how combining observations fills gaps."
+      ],
+      "content": [
+        {
+          "text": "Suppose a star is brighter than a nearby star of magnitude 4.0 but fainter than another of magnitude 3.0. You already know its magnitude lies between 3 and 4. If it looks about halfway between them, you might record an estimate of 3.5 along with the date and time."
+        },
+        {
+          "text": "Amateur and professional astronomers in the American Association of Variable Star Observers keep just such records. They use nearby stars of known magnitude to compare with the variable. A cloudy week might leave a gap in one person’s record. An observer hundreds of miles away may have had clear skies that same week."
+        },
+        {
+          "text": "A light curve is a graph showing how the star changes in brightness. Along one axis is the time in hours or days. The other axis is the magnitude. For a slow variable such as Mira, the time scale might cover several years. Each observation supplies one point. Put smaller magnitudes at the top so that the graph climbs when the star brightens. Measure the time from one peak to the next and you have an estimate of the period. Measuring across several cycles can give a better average."
+        }
+      ]
+    },
+    {
+      "id": "stars-13",
+      "title": "The pulse of Delta Cephei",
+      "keyIdeas": [
+        "Connect Delta Cephei with the Cepheid class.",
+        "Read its period from successive peaks.",
+        "Compare the time spent brightening and fading."
+      ],
+      "content": [
+        {
+          "text": "One type of variable star has proven very useful to astronomers in measuring distance. These stars take their name from a star in the constellation of Cepheus the King. Cepheus is located near the north celestial pole next to Cassiopeia. In Greek mythology Cassiopeia was his wife and Andromeda was their daughter. The three constellations are neighbors in the sky."
+        },
+        {
+          "file": "Chapter_11_Cepheus.png",
+          "caption": "The chart marks the variable near one corner of the house-shaped constellation Cepheus.",
+          "credit": "Stars, p. 137 (supplied PDF)"
+        },
+        {
+          "text": "The star marked Delta is called Delta Cephei. Delta is the fourth letter of the Greek alphabet. In 1784 John Goodricke, then twenty years old, discovered that the star varied in brightness. Its visual magnitude changes from about 3.5 to 4.4 and back again. The magnitude change is large enough to be tracked with the unaided eyes, provided its brightness is compared with nearby stars."
+        },
+        {
+          "file": "Chapter_11_Period.png",
+          "caption": "Brightness peaks at days 0, 5.37 and 10.74. The star fades gradually and brightens more quickly. Smaller magnitudes appear higher on the graph.",
+          "credit": "Original teaching diagram"
+        },
+        {
+          "text": "Follow the curve from the first peak. Delta Cephei spends most of its cycle fading and then brightens rapidly. The next peak comes about 5.37 days after the first. This shark-fin shape is common among classical Cepheid variables. Their pulses repeat so regularly that astronomers can often predict the next maximum far in advance."
+        }
+      ]
+    },
+    {
+      "id": "stars-14",
+      "title": "Henrietta Leavitt’s discovery",
+      "keyIdeas": [
+        "Explain why comparing stars in one galaxy helps control for distance.",
+        "Relate longer periods to greater luminosity for classical Cepheids.",
+        "Distinguish one light curve from a comparison of many stars."
+      ],
+      "content": [
+        {
+          "text": "Were the Cepheids with longer periods more luminous? A nearby, faint star might look just as bright as a very luminous one far away. Henrietta Swan Leavitt found a way around the difficulty. She worked at the Harvard Observatory but examined photographs taken at an observatory in Peru. The photographic plates from Arequipa showed the Magellanic Clouds."
+        },
+        {
+          "file": "Chapter_11_Clouds.png",
+          "caption": "The Large and Small Magellanic Clouds appear as two patches of light. Leavitt compared variable stars within the smaller galaxy.",
+          "credit": "Supplied Chapter 9 illustration"
+        },
+        {
+          "text": "Think of the windows of a distant town seen from a hill. Some windows are a little nearer than others, but compared with the distance from your hill to the town, the difference is small. In much the same way Leavitt could treat stars in the Small Magellanic Cloud as being nearly the same distance away."
+        },
+        {
+          "text": "Leavitt noticed a pattern in 1908. In 1912 she published results for 25 variables in the Small Cloud. Among these Cepheids, those with longer periods were brighter on average. On a light curve, many points tell the story of one star. On Leavitt’s period–luminosity graph, each star contributes a period and a measure of its brightness. Together the stars reveal a rule."
+        }
+      ]
+    },
+    {
+      "id": "stars-15",
+      "title": "How fast is a star moving?",
+      "keyIdeas": [
+        "Connect a redshift or blueshift with motion along the line of sight.",
+        "Distinguish radial velocity from proper motion.",
+        "Explain why motion across the sky needs a distance to give speed."
+      ],
+      "content": [
+        {
+          "text": "Before astronomers could use Leavitt’s rule to measure distances, they needed the distance to some Cepheids. Early parallax measurements were difficult. Could the motions of stars supply another clue?"
+        },
+        {
+          "text": "Listen to a train whistle as it passes. The pitch drops as the train goes by. Light waves also show a change in frequency when the source moves toward or away from us. This is the Doppler effect. If a star is moving away from us, the lines in its spectrum are shifted toward the red end. For an approaching star the lines shift toward the blue. The greater the radial speed, the greater the shift."
+        },
+        {
+          "file": "Chapter_11_Motion.png",
+          "caption": "Four dark lines shift toward shorter wavelengths for a star approaching us and toward longer wavelengths for one moving away. The shifts are exaggerated.",
+          "credit": "Original teaching diagram"
+        },
+        {
+          "text": "Rotation can broaden a line. One edge of a spinning star may be coming toward us while the opposite edge moves away. The slightly blueshifted and redshifted lines blend together."
+        },
+        {
+          "text": "Stars move in all directions. From Earth, that motion is seen in two separate parts. The part of its motion away from or toward us is the radial speed as revealed by the spectroscope. The part of its motion across the line of sight is the transverse speed. The angle a star moves across the sky each year is its proper motion. Two stars with the same proper motion can have quite different sideways speeds. The more distant one has farther to travel to cover the same angle."
+        }
+      ]
+    },
+    {
+      "id": "stars-16",
+      "title": "An optical yardstick",
+      "keyIdeas": [
+        "Explain how parallax calibrates the period–luminosity relation.",
+        "Combine period and apparent brightness to infer distance.",
+        "Apply the inverse-square rule to two similar Cepheids."
+      ],
+      "content": [
+        {
+          "text": "Early astronomers compared radial speeds and proper motions for groups of stars to estimate typical distances. This statistical method depended on assumptions about how the group moved. Today instruments such as Gaia and the Hubble Space Telescope have measured parallaxes for Cepheids far beyond the reach of the early observers."
+        },
+        {
+          "text": "Knowing the distance and apparent brightness of a nearby Cepheid gives us its luminosity after we allow for light lost to dust. Such stars put actual numbers on Leavitt’s scale. Now find a classical Cepheid in another galaxy. Time its pulses to estimate its luminosity. Compare that with its average apparent brightness, allowing again for dust."
+        },
+        {
+          "text": "Suppose two similar Cepheids have the same period. One appears only a quarter as bright as the other. At twice the distance, the same light spreads over four times the area. So the fainter one is about twice as far away."
+        },
+        {
+          "file": "Chapter_11_Distance.jpg",
+          "caption": "The first panel shows parallax. The second links Cepheids to supernovae in other galaxies. The last extends the measurement to galaxies much farther away.",
+          "credit": "NASA, ESA, A. Feild and A. Riess (STScI/JHU)",
+          "source": "https://science.nasa.gov/missions/hubble/improved-hubble-yardstick-gives-fresh-evidence-for-new-physics-in-the-universe/"
+        },
+        {
+          "text": "Cepheids have become an optical yardstick to measure distance. They are luminous stars and can be seen from a great distance away. The Small Magellanic Cloud is about 200,000 light-years away, the Large Magellanic Cloud about 160,000, and the spiral galaxy in Triangulum about three million. Astronomers can use Cepheids even beyond our Local Group."
+        },
+        {
+          "file": "Chapter_11_Full_Disk_NGC604.jpg",
+          "caption": "In this Hubble view of NGC 604, clusters of bright stars illuminate a vast cloud of glowing gas in the Triangulum Galaxy.",
+          "credit": "NASA and Hubble Heritage Team (AURA/STScI), D. Garnett, J. Hester and J. Westphal",
+          "source": "https://science.nasa.gov/image-detail/9697_full_jpg/"
+        },
+        {
+          "text": "The glowing cloud NGC 604 in Triangulum spans roughly 1,500 light-years. Once we know how far away the galaxy is, we can turn the angle the cloud covers in the sky into its actual width, just as we did for Betelgeuse."
+        }
+      ]
+    }
+  ],
+  "appendix": [
+    "Discover (answers to Explore)",
+    "1. Stars that fuse hydrogen into helium in their cores. They form a band on a graph of luminosity against surface temperature.\n2. The motion of Sirius revealed a companion before observers could see it in the glare. They called it dark because it was unseen.\n3. The period of a classical Cepheid gives an estimate of its luminosity. Comparing this with its apparent brightness after correcting for dust gives its distance.",
+    "Questions",
+    "1. The element recognized in sunlight before it was isolated on Earth was _____.",
+    "2. Rounded to the nearest thousand, the Sun’s surface temperature in degrees Fahrenheit is _____.",
+    "3. Compared with the Sun, the surfaces of B and A stars are which of these?\n   A. Hotter\n   B. Cooler",
+    "4. The coolest class in the seven-letter sequence is _____.",
+    "5. True or false? Red giants and white dwarfs lie on the main sequence.",
+    "6. True or false? Cool, faint main-sequence stars outnumber hot, luminous ones.",
+    "7. Which instrument did Michelson and Pease use to measure the angular diameter of Betelgeuse?\n   A. An interferometer\n   B. A light curve\n   C. A clock\n   D. A spectroscope",
+    "8. What kind of star did the Mount Wilson team measure in the Betelgeuse observation?\n   A. A red supergiant\n   B. A white dwarf",
+    "9. True or false? Hans Lippershey first saw the faint companion of Sirius.",
+    "10. How does the average density of Sirius B compare with the Sun’s?\n   A. Greater\n   B. Smaller",
+    "11. Which kind of variable star is Mira?\n   A. A classical Cepheid\n   B. A long-period variable",
+    "12. Who discovered the relationship between period and brightness among Cepheids in the Small Magellanic Cloud?\n   A. Friedrich Bessel\n   B. Pierre Janssen\n   C. Henrietta Swan Leavitt\n   D. Albert Michelson",
+    "13. Toward which end of the spectrum does motion away from us shift a star’s lines?\n   A. Blue\n   B. Red",
+    "14. True or false? Cepheids are luminous enough to be observed in nearby galaxies.",
+    "Explore More",
+    "Write a two-page biography of Albert Michelson or Henrietta Swan Leavitt. Include a measurement, the instrument used and what the result allowed other astronomers to do.",
+    "Research diffraction and the early experiments that revealed it. How is a diffraction grating made? Compare the way a grating and a prism separate colors. Which features help you see two closely spaced spectral lines?",
+    "Using published temperatures, compare a kitchen oven, a pottery kiln, a welding flame and a laboratory plasma with the Sun’s visible surface. Convert them all to the same unit. Which are heated by chemical reactions?",
+    "Research O stars, carbon stars and S stars. Find out how astronomers used the older R and N labels. What does the nickname “diamond star” refer to? Explain how composition and temperature each affect classification."
+  ],
+  "chapterReview": {
+    "discoverAnswers": [
+      {
+        "number": 1,
+        "text": "Stars that fuse hydrogen into helium in their cores. They form a band on a graph of luminosity against surface temperature."
+      },
+      {
+        "number": 2,
+        "text": "The motion of Sirius revealed a companion before observers could see it in the glare. They called it dark because it was unseen."
+      },
+      {
+        "number": 3,
+        "text": "The period of a classical Cepheid gives an estimate of its luminosity. Comparing this with its apparent brightness after correcting for dust gives its distance."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ch11-q1",
+        "number": 1,
+        "prompt": "The element recognized in sunlight before it was isolated on Earth was _____.",
+        "answer": "helium",
+        "explanation": "Its distinctive yellow line later appeared in gas obtained from a mineral.",
+        "relatedChunkId": "stars-02",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "helium",
+          "helium.",
+          "He"
+        ]
+      },
+      {
+        "id": "ch11-q2",
+        "number": 2,
+        "prompt": "Rounded to the nearest thousand, the Sun’s surface temperature in degrees Fahrenheit is _____.",
+        "answer": "10000",
+        "explanation": "About 5,770 K is close to 10,000 °F.",
+        "relatedChunkId": "stars-04",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "10000",
+          "10000.",
+          "10,000",
+          "10000°F",
+          "10,000°F",
+          "10,000 °F",
+          "10000 degrees Fahrenheit"
+        ]
+      },
+      {
+        "id": "ch11-q3",
+        "number": 3,
+        "prompt": "Compared with the Sun, the surfaces of B and A stars are which of these?",
+        "answer": "A",
+        "explanation": "Both classes come before G in the hot-to-cool sequence.",
+        "relatedChunkId": "stars-04",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Hotter"
+          },
+          {
+            "key": "B",
+            "label": "Cooler"
+          }
+        ]
+      },
+      {
+        "id": "ch11-q4",
+        "number": 4,
+        "prompt": "The coolest class in the seven-letter sequence is _____.",
+        "answer": "M",
+        "explanation": "M stars occupy the red end of this sequence.",
+        "relatedChunkId": "stars-04",
+        "type": "fill_blank",
+        "acceptableAnswers": [
+          "M",
+          "M.",
+          "M-type",
+          "type M",
+          "class M"
+        ]
+      },
+      {
+        "id": "ch11-q5",
+        "number": 5,
+        "prompt": "Red giants and white dwarfs lie on the main sequence.",
+        "answer": "False",
+        "explanation": "Both have finished fusing hydrogen in their cores.",
+        "relatedChunkId": "stars-05",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch11-q6",
+        "number": 6,
+        "prompt": "Cool, faint main-sequence stars outnumber hot, luminous ones.",
+        "answer": "True",
+        "explanation": "Many nearby red dwarfs are too faint for our eyes.",
+        "relatedChunkId": "stars-05",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch11-q7",
+        "number": 7,
+        "prompt": "Which instrument did Michelson and Pease use to measure the angular diameter of Betelgeuse?",
+        "answer": "A",
+        "explanation": "The spacing at which fringes faded revealed the angle.",
+        "relatedChunkId": "stars-07",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "An interferometer"
+          },
+          {
+            "key": "B",
+            "label": "A light curve"
+          },
+          {
+            "key": "C",
+            "label": "A clock"
+          },
+          {
+            "key": "D",
+            "label": "A spectroscope"
+          }
+        ]
+      },
+      {
+        "id": "ch11-q8",
+        "number": 8,
+        "prompt": "What kind of star did the Mount Wilson team measure in the Betelgeuse observation?",
+        "answer": "A",
+        "explanation": "Its enormous diameter helped make this measurement possible.",
+        "relatedChunkId": "stars-07",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "A red supergiant"
+          },
+          {
+            "key": "B",
+            "label": "A white dwarf"
+          }
+        ]
+      },
+      {
+        "id": "ch11-q9",
+        "number": 9,
+        "prompt": "Hans Lippershey first saw the faint companion of Sirius.",
+        "answer": "False",
+        "explanation": "Alvan Graham Clark saw it in 1862.",
+        "relatedChunkId": "stars-08",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch11-q10",
+        "number": 10,
+        "prompt": "How does the average density of Sirius B compare with the Sun’s?",
+        "answer": "A",
+        "explanation": "It packs about a solar mass into an Earth-sized volume.",
+        "relatedChunkId": "stars-09",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Greater"
+          },
+          {
+            "key": "B",
+            "label": "Smaller"
+          }
+        ]
+      },
+      {
+        "id": "ch11-q11",
+        "number": 11,
+        "prompt": "Which kind of variable star is Mira?",
+        "answer": "B",
+        "explanation": "Its pulse takes about eleven months.",
+        "relatedChunkId": "stars-11",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "A classical Cepheid"
+          },
+          {
+            "key": "B",
+            "label": "A long-period variable"
+          }
+        ]
+      },
+      {
+        "id": "ch11-q12",
+        "number": 12,
+        "prompt": "Who discovered the relationship between period and brightness among Cepheids in the Small Magellanic Cloud?",
+        "answer": "C",
+        "explanation": "She compared stars at nearly equal distances.",
+        "relatedChunkId": "stars-14",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Friedrich Bessel"
+          },
+          {
+            "key": "B",
+            "label": "Pierre Janssen"
+          },
+          {
+            "key": "C",
+            "label": "Henrietta Swan Leavitt"
+          },
+          {
+            "key": "D",
+            "label": "Albert Michelson"
+          }
+        ]
+      },
+      {
+        "id": "ch11-q13",
+        "number": 13,
+        "prompt": "Toward which end of the spectrum does motion away from us shift a star’s lines?",
+        "answer": "B",
+        "explanation": "Recession lengthens the observed wavelengths.",
+        "relatedChunkId": "stars-15",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Blue"
+          },
+          {
+            "key": "B",
+            "label": "Red"
+          }
+        ]
+      },
+      {
+        "id": "ch11-q14",
+        "number": 14,
+        "prompt": "Cepheids are luminous enough to be observed in nearby galaxies.",
+        "answer": "True",
+        "explanation": "Their regular pulses make them useful distance indicators.",
+        "relatedChunkId": "stars-16",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      }
+    ],
+    "exploreMore": [
+      {
+        "index": 0,
+        "text": "Write a two-page biography of Albert Michelson or Henrietta Swan Leavitt. Include a measurement, the instrument used and what the result allowed other astronomers to do."
+      },
+      {
+        "index": 1,
+        "text": "Research diffraction and the early experiments that revealed it. How is a diffraction grating made? Compare the way a grating and a prism separate colors. Which features help you see two closely spaced spectral lines?"
+      },
+      {
+        "index": 2,
+        "text": "Using published temperatures, compare a kitchen oven, a pottery kiln, a welding flame and a laboratory plasma with the Sun’s visible surface. Convert them all to the same unit. Which are heated by chemical reactions?"
+      },
+      {
+        "index": 3,
+        "text": "Research O stars, carbon stars and S stars. Find out how astronomers used the older R and N labels. What does the nickname “diamond star” refer to? Explain how composition and temperature each affect classification."
+      }
+    ]
+  },
+  "reviewPolicy": {
+    "method": "socratic",
+    "scope": "Use only completed chunks from this sitting. Use their key ideas as goals and their content as context. Exclude the appendix and preview questions.",
+    "modes": [
+      "recall",
+      "understanding",
+      "application",
+      "explanation"
+    ],
+    "guidance": "Invite the learner to explain in their own words. Ask one short follow-up at a time, choosing it from what the learner has already said. Accept evidence across multiple ideas in one response. Probe gaps with hints or a new example. Do not require exact wording, visual identification, or a separate question for every idea.",
+    "assessment": "For each idea, use evidence from the learner alone. Distinguish demonstrated, partial, misconception and not yet evidenced. A missing answer is not evidence of a misconception. Record a brief reason for each judgment."
+  }
+}

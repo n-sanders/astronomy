@@ -1,0 +1,672 @@
+{
+  "title": "Chapter 13 - Starlighted Nights",
+  "coverImage": "Chapter_13_M31.jpg",
+  "openerFit": "cover",
+  "source": "Chapter_13_Starlighted_Nights_Reading_Edition.txt",
+  "sourceSHA256": "3950866191cd3ffd0c37bad7d87113b084f411cd4a9ac76fe0b78e5d8adcf4a1",
+  "chunks": [
+    {
+      "id": "starlight-01",
+      "title": "A reclining lawn chair",
+      "keyIdeas": [
+        "Describe observational astronomy.",
+        "Explain why the eyes need time to adjust to darkness.",
+        "Describe the advantage of watching a wide stretch of sky for meteors."
+      ],
+      "content": [
+        {
+          "text": "Explore"
+        },
+        {
+          "text": "1. What is the astronomical Royal Family?\n2. Which season is the best one for observing Scorpius the Scorpion in the northern United States?\n3. What celestial feature is the Goldfish?"
+        },
+        {
+          "text": "Exploring the World of Astronomy has emphasized observational astronomy — what we can see with the unaided eyes, binoculars, and small telescopes. Known facts are emphasized. Before dwelling on theoretical discussion or speculation, it is best to first see what is actually visible. Nothing substitutes for observing the stars in the dark vault of the heavens. Surprise and delight often accompany the first good, clear view of a star cluster, contrasting double stars of blue or gold, or a misty nebula."
+        },
+        {
+          "text": "Probably the most important equipment for enjoying the night sky is not binoculars or a telescope. Instead, it is a reclining lawn chair, warm clothing in winter, and insect repellent in summer. Once the eyes become adjusted to the dark, the night sky becomes a rewarding show quite unlike anything else."
+        },
+        {
+          "file": "Chapter_13_Chair.png",
+          "caption": "An observer leans back in a lawn chair with both hands behind the head, looking up at the sky.",
+          "credit": "Starlighted Nights, p. 153 (supplied PDF)"
+        },
+        {
+          "text": "Watch for a shooting star during an hour’s observing session. You may be looking at just the right part of the sky when one streaks by. How much of that sky would you have seen through the eyepiece of a telescope?"
+        }
+      ]
+    },
+    {
+      "id": "starlight-02",
+      "title": "A misty patch in Andromeda",
+      "keyIdeas": [
+        "Describe what the unaided eye can see of M31 under dark skies.",
+        "Explain why a photograph may show more than an observer sees.",
+        "Explain how sky glow changes which stars stand out."
+      ],
+      "content": [
+        {
+          "text": "Many people think interesting sky objects can only be seen in powerful telescopes. They are surprised to learn that the great galaxy in Andromeda (M31) is visible to the unaided eyes. Look for a misty patch on a clear, dark night. The brighter central part is the easiest to see. A photograph will show how far the galaxy extends on either side of it."
+        },
+        {
+          "file": "Chapter_13_Andromeda.png",
+          "caption": "The bright center of the Andromeda Galaxy lies inside a long oval crossed by curving dark dust lanes.",
+          "credit": "Deep Sky Wonders, p. 124 (supplied PDF)"
+        },
+        {
+          "file": "Chapter_13_M31.jpg",
+          "caption": "A Hubble panorama stretches from the bright inner region of Andromeda toward blue star-forming regions in the disk.",
+          "credit": "NASA, ESA, B. F. Williams, Z. Chen, L. C. Johnson and J. DePasquale (STScI)",
+          "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/"
+        },
+        {
+          "text": "Binoculars and telescopes have their place, but for the beginning enthusiast, even an aimless sweep of the sky with the eyes can be enjoyable. Even more satisfaction is found in knowing what you are looking at and to be able to point out interesting objects. Learning to identify the planets, tracing out the constellations, and naming the principal and brightest stars is the place to begin."
+        },
+        {
+          "text": "A location without blindingly bright street lights or a strong city glow is better, but even in imperfect sky conditions, the brighter stars are visible. Many of the stars that mark out familiar figures are of fourth magnitude or brighter. The dimmer fifth- and sixth-magnitude stars may be washed out. Sometimes the outlines are all the easier to trace without the confusion of multitudes of fainter stars."
+        }
+      ]
+    },
+    {
+      "id": "starlight-03",
+      "title": "The Royal Family and Orion the Hunter",
+      "keyIdeas": [
+        "Retell the story connecting the four members of the Royal Family.",
+        "Relate Orion and his dogs to the northern winter sky.",
+        "Explain how a story can help an observer remember a group of stars."
+      ],
+      "content": [
+        {
+          "text": "Ancient people must have felt a certain amount of awe when they saw the stars. Rather than being overwhelmed, they invented stories that gave the star patterns a more comfortable nature. They traced out starry outlines of animals, beasts, heroes, and villains. They turned the night sky into a parchment on which were written stories of suspense and adventure."
+        },
+        {
+          "text": "For instance, the Royal Family is made of four constellations: Andromeda, Perseus, Cassiopeia, and Cepheus. Look for them on a fall evening in the Northern Hemisphere. Andromeda is the daughter of Cassiopeia the queen and Cepheus the king. As the story goes, Andromeda is chained to a rock where she will fall victim to Cetus the Leviathan (sea monster). But Perseus, riding on his winged horse Pegasus, rescues her, and they are later married."
+        },
+        {
+          "file": "Chapter_13_Family.png",
+          "caption": "On a globe of the sky, the outlines of Cepheus and Cassiopeia lie nearer the north celestial pole. Andromeda and Perseus extend farther from it.",
+          "credit": "Starlighted Nights, p. 153 (supplied PDF)"
+        },
+        {
+          "text": "Another grouping is Orion the Hunter, his dogs Canis Major and Canis Minor, and Lepus the Hare, the rabbit they chase. When Orion throws his leg over the horizon in the east, there is a feeling of expectation because he brings the stars of winter. There are Betelgeuse and Rigel in Orion, Sirius in Canis Major, Procyon in Canis Minor, Aldebaran in Taurus the Bull, and Castor and Pollux in Gemini the Twins. What a collection of bright stars in a single sweep of the eyes!"
+        },
+        {
+          "text": "Join Betelgeuse, Sirius, and Procyon by imaginary lines, and you have the Winter Triangle."
+        },
+        {
+          "file": "Chapter_13_Winter.png",
+          "caption": "Betelgeuse, Procyon and Sirius mark the corners of the Winter Triangle. Each star belongs to a different constellation.",
+          "credit": "Original teaching diagram"
+        }
+      ]
+    },
+    {
+      "id": "starlight-04",
+      "title": "Summer along the Milky Way",
+      "keyIdeas": [
+        "Connect the three corners of the Summer Triangle with their constellations.",
+        "Relate Scorpius and Sagittarius to northern summer evenings.",
+        "Distinguish a small star pattern from the constellation containing it."
+      ],
+      "content": [
+        {
+          "text": "Other easy-to-recognize patterns are the three summer constellations of Lyra the Harp, Aquila the Eagle, and Cygnus the Swan. Each contributes one bright star to the Summer Triangle. Vega belongs to Lyra, Altair to Aquila, and Deneb to Cygnus."
+        },
+        {
+          "file": "Chapter_13_Summer.png",
+          "caption": "Deneb and Vega form the shorter northern side of the triangle. Altair lies farther south in Aquila.",
+          "credit": "Original teaching diagram"
+        },
+        {
+          "text": "In the brightest part of the Milky Way are Scorpius the Scorpion and Sagittarius the Archer. On summer evenings in the northern United States, look for them low in the south. Scorpius is easy to recognize because of Antares, a bright, red star. Follow the line of stars down from Antares and around the curve of the Scorpion’s tail. How much of the tail can you see above your southern horizon?"
+        },
+        {
+          "file": "Chapter_13_Scorpius.png",
+          "caption": "A long chain of stars curves down and hooks back on itself to form the Scorpion’s tail. Bright Antares lies near the upper bend.",
+          "credit": "Starlighted Nights, p. 154 (supplied PDF)"
+        },
+        {
+          "text": "Sagittarius has a smaller grouping of stars known as the Milk Dipper. It looks like a dipper that is scooping up part of the Milky Way. A small pattern like the Milk Dipper often catches the eye before one can make out the whole constellation."
+        },
+        {
+          "file": "Chapter_13_Milk.png",
+          "caption": "Part of the outline of Sagittarius forms a little dipper against the shaded band of the Milky Way.",
+          "credit": "Starlighted Nights, p. 154 (supplied PDF)"
+        }
+      ]
+    },
+    {
+      "id": "starlight-05",
+      "title": "From one constellation to the next",
+      "keyIdeas": [
+        "Use the Big Dipper’s Pointers to find Polaris.",
+        "Describe how to follow the handle toward Arcturus.",
+        "Explain why latitude determines which stars are circumpolar."
+      ],
+      "content": [
+        {
+          "text": "For most hobbies, a guide or mentor is needed to become proficient in understanding what you are seeing. Astronomy is more fun if it is shared. However, the astronomy enthusiast can use one constellation as a steppingstone to nearby constellations. For instance, the Pointers (two stars in the front of the Big Dipper) point toward Polaris in Ursa Minor."
+        },
+        {
+          "text": "Follow the dotted line diagonally across the bowl of the Dipper toward Castor, one of the two main stars in Gemini the Twins. Another line leads toward Leo the Lion and its brightest star, Regulus. Following the curve of the Big Dipper’s handle takes you to Arcturus in Boötes the Herdsman. “Arc to Arcturus” is an easy way to remember it."
+        },
+        {
+          "file": "Chapter_13_Pointers.png",
+          "caption": "Follow the Pointers to Polaris. Other dotted paths lead toward Castor and Leo. The handle curves toward Arcturus and on to Spica.",
+          "credit": "Starlighted Nights, p. 155 (supplied PDF)"
+        },
+        {
+          "text": "The constellations are the background against which other objects such as planets and the Messier objects can be found. One goal of the beginning astronomer is to learn the main constellations. As a first step, learn to identify the circumpolar constellations. The advantage of the circumpolar constellations is that it doesn’t make any difference what time of the year you start."
+        },
+        {
+          "text": "A circumpolar star circles the pole without going below your horizon. How many such stars you have depends upon your latitude. On a northern chart look for Ursa Major, which contains the Big Dipper, Ursa Minor with the Little Dipper, the long and winding Draco the Dragon, the big W of Cassiopeia the Queen, and Cepheus the King. From your home, do all the stars in each figure stay above the horizon?"
+        }
+      ]
+    },
+    {
+      "id": "starlight-06",
+      "title": "Two hours or one month?",
+      "keyIdeas": [
+        "Distinguish the effects of Earth’s rotation and its revolution around the Sun.",
+        "Relate two hours of rotation to a month of seasonal change.",
+        "Explain why a star near the pole traces a short arc."
+      ],
+      "content": [
+        {
+          "text": "Once away from the circumpolar constellations, you have to be aware of what is visible during each season. Because of the Earth’s motion around the Sun, each season has different constellations of stars that are best placed for viewing. Watch at the same hour by standard time each month and you will see the stars farther along in their westward sweep. The year has 12 months, and the complete circle of the sky is 360 degrees. Dividing 360 by 12 gives 30 degrees. In a month the sky turns about 30 degrees around the celestial pole. The stars that would only be visible well after midnight have now become favorably placed in the evening sky."
+        },
+        {
+          "text": "Stars also move east to west on an hourly basis because of the daily rotation of the Earth on its axis. The day has 24 hours, and the complete circle of the sky is 360 degrees. Dividing 360 by 24 gives 15 degrees. In two hours the sky turns about 30 degrees, just about the same as in a month when we observe at the same hour. A star close to the pole has only a little circle to travel. One near the celestial equator has a great one."
+        },
+        {
+          "file": "Chapter_13_Turning.png",
+          "caption": "The star above the pole moves counterclockwise through about 30 degrees in two hours. At nine a month later it will be near the second position again.",
+          "credit": "Original teaching diagram"
+        },
+        {
+          "text": "Try it with the Big Dipper. Sketch its position about the North Star at nine o’clock. Look again at eleven. A month later, go out at nine, allowing for any change to or from daylight saving time. Which of your sketches does the Dipper most nearly match? Later in the night, stars normally visible later in the year come into view. A longer viewing session will rotate a greater part of the sky into view."
+        }
+      ]
+    },
+    {
+      "id": "starlight-07",
+      "title": "Finding your way on a star chart",
+      "keyIdeas": [
+        "Explain how to orient a polar chart using its center and rim.",
+        "Use a familiar group to locate the neighborhood of a faint object.",
+        "Explain why seasonal lists are observing guides."
+      ],
+      "content": [
+        {
+          "text": "Star charts are an important way for you to find what you are looking for in the night sky. For example, to find the Whirlpool Galaxy (M51), you can use the stars of the Big Dipper’s handle to find its position. Start with the star at the very end of the handle. Look a little way from it toward Canes Venatici, the Hunting Dogs."
+        },
+        {
+          "text": "Each of the two charts takes in half the heavens. The celestial pole is in the center and the celestial equator runs around the rim. Turn the chart until the stars you know are in the same position as you see them in the sky."
+        },
+        {
+          "file": "Chapter_13_Northern.png",
+          "caption": "The northern chart centers on the north celestial pole near Polaris. Follow the handle of the Big Dipper to the area around M51.",
+          "credit": "Starlighted Nights, p. 156 (supplied PDF)"
+        },
+        {
+          "file": "Chapter_13_Southern.png",
+          "caption": "The southern chart centers on the south celestial pole in Octans. Look for Centaurus, Crux and Dorado. The rim of each chart is the celestial equator.",
+          "credit": "Starlighted Nights, p. 157 (supplied PDF)"
+        },
+        {
+          "text": "Here are the constellations on the two charts. The seasons suggest when to look in the evening. A constellation will hardly disappear the day one season ends and another begins! How much of either chart you can see will depend upon the hour and your latitude."
+        },
+        {
+          "text": "North polar constellations\nCamelopardus, Cassiopeia, Cepheus, Draco, Ursa Major, Ursa Minor."
+        },
+        {
+          "text": "South polar constellations\nApus, Chamaeleon, Circinus, Crux, Dorado, Hydrus, Mensa, Musca, Norma, Octans, Pavo, Triangulum Australe, Tucana, Volans."
+        },
+        {
+          "text": "Northern autumn · Southern spring\nAndromeda, Aquarius, Aries, Cetus, Grus, Lacerta, Pegasus, Perseus, Phoenix, Piscis Austrinus, Pisces, Sculptor, Triangulum."
+        },
+        {
+          "text": "Northern winter · Southern summer\nAuriga, Caelum, Canis Major, Canis Minor, Carina, Columba, Eridanus, Fornax, Gemini, Horologium, Lepus, Monoceros, Orion, Pictor, Puppis, Reticulum, Taurus, Vela."
+        },
+        {
+          "text": "Northern spring · Southern autumn\nAntlia, Boötes, Cancer, Canes Venatici, Centaurus, Coma Berenices, Corvus, Crater, Hydra, Leo, Leo Minor, Lupus, Lynx, Pyxis, Sextans, Virgo."
+        },
+        {
+          "text": "Northern summer · Southern winter\nAquila, Ara, Capricornus, Corona Australis, Corona Borealis, Cygnus, Hercules, Delphinus, Equuleus, Indus, Libra, Lyra, Microscopium, Ophiuchus, Scorpius, Scutum, Serpens, Sagitta, Sagittarius, Telescopium, Vulpecula."
+        },
+        {
+          "text": "Have you found M51 on the chart? How small a mark it takes to stand for a whole galaxy!"
+        },
+        {
+          "file": "Chapter_13_Full_Disk_Whirlpool.jpg",
+          "caption": "Hubble separates dark dust lanes, bright pink knots and blue stars along the spiral arms of the Whirlpool Galaxy. Its smaller companion lies at upper right. A small telescope shows much less detail.",
+          "credit": "NASA, ESA, S. Beckwith (STScI) and the Hubble Heritage Team (STScI/AURA)",
+          "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-51/"
+        }
+      ]
+    },
+    {
+      "id": "starlight-08",
+      "title": "The path of the Sun",
+      "keyIdeas": [
+        "Distinguish Earth’s orbital plane from the ecliptic traced across the sky.",
+        "Explain why the planets are found near the ecliptic.",
+        "Explain why eclipses do not occur at every new and full Moon."
+      ],
+      "content": [
+        {
+          "text": "The best constellations to learn after the circumpolar ones are those along the ecliptic. Imagine the flat surface, or plane, that contains the orbit of Earth around the Sun. Extend it out in all directions until it meets the sky. The great circle it marks out is called the ecliptic. It is the path the Sun appears to follow among the stars in the course of a year. Because the other planets travel very nearly in the same plane as the Earth, they will be found close to the ecliptic. Knowing the constellations of the ecliptic makes finding the planets easier."
+        },
+        {
+          "text": "The word ecliptic comes from the word eclipse. Why, then, don’t we have an eclipse of the Sun every time the Moon is new?"
+        },
+        {
+          "file": "Chapter_13_Crossings.png",
+          "caption": "In an unrolled view of the sky, the Moon’s tilted path crosses the ecliptic twice. An eclipse needs a new or full Moon near one of those crossings.",
+          "credit": "Original teaching diagram"
+        },
+        {
+          "text": "The Moon’s orbit is tipped a little to the plane of Earth’s orbit. Usually the new Moon passes above or below the Sun, and the full Moon misses Earth’s shadow. When the new Moon is near enough to one of the crossings, we may have a solar eclipse. With a full Moon near a crossing, we may have a lunar eclipse."
+        }
+      ]
+    },
+    {
+      "id": "starlight-09",
+      "title": "Thirteen constellations and twelve signs",
+      "keyIdeas": [
+        "Distinguish the constellations along the ecliptic from the twelve zodiac signs.",
+        "Explain where Ophiuchus fits along the path.",
+        "Distinguish testable astronomical predictions from horoscopes."
+      ],
+      "content": [
+        {
+          "text": "The ecliptic is sometimes confused with the zodiac. The zodiac is a band of sky along the ecliptic. Astrologers use the twelve signs of the zodiac to cast a horoscope, a prediction of good or bad luck. Astronomy is a science. When an astronomer predicts an eclipse, you can find out for yourself whether the Moon’s shadow arrives at the time and place predicted. Horoscopes have not proved a reliable way of predicting a person’s future."
+        },
+        {
+          "text": "The constellation Scorpius is not spelled the same as the zodiac sign Scorpio, and the constellation Capricornus the Goat of the ecliptic is not spelled the same as the zodiac sign Capricorn. The twelve signs divide the circle into equal parts. The constellations are of all sizes and shapes, and the ecliptic passes through thirteen of them. Which is the extra one? Look between Scorpius and Sagittarius and you will find Ophiuchus the Snake Holder."
+        },
+        {
+          "file": "Chapter_13_Ecliptic.png",
+          "caption": "The book arranges thirteen constellations around Earth’s orbit. Ophiuchus lies between Scorpius and Sagittarius along the Sun’s apparent path. The figures are a guide to order, not exact boundaries.",
+          "credit": "Starlighted Nights, p. 159 (supplied PDF)"
+        }
+      ]
+    },
+    {
+      "id": "starlight-10",
+      "title": "What is on the meridian tonight?",
+      "keyIdeas": [
+        "Describe the local meridian.",
+        "Use the table to plan an evening observation.",
+        "Explain how clock changes affect an observing time."
+      ],
+      "content": [
+        {
+          "text": "Another useful line for finding the constellations is the line across the sky that goes directly north to south. The line is called a meridian. It passes from the north point on your horizon directly overhead to the south point. As the stars go by, first one part of a constellation and then another comes to the meridian."
+        },
+        {
+          "text": "Constellations of the Ecliptic\nApproximate dates for the meridian at 9 p.m. local standard time"
+        },
+        {
+          "text": "Aries the Ram — December 10\nTaurus the Bull — January 15\nGemini the Twins — February 20\nCancer the Crab — March 15\nLeo the Lion — April 10\nVirgo the Virgin — May 25\nLibra the Scales — June 20\nScorpius the Scorpion — July 20\nOphiuchus the Snake Holder — July 25\nSagittarius the Archer — August 20\nCapricornus the Goat — September 20\nAquarius the Water-bearer — October 10\nPisces the Fishes — November 10"
+        },
+        {
+          "text": "These dates are a guide for an observer near the central meridian of a time zone. If your clock is set ahead an hour for daylight saving time, look at ten instead of nine."
+        },
+        {
+          "text": "For instance, to find Aries the Ram from the northern United States, face south at nine on the evening of December 10. It is one of the dimmer and more difficult constellations to find, so knowing exactly where to look is great help. To the east is Taurus the Bull. The V marks his face, and his horns extend beyond it. About January 15 look for Taurus on the meridian at nine. East of Taurus is Gemini the Twins. Look for the Twins there about February 20."
+        }
+      ]
+    },
+    {
+      "id": "starlight-11",
+      "title": "High in winter, low in summer",
+      "keyIdeas": [
+        "Explain how Earth’s axis keeps nearly the same direction during the year.",
+        "Compare the Sun’s noon height with the opposite point on the ecliptic at midnight.",
+        "Explain why Scorpius and Sagittarius can be difficult to see from northern locations."
+      ],
+      "content": [
+        {
+          "text": "Aries, Taurus, and Gemini head the list. You may have noticed that Aries also appeared among the fall constellations. If you have found the Ram in the fall, you will have no trouble keeping him in sight as winter comes on. Next are the three constellations of spring: Cancer, Leo, and Virgo. The next four are Libra, Scorpius, Ophiuchus, and Sagittarius. The final three are the constellations of autumn: Capricornus, Aquarius, and Pisces."
+        },
+        {
+          "text": "Have you noticed how high the Sun climbs at noon in June in the northern United States? At midnight we look out into the heavens in the direction opposite the Sun. The part of the ecliptic opposite that high June Sun crosses the meridian low in the south."
+        },
+        {
+          "file": "Chapter_13_Seasons.png",
+          "caption": "Near the June solstice the noon Sun stands high and the opposite point on the ecliptic is low at midnight. Near the December solstice their heights reverse. Each panel combines two times of day.",
+          "credit": "Original teaching diagram"
+        },
+        {
+          "text": "In December the noon Sun is low, and the opposite part of the ecliptic rides high in the midnight sky. Earth’s axis is tilted, but it points in very nearly the same direction among the stars all year. In six months we have gone halfway around the Sun. Now it is the other half of the heavens that comes into view at midnight."
+        },
+        {
+          "text": "For observers in the northern United States two of the summer constellations come very close to the southern horizon. It may be difficult to see the entire sweep of Scorpius the Scorpion and Sagittarius the Archer."
+        }
+      ]
+    },
+    {
+      "id": "starlight-12",
+      "title": "How far south can you see?",
+      "keyIdeas": [
+        "Distinguish an official constellation from its familiar outline.",
+        "Connect Dorado with the book’s Goldfish.",
+        "Use latitude to estimate the southern limit of visibility."
+      ],
+      "content": [
+        {
+          "text": "In 1922 the International Astronomical Union agreed upon a list of 88 constellations. Their boundaries were approved in 1928 and published in 1930. Each constellation takes in a whole region of the sky, including the spaces between the stars of the figure. The ancient Greeks named many of the constellations of the Northern Hemisphere more than 2,000 years ago. Astronomers retained those names. However, many of the southern constellations were named in more recent times."
+        },
+        {
+          "text": "They include Dorado the Goldfish, Horologium the Clock, Microscopium the Microscope, Pyxis the Compass, and even Telescopium the Telescope. If you find Dorado called the Dolphinfish, as it is in the International Astronomical Union’s list, you have found the very same constellation."
+        },
+        {
+          "text": "It is possible to see some of the constellations of the Southern Hemisphere from the Northern Hemisphere. It depends upon the observer’s latitude — distance north or south of the equator. At the North Pole you would see only the northern half of the heavens. However, as one travels south, more and more of the southern constellations come into view. At the equator you could see all 88 constellations in the course of a year, given a clear horizon. The two celestial poles would be on the horizon."
+        },
+        {
+          "file": "Chapter_13_Horizon.png",
+          "caption": "The shaded cap around the north celestial pole stays above the horizon. The opposite cap never rises. Stars in the band between them rise and set.",
+          "credit": "Starlighted Nights, p. 159 (supplied PDF)"
+        },
+        {
+          "text": "Find your approximate latitude to learn how far south you can see. If you live north of the equator, subtract your latitude from 90 degrees. The difference tells you how far south of the celestial equator your horizon reaches. A star’s angular distance north or south of the celestial equator is called its declination."
+        },
+        {
+          "text": "Minneapolis, Minnesota, is at about 45° north latitude. A star at 45° south declination would just graze a level horizon. Even a star at 40° south would climb only 5° above it. It would take very little in the way of trees or haze to hide it. Observers in St. Louis, Missouri, which is at 39° north latitude, can see another six degrees farther south."
+        }
+      ]
+    },
+    {
+      "id": "starlight-13",
+      "title": "A starlighted night",
+      "keyIdeas": [
+        "Explain why moving south brings more southern stars into view.",
+        "Relate Centaurus to the Sun’s nearest stellar neighbors.",
+        "Describe how repeated observations help a person recognize a rising constellation."
+      ],
+      "content": [
+        {
+          "text": "A few southern United States locations such as Key West, Florida, or Brownsville, Texas, are at about 25° north latitude. From so far south you can see more of Centaurus the Centaur. How much of the figure you can make out will depend upon how clear a view you have to the south. Centaurus is home to the closest stars to the Earth (except for the Sun itself, of course)."
+        },
+        {
+          "file": "Chapter_13_Centaurus.png",
+          "caption": "The two brilliant points are Alpha Centauri on the left and Beta Centauri on the right. A tiny circle below them marks the direction of faint Proxima Centauri.",
+          "credit": "Breakthroughs in Astronomy, p. 115 (supplied PDF)"
+        },
+        {
+          "text": "As one becomes knowledgeable about the constellations, it is possible to recognize even a small portion of the constellation as it rises in the east."
+        },
+        {
+          "text": "The American poet Ralph Waldo Emerson wondered what would happen if the stars appeared only one night in a thousand years. Those who witnessed the event would treasure the sight. They would tell the generations that followed about that starlighted night."
+        },
+        {
+          "file": "Chapter_13_Starlight.png",
+          "caption": "A field of stars stretches above a low, dark line of trees. A faint glow follows the horizon. Enjoying the night sky can be more than just an educational venture – it can become a great family adventure!",
+          "credit": "Starlighted Nights, p. 160 (supplied PDF)"
+        },
+        {
+          "text": "For us, the wonder and glory of the heavens are not 1,000 years away. Instead, they are put on display every clear night of the year."
+        }
+      ]
+    }
+  ],
+  "appendix": [
+    "Discover (answers to Explore)",
+    "1. Four related constellations — Andromeda, Perseus, Cassiopeia, and Cepheus.\n2. Summer in the northern United States. Look low in the south.\n3. Dorado, a southern constellation. The book calls it the Goldfish. It is also called the Dolphinfish.",
+    "Questions",
+    "1. Which kind of astronomy has Exploring the World of Astronomy emphasized?\n   A. Astrophysics\n   B. Observational astronomy\n   C. Theoretical astronomy",
+    "2. Which constellations does the author suggest a northern observer learn first?\n   A. The circumpolar ones\n   B. Those near Orion\n   C. The Royal Family\n   D. The Summer Triangle",
+    "3. At the same standard time one month later, the stars have turned about 30 degrees around the celestial pole in which direction along their daily paths?\n   A. Westward\n   B. Eastward",
+    "4. True or false? The word ecliptic comes from the word eclipse.",
+    "5. Which orbit defines the plane of the ecliptic?\n   A. The average orbit of all the planets\n   B. Earth’s orbit around the Sun",
+    "6. Which is the science that uses observations to test predictions about the heavens?\n   A. Astronomy\n   B. Astrology",
+    "7. According to the table, about when is Aries the Ram on the meridian at nine in the evening by standard time?\n   A. July 20\n   B. October 10\n   C. December 10\n   D. March 15",
+    "8. True or false? The southern sky has an official constellation named Telescopium the Telescope.",
+    "9. True or false? Southern constellations can only be seen from locations south of the equator.",
+    "Explore More",
+    "What is Greenwich Mean Time? What is Zulu time? How many standard time zones cover the 50 United States? How many one-hour zones would you have if you divided the world into equal parts? St. Louis, Missouri, is almost exactly at 90 degrees west longitude. Suppose a star crosses the meridian at its highest point at Greenwich, England, at nine in the evening. About how many hours will pass before it reaches its highest point in St. Louis? Think of the turn Earth must make, regardless of what either clock reads.",
+    "Draw figures to represent these animal constellations along the ecliptic — Aries the Ram, Taurus the Bull, Cancer the Crab, Leo the Lion, Scorpius the Scorpion, Capricornus the Goat, and Pisces the Fish.",
+    "Earth turns from west to east. The stars at night and the Sun by day appear to move from east to west. Ancient people used the Sun and stars to measure time. Research some of the forms sundials have taken to measure the time of day. Find directions for making a simple one from heavy paper and build your own sundial. Read the shadow on your sundial. Keep your eyes on the shadow and never look directly at the Sun.",
+    "How many items have you added to your astronomy journal of objects seen? How many circumpolar constellations have you identified? How many constellations of the ecliptic? Have you succeeded in finding constellations that are in the Southern Hemisphere?"
+  ],
+  "chapterReview": {
+    "discoverAnswers": [
+      {
+        "number": 1,
+        "text": "Four related constellations — Andromeda, Perseus, Cassiopeia, and Cepheus."
+      },
+      {
+        "number": 2,
+        "text": "Summer in the northern United States. Look low in the south."
+      },
+      {
+        "number": 3,
+        "text": "Dorado, a southern constellation. The book calls it the Goldfish. It is also called the Dolphinfish."
+      }
+    ],
+    "questions": [
+      {
+        "id": "ch13-q1",
+        "number": 1,
+        "prompt": "Which kind of astronomy has Exploring the World of Astronomy emphasized?",
+        "answer": "B",
+        "explanation": "The book begins with what we can observe with our eyes, binoculars, and small telescopes.",
+        "relatedChunkId": "starlight-01",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Astrophysics"
+          },
+          {
+            "key": "B",
+            "label": "Observational astronomy"
+          },
+          {
+            "key": "C",
+            "label": "Theoretical astronomy"
+          }
+        ]
+      },
+      {
+        "id": "ch13-q2",
+        "number": 2,
+        "prompt": "Which constellations does the author suggest a northern observer learn first?",
+        "answer": "A",
+        "explanation": "The circumpolar stars stay above the horizon all year at that location.",
+        "relatedChunkId": "starlight-05",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "The circumpolar ones"
+          },
+          {
+            "key": "B",
+            "label": "Those near Orion"
+          },
+          {
+            "key": "C",
+            "label": "The Royal Family"
+          },
+          {
+            "key": "D",
+            "label": "The Summer Triangle"
+          }
+        ]
+      },
+      {
+        "id": "ch13-q3",
+        "number": 3,
+        "prompt": "At the same standard time one month later, the stars have turned about 30 degrees around the celestial pole in which direction along their daily paths?",
+        "answer": "A",
+        "explanation": "Stars reach the meridian a little earlier each night. A month gives about the same change as waiting two hours.",
+        "relatedChunkId": "starlight-06",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Westward"
+          },
+          {
+            "key": "B",
+            "label": "Eastward"
+          }
+        ]
+      },
+      {
+        "id": "ch13-q4",
+        "number": 4,
+        "prompt": "The word ecliptic comes from the word eclipse.",
+        "answer": "True",
+        "explanation": "Eclipses can occur when the new or full Moon is near the ecliptic.",
+        "relatedChunkId": "starlight-08",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch13-q5",
+        "number": 5,
+        "prompt": "Which orbit defines the plane of the ecliptic?",
+        "answer": "B",
+        "explanation": "The plane of Earth’s orbit meets the celestial sphere along the ecliptic.",
+        "relatedChunkId": "starlight-08",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "The average orbit of all the planets"
+          },
+          {
+            "key": "B",
+            "label": "Earth’s orbit around the Sun"
+          }
+        ]
+      },
+      {
+        "id": "ch13-q6",
+        "number": 6,
+        "prompt": "Which is the science that uses observations to test predictions about the heavens?",
+        "answer": "A",
+        "explanation": "An eclipse prediction can be checked by watching at the predicted place and time.",
+        "relatedChunkId": "starlight-09",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "Astronomy"
+          },
+          {
+            "key": "B",
+            "label": "Astrology"
+          }
+        ]
+      },
+      {
+        "id": "ch13-q7",
+        "number": 7,
+        "prompt": "According to the table, about when is Aries the Ram on the meridian at nine in the evening by standard time?",
+        "answer": "C",
+        "explanation": "Aries is listed for December 10. It can also be seen on fall evenings.",
+        "relatedChunkId": "starlight-10",
+        "type": "multiple_choice",
+        "options": [
+          {
+            "key": "A",
+            "label": "July 20"
+          },
+          {
+            "key": "B",
+            "label": "October 10"
+          },
+          {
+            "key": "C",
+            "label": "December 10"
+          },
+          {
+            "key": "D",
+            "label": "March 15"
+          }
+        ]
+      },
+      {
+        "id": "ch13-q8",
+        "number": 8,
+        "prompt": "The southern sky has an official constellation named Telescopium the Telescope.",
+        "answer": "True",
+        "explanation": "Telescopium is one of the 88 constellations.",
+        "relatedChunkId": "starlight-12",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      },
+      {
+        "id": "ch13-q9",
+        "number": 9,
+        "prompt": "Southern constellations can only be seen from locations south of the equator.",
+        "answer": "False",
+        "explanation": "Much of the southern sky is visible from northern latitudes. The farther south you go, the more you can see.",
+        "relatedChunkId": "starlight-12",
+        "type": "true_false",
+        "options": [
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
+        ]
+      }
+    ],
+    "exploreMore": [
+      {
+        "index": 0,
+        "text": "What is Greenwich Mean Time? What is Zulu time? How many standard time zones cover the 50 United States? How many one-hour zones would you have if you divided the world into equal parts? St. Louis, Missouri, is almost exactly at 90 degrees west longitude. Suppose a star crosses the meridian at its highest point at Greenwich, England, at nine in the evening. About how many hours will pass before it reaches its highest point in St. Louis? Think of the turn Earth must make, regardless of what either clock reads."
+      },
+      {
+        "index": 1,
+        "text": "Draw figures to represent these animal constellations along the ecliptic — Aries the Ram, Taurus the Bull, Cancer the Crab, Leo the Lion, Scorpius the Scorpion, Capricornus the Goat, and Pisces the Fish."
+      },
+      {
+        "index": 2,
+        "text": "Earth turns from west to east. The stars at night and the Sun by day appear to move from east to west. Ancient people used the Sun and stars to measure time. Research some of the forms sundials have taken to measure the time of day. Find directions for making a simple one from heavy paper and build your own sundial. Read the shadow on your sundial. Keep your eyes on the shadow and never look directly at the Sun."
+      },
+      {
+        "index": 3,
+        "text": "How many items have you added to your astronomy journal of objects seen? How many circumpolar constellations have you identified? How many constellations of the ecliptic? Have you succeeded in finding constellations that are in the Southern Hemisphere?"
+      }
+    ]
+  },
+  "reviewPolicy": {
+    "method": "socratic",
+    "scope": "Use only completed chunks from this sitting. Use their key ideas as goals and their content as context. Exclude the appendix and preview questions.",
+    "modes": [
+      "recall",
+      "understanding",
+      "application",
+      "explanation"
+    ],
+    "guidance": "Invite the learner to explain in their own words. Ask one short follow-up at a time, choosing it from what the learner has already said. Accept evidence across multiple ideas in one response. Probe gaps with hints or a new example. Do not require exact wording, visual identification, or a separate question for every idea.",
+    "assessment": "For each idea, use evidence from the learner alone. Distinguish demonstrated, partial, misconception and not yet evidenced. A missing answer is not evidence of a misconception. Record a brief reason for each judgment."
+  }
+}

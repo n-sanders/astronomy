@@ -1,5 +1,7 @@
 {
   "title": "Chapter 8 - Telescopes",
+  "coverImage": "Chapter_8_Full_Disk_Whirlpool.jpg",
+  "openerFit": "cover",
   "source": "Chapter_8_Telescopes_Reading_Edition.txt",
   "sourceSHA256": "b3bc779658b2ded71473a91516b9d4e2e772082295d3f94f488d0e8b4c92633f",
   "chunks": [
@@ -12,11 +14,6 @@
         "Explain why two lenses in a tube interested sailors."
       ],
       "content": [
-        {
-          "file": "Chapter_8_Telescope.png",
-          "caption": "The narrow eyepiece and large front lens lie along the same straight tube.",
-          "credit": "AI illustration reused from Chapter 1"
-        },
         {
           "text": "Explore"
         },

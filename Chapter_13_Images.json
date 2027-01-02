@@ -1,0 +1,291 @@
+{
+  "chapter": 13,
+  "title": "Chapter 13 - Starlighted Nights",
+  "placement": "Slots follow the order of image descriptions in the reading edition.",
+  "images": [
+    {
+      "slot": 1,
+      "file": "images/Chapter_13_Telescope.png",
+      "title": "The spyglass",
+      "description": "A brass spyglass introduces the chapter. The first observing session requires only your eyes.",
+      "width": 1536,
+      "height": 1024,
+      "sources": [
+        {
+          "credit": "AI illustration reused from Chapter 1"
+        }
+      ],
+      "chunkId": "starlight-01"
+    },
+    {
+      "slot": 2,
+      "file": "images/Chapter_13_Chair.png",
+      "title": "An astronomer at work",
+      "description": "An observer leans back in a lawn chair with both hands behind the head, looking up at the sky.",
+      "width": 702,
+      "height": 371,
+      "sources": [
+        {
+          "credit": "Starlighted Nights, p. 153 (supplied PDF)"
+        }
+      ],
+      "chunkId": "starlight-01"
+    },
+    {
+      "slot": 3,
+      "file": "images/Chapter_13_Andromeda.png",
+      "title": "The tilted disk of M31",
+      "description": "The bright center of the Andromeda Galaxy lies inside a long oval crossed by curving dark dust lanes.",
+      "width": 546,
+      "height": 392,
+      "sources": [
+        {
+          "credit": "Deep Sky Wonders, p. 124 (supplied PDF)"
+        }
+      ],
+      "chunkId": "starlight-02"
+    },
+    {
+      "slot": 4,
+      "file": "images/Chapter_13_M31.jpg",
+      "title": "Part of Andromeda in detail",
+      "description": "A Hubble panorama stretches from the bright inner region of Andromeda toward blue star-forming regions in the disk.",
+      "width": 1700,
+      "height": 543,
+      "sources": [
+        {
+          "credit": "NASA, ESA, B. F. Williams, Z. Chen, L. C. Johnson and J. DePasquale (STScI)",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2023/04/hs-2015-02-a-hires_jpg-jpg.webp"
+        }
+      ],
+      "chunkId": "starlight-02"
+    },
+    {
+      "slot": 5,
+      "file": "images/Chapter_13_Family.png",
+      "title": "The Royal Family",
+      "description": "On a globe of the sky, the outlines of Cepheus and Cassiopeia lie nearer the north celestial pole. Andromeda and Perseus extend farther from it.",
+      "width": 790,
+      "height": 855,
+      "sources": [
+        {
+          "credit": "Starlighted Nights, p. 153 (supplied PDF)"
+        }
+      ],
+      "chunkId": "starlight-03"
+    },
+    {
+      "slot": 6,
+      "file": "images/Chapter_13_Winter.png",
+      "title": "Orion and the two dogs",
+      "description": "Betelgeuse, Procyon and Sirius mark the corners of the Winter Triangle. Each star belongs to a different constellation.",
+      "width": 1600,
+      "height": 940,
+      "sources": [
+        {
+          "credit": "Original teaching diagram"
+        }
+      ],
+      "chunkId": "starlight-03"
+    },
+    {
+      "slot": 7,
+      "file": "images/Chapter_13_Summer.png",
+      "title": "Three stars of summer",
+      "description": "Deneb and Vega form the shorter northern side of the triangle. Altair lies farther south in Aquila.",
+      "width": 1600,
+      "height": 940,
+      "sources": [
+        {
+          "credit": "Original teaching diagram"
+        }
+      ],
+      "chunkId": "starlight-04"
+    },
+    {
+      "slot": 8,
+      "file": "images/Chapter_13_Scorpius.png",
+      "title": "Scorpius the Scorpion",
+      "description": "A long chain of stars curves down and hooks back on itself to form the Scorpion’s tail. Bright Antares lies near the upper bend.",
+      "width": 781,
+      "height": 795,
+      "sources": [
+        {
+          "credit": "Starlighted Nights, p. 154 (supplied PDF)"
+        }
+      ],
+      "chunkId": "starlight-04"
+    },
+    {
+      "slot": 9,
+      "file": "images/Chapter_13_Milk.png",
+      "title": "The Milk Dipper",
+      "description": "Part of the outline of Sagittarius forms a little dipper against the shaded band of the Milky Way.",
+      "width": 808,
+      "height": 795,
+      "sources": [
+        {
+          "credit": "Starlighted Nights, p. 154 (supplied PDF)"
+        }
+      ],
+      "chunkId": "starlight-04"
+    },
+    {
+      "slot": 10,
+      "file": "images/Chapter_13_Pointers.png",
+      "title": "From the Big Dipper",
+      "description": "Follow the Pointers to Polaris. Other dotted paths lead toward Castor and Leo. The handle curves toward Arcturus and on to Spica.",
+      "width": 1639,
+      "height": 1572,
+      "sources": [
+        {
+          "credit": "Starlighted Nights, p. 155 (supplied PDF)"
+        }
+      ],
+      "chunkId": "starlight-05"
+    },
+    {
+      "slot": 11,
+      "file": "images/Chapter_13_Turning.png",
+      "title": "A star near the north celestial pole",
+      "description": "The star above the pole moves counterclockwise through about 30 degrees in two hours. At nine a month later it will be near the second position again.",
+      "width": 1600,
+      "height": 900,
+      "sources": [
+        {
+          "credit": "Original teaching diagram"
+        }
+      ],
+      "chunkId": "starlight-06"
+    },
+    {
+      "slot": 12,
+      "file": "images/Chapter_13_Northern.png",
+      "title": "Northern sky chart",
+      "description": "The northern chart centers on the north celestial pole near Polaris. Follow the handle of the Big Dipper to the area around M51.",
+      "width": 2751,
+      "height": 2685,
+      "sources": [
+        {
+          "credit": "Starlighted Nights, p. 156 (supplied PDF)"
+        }
+      ],
+      "chunkId": "starlight-07"
+    },
+    {
+      "slot": 13,
+      "file": "images/Chapter_13_Southern.png",
+      "title": "Southern sky chart",
+      "description": "The southern chart centers on the south celestial pole in Octans. Look for Centaurus, Crux and Dorado. The rim of each chart is the celestial equator.",
+      "width": 2751,
+      "height": 2760,
+      "sources": [
+        {
+          "credit": "Starlighted Nights, p. 157 (supplied PDF)"
+        }
+      ],
+      "chunkId": "starlight-07"
+    },
+    {
+      "slot": 14,
+      "file": "images/Chapter_13_Full_Disk_Whirlpool.jpg",
+      "title": "The Whirlpool through Hubble",
+      "description": "Hubble separates dark dust lanes, bright pink knots and blue stars along the spiral arms of the Whirlpool Galaxy. Its smaller companion lies at upper right. A small telescope shows much less detail.",
+      "width": 1700,
+      "height": 1182,
+      "sources": [
+        {
+          "credit": "NASA, ESA, S. Beckwith (STScI) and the Hubble Heritage Team (STScI/AURA)",
+          "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-51/",
+          "asset": "https://science.nasa.gov/wp-content/uploads/2023/04/m51-and-companion_0-jpg.webp"
+        }
+      ],
+      "chunkId": "starlight-07"
+    },
+    {
+      "slot": 15,
+      "file": "images/Chapter_13_Crossings.png",
+      "title": "Two paths in the sky",
+      "description": "In an unrolled view of the sky, the Moon’s tilted path crosses the ecliptic twice. An eclipse needs a new or full Moon near one of those crossings.",
+      "width": 1600,
+      "height": 780,
+      "sources": [
+        {
+          "credit": "Original teaching diagram"
+        }
+      ],
+      "chunkId": "starlight-08"
+    },
+    {
+      "slot": 16,
+      "file": "images/Chapter_13_Ecliptic.png",
+      "title": "The thirteen constellations",
+      "description": "The book arranges thirteen constellations around Earth’s orbit. Ophiuchus lies between Scorpius and Sagittarius along the Sun’s apparent path. The figures are a guide to order, not exact boundaries.",
+      "width": 1636,
+      "height": 858,
+      "sources": [
+        {
+          "credit": "Starlighted Nights, p. 159 (supplied PDF)"
+        }
+      ],
+      "chunkId": "starlight-09"
+    },
+    {
+      "slot": 17,
+      "file": "images/Chapter_13_Seasons.png",
+      "title": "Noon and midnight",
+      "description": "Near the June solstice the noon Sun stands high and the opposite point on the ecliptic is low at midnight. Near the December solstice their heights reverse. Each panel combines two times of day.",
+      "width": 1600,
+      "height": 890,
+      "sources": [
+        {
+          "credit": "Original teaching diagram"
+        }
+      ],
+      "chunkId": "starlight-11"
+    },
+    {
+      "slot": 18,
+      "file": "images/Chapter_13_Horizon.png",
+      "title": "The sky from 45° north",
+      "description": "The shaded cap around the north celestial pole stays above the horizon. The opposite cap never rises. Stars in the band between them rise and set.",
+      "width": 823,
+      "height": 633,
+      "sources": [
+        {
+          "credit": "Starlighted Nights, p. 159 (supplied PDF)"
+        }
+      ],
+      "chunkId": "starlight-12"
+    },
+    {
+      "slot": 19,
+      "file": "images/Chapter_13_Centaurus.png",
+      "title": "A faint neighbor",
+      "description": "The two brilliant points are Alpha Centauri on the left and Beta Centauri on the right. A tiny circle below them marks the direction of faint Proxima Centauri.",
+      "width": 1270,
+      "height": 792,
+      "sources": [
+        {
+          "credit": "Breakthroughs in Astronomy, p. 115 (supplied PDF)"
+        }
+      ],
+      "chunkId": "starlight-13"
+    },
+    {
+      "slot": 20,
+      "file": "images/Chapter_13_Starlight.png",
+      "title": "A starlighted night",
+      "description": "A field of stars stretches above a low, dark line of trees. A faint glow follows the horizon. Enjoying the night sky can be more than just an educational venture – it can become a great family adventure!",
+      "width": 546,
+      "height": 684,
+      "sources": [
+        {
+          "credit": "Starlighted Nights, p. 160 (supplied PDF)"
+        }
+      ],
+      "chunkId": "starlight-13"
+    }
+  ]
+}

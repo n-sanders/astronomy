@@ -1,5 +1,7 @@
 {
   "title": "Chapter 1 - Exploring the Moon",
+  "coverImage": "Chapter_1_Earthshine.jpg",
+  "openerFit": "cover",
   "source": "Chapter_1_Exploring_the_Moon_Reading_Edition.txt",
   "sourceSHA256": "bcef0abc3d31acfb2e5db217c36ff02bd333bb3657a15d144c0c7254e8cd5853",
   "chunks": [
@@ -11,10 +13,6 @@
         "Constellation patterns"
       ],
       "content": [
-        {
-          "file": "Chapter_1_Telescope.png",
-          "caption": "A handheld telescope extends diagonally across the opening illustration. Its nested tubes widen from a narrow eyepiece to a broad lens."
-        },
         {
           "text": "Explore"
         },
@@ -582,9 +580,18 @@
   ],
   "chapterReview": {
     "discoverAnswers": [
-      { "number": 1, "text": "The line between light and dark" },
-      { "number": 2, "text": "A hoax to sell more newspapers" },
-      { "number": 3, "text": "The second full moon in the same month" }
+      {
+        "number": 1,
+        "text": "The line between light and dark"
+      },
+      {
+        "number": 2,
+        "text": "A hoax to sell more newspapers"
+      },
+      {
+        "number": 3,
+        "text": "The second full moon in the same month"
+      }
     ],
     "questions": [
       {
@@ -593,8 +600,14 @@
         "type": "true_false",
         "prompt": "The only features on the moon visible with the eyes alone are the maria.",
         "options": [
-          { "key": "True", "label": "True" },
-          { "key": "False", "label": "False" }
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
         ],
         "answer": "False",
         "explanation": "Besides the dark maria, the mountain ring around the Sea of Serenity can be glimpsed under the right lighting, and once you find bright craters like Tycho, Copernicus, and Plato with binoculars you can glimpse them with the unaided eye.",
@@ -606,10 +619,22 @@
         "type": "multiple_choice",
         "prompt": "The seas of the moon are made of _______________.",
         "options": [
-          { "key": "A", "label": "dried up lake beds" },
-          { "key": "B", "label": "lava" },
-          { "key": "C", "label": "soot-covered ice" },
-          { "key": "D", "label": "vast deserts" }
+          {
+            "key": "A",
+            "label": "dried up lake beds"
+          },
+          {
+            "key": "B",
+            "label": "lava"
+          },
+          {
+            "key": "C",
+            "label": "soot-covered ice"
+          },
+          {
+            "key": "D",
+            "label": "vast deserts"
+          }
         ],
         "answer": "B",
         "explanation": "Mare is Latin for sea, but on the moon the maria are dark plains of hardened lava.",
@@ -621,8 +646,14 @@
         "type": "true_false",
         "prompt": "The first moon landing by astronauts was in the Sea of Tranquility.",
         "options": [
-          { "key": "True", "label": "True" },
-          { "key": "False", "label": "False" }
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
         ],
         "answer": "True",
         "explanation": "On July 20, 1969, Apollo 11 astronauts Neil Armstrong and Buzz Aldrin landed on the Sea of Tranquility.",
@@ -634,8 +665,14 @@
         "type": "multiple_choice",
         "prompt": "The United States spacecraft Surveyor 1",
         "options": [
-          { "key": "A", "label": "sank out of sight in a deep dust layer on the moon" },
-          { "key": "B", "label": "successfully landed and took several thousand photographs" }
+          {
+            "key": "A",
+            "label": "sank out of sight in a deep dust layer on the moon"
+          },
+          {
+            "key": "B",
+            "label": "successfully landed and took several thousand photographs"
+          }
         ],
         "answer": "B",
         "explanation": "Surveyor 1's footpads sank only a couple of inches into the firm lunar soil and its camera sent back 11,150 photographs.",
@@ -647,10 +684,22 @@
         "type": "multiple_choice",
         "prompt": "The diameter of the moon is a little more than _________ the diameter of the earth.",
         "options": [
-          { "key": "A", "label": "one-tenth" },
-          { "key": "B", "label": "one-fourth" },
-          { "key": "C", "label": "one-half" },
-          { "key": "D", "label": "twice" }
+          {
+            "key": "A",
+            "label": "one-tenth"
+          },
+          {
+            "key": "B",
+            "label": "one-fourth"
+          },
+          {
+            "key": "C",
+            "label": "one-half"
+          },
+          {
+            "key": "D",
+            "label": "twice"
+          }
         ],
         "answer": "B",
         "explanation": "At 2,160 miles across, the moon's diameter is about 0.27—a little more than one-fourth—of Earth's diameter.",
@@ -662,8 +711,14 @@
         "type": "true_false",
         "prompt": "The moon’s tallest mountains are about one-fourth the size of those on earth.",
         "options": [
-          { "key": "True", "label": "True" },
-          { "key": "False", "label": "False" }
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
         ],
         "answer": "False",
         "explanation": "Despite the moon's smaller size, its mountains are as tall as mountains on Earth—Galileo measured one lunar mountain to be four miles high.",
@@ -675,8 +730,14 @@
         "type": "true_false",
         "prompt": "An eclipse of the sun can only take place when the moon is between the earth and the sun.",
         "options": [
-          { "key": "True", "label": "True" },
-          { "key": "False", "label": "False" }
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
         ],
         "answer": "True",
         "explanation": "A solar eclipse can only happen at new moon, when the moon passes between Earth and the Sun and blocks part or all of the Sun's light.",
@@ -688,7 +749,11 @@
         "type": "fill_blank",
         "prompt": "The three types of solar eclipses are partial, annular, and _______________.",
         "answer": "total",
-        "acceptableAnswers": ["total", "total eclipse", "total solar eclipse"],
+        "acceptableAnswers": [
+          "total",
+          "total eclipse",
+          "total solar eclipse"
+        ],
         "explanation": "The three types of solar eclipses are partial, annular (ring), and total.",
         "relatedChunkId": "moon-07"
       },
@@ -698,8 +763,14 @@
         "type": "multiple_choice",
         "prompt": "The earth’s moon is unusually _______ compared to the planet it revolves around.",
         "options": [
-          { "key": "A", "label": "large" },
-          { "key": "B", "label": "tiny" }
+          {
+            "key": "A",
+            "label": "large"
+          },
+          {
+            "key": "B",
+            "label": "tiny"
+          }
         ],
         "answer": "A",
         "explanation": "Our moon is over one-fourth Earth's diameter—unusually large relative to its host planet compared with other moons in the solar system.",
@@ -711,10 +782,22 @@
         "type": "multiple_choice",
         "prompt": "The time from new moon to new moon is _______________.",
         "options": [
-          { "key": "A", "label": "24 hours" },
-          { "key": "B", "label": "seven days" },
-          { "key": "C", "label": "29.5 days" },
-          { "key": "D", "label": "365.24 days" }
+          {
+            "key": "A",
+            "label": "24 hours"
+          },
+          {
+            "key": "B",
+            "label": "seven days"
+          },
+          {
+            "key": "C",
+            "label": "29.5 days"
+          },
+          {
+            "key": "D",
+            "label": "365.24 days"
+          }
         ],
         "answer": "C",
         "explanation": "Because Earth moves around the Sun as the Moon orbits Earth, a full cycle from new moon to new moon takes about 29.5 days (29 days, 12 hours, 44 minutes).",
@@ -726,7 +809,10 @@
         "type": "fill_blank",
         "prompt": "The full moon nearest to the first day of autumn is called the ______________ moon.",
         "answer": "harvest",
-        "acceptableAnswers": ["harvest", "harvest moon"],
+        "acceptableAnswers": [
+          "harvest",
+          "harvest moon"
+        ],
         "explanation": "The full moon nearest the first day of autumn (about September 23) is the harvest moon because its early evening light helped farmers bring in crops.",
         "relatedChunkId": "moon-11"
       },
@@ -736,8 +822,14 @@
         "type": "true_false",
         "prompt": "The average distance of the moon from the earth is about 240,000 miles.",
         "options": [
-          { "key": "True", "label": "True" },
-          { "key": "False", "label": "False" }
+          {
+            "key": "True",
+            "label": "True"
+          },
+          {
+            "key": "False",
+            "label": "False"
+          }
         ],
         "answer": "True",
         "explanation": "The Moon averages 238,854 miles—about 240,000 miles—from Earth.",

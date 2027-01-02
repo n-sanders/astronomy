@@ -1,5 +1,7 @@
 {
   "title": "Chapter 2 - Mars",
+  "coverImage": "Chapter_2_Hubble_Syrtis_Major.jpg",
+  "openerFit": "contain",
   "source": "Chapter_2_Mars_Reading_Edition.txt",
   "sourceSHA256": "935aae2379a445805e97324352534db504d5f0655a9566467c2111acbc93bbbe",
   "chunks": [
@@ -12,11 +14,6 @@
         "Ares and Mars"
       ],
       "content": [
-        {
-          "file": "Chapter_2_Telescope.png",
-          "caption": "An extended brass spyglass with a narrow eyepiece and a wide front lens.",
-          "credit": "AI illustration reused from Chapter 1, based on the textbook opener."
-        },
         {
           "text": "Explore"
         },

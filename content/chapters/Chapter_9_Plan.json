@@ -1,5 +1,7 @@
 {
   "title": "Chapter 9 - Breakthroughs in Astronomy",
+  "coverImage": "Chapter_9_Full_Disk_Tycho.jpg",
+  "openerFit": "contain",
   "source": "Chapter_9_Breakthroughs_Reading_Edition.txt",
   "sourceSHA256": "4f080e9a28157f9fb1f12780313eb92880966afde2bdddf6e4fb5d31d6e9b9d3",
   "chunks": [
@@ -12,11 +14,6 @@
         "Connect Newton’s work with the contributions of Kepler and Galileo."
       ],
       "content": [
-        {
-          "file": "Chapter_9_Telescope.png",
-          "caption": "The narrow eyepiece and large front lens lie along the same straight tube.",
-          "credit": "AI illustration reused from Chapter 1"
-        },
         {
           "text": "Explore"
         },

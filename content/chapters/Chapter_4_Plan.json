@@ -1,5 +1,8 @@
 {
   "title": "Chapter 4 - Jupiter",
+  "coverImage": "Chapter_4_Jupiter_Full_Disk_Juno.jpg",
+  "openerImage": "Chapter_4_Shadow_Juno.jpg",
+  "openerFit": "contain",
   "source": "Chapter_4_Jupiter_Reading_Edition.txt",
   "sourceSHA256": "06baa94121583d20346db697cba5e01eacb88c65c13366e2125dbca9abd111dc",
   "chunks": [
@@ -11,11 +14,6 @@
         "Light spreads over an area that grows with the square of the distance. At five times the distance, each square mile receives one twenty-fifth as much light."
       ],
       "content": [
-        {
-          "file": "Chapter_4_Telescope.png",
-          "caption": "The narrow eyepiece and large front lens lie along the same straight tube.",
-          "credit": "AI illustration reused from Chapter 1"
-        },
         {
           "text": "Explore"
         },

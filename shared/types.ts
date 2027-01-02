@@ -91,10 +91,23 @@ export interface ChapterReviewData {
   exploreMore: { index: number; text: string }[];
 }
 
+export type OpenerMediaFit = 'cover' | 'contain';
+
+export interface ChapterOpenerMedia {
+  url: string;
+  alt: string;
+  credit?: string;
+  source?: string;
+  fit: OpenerMediaFit;
+}
+
 export interface RawChapterPlan {
   id?: string;
   chapterNumber?: number;
   title: string;
+  coverImage?: string;
+  openerImage?: string;
+  openerFit?: OpenerMediaFit;
   source?: string;
   sourceSHA256?: string;
   chunks: RawChapterChunk[];
@@ -141,6 +154,7 @@ export interface LoadedChapter {
   chapterNumber: number;
   title: string;
   coverImage?: string;
+  openerMedia?: ChapterOpenerMedia;
   chunks: ParsedChunk[];
   reviewPolicy: ReviewPolicy;
   chapterReview: ChapterReviewData;

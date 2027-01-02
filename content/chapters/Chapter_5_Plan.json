@@ -1,5 +1,8 @@
 {
   "title": "Chapter 5 - Saturn",
+  "coverImage": "Chapter_5_Full_Disk_Saturn.jpg",
+  "openerImage": "Chapter_5_Hubble.jpg",
+  "openerFit": "contain",
   "source": "Chapter_5_Saturn_Reading_Edition.txt",
   "sourceSHA256": "40f3a435a8a2098f4fcf36b7d58763019b40100db0ea8dfca7cae8270f96c59e",
   "chunks": [
@@ -12,11 +15,6 @@
         "Distinguish what ancient observers could see from what a telescope reveals."
       ],
       "content": [
-        {
-          "file": "Chapter_5_Telescope.png",
-          "caption": "The narrow eyepiece and large front lens lie along the same straight tube.",
-          "credit": "AI illustration reused from Chapter 1"
-        },
         {
           "text": "Explore"
         },

@@ -2,7 +2,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { parseAppendixStrings, parseChapterReview } from '../../shared/appendixParser.js';
 import { parseChunkContent } from '../../shared/contentParser.js';
-import type { LoadedChapter, RawChapterPlan, ReviewPolicy } from '../../shared/types.js';
+import type {
+  ChapterOpenerMedia,
+  LoadedChapter,
+  ParsedBlock,
+  RawChapterPlan,
+  ReviewPolicy
+} from '../../shared/types.js';
 
 const DEFAULT_REVIEW_POLICY: ReviewPolicy = {
   method: 'socratic',
@@ -32,19 +38,85 @@ function deriveChapterNumber(plan: RawChapterPlan, fileName: string, fallbackInd
   return fallbackIndex + 1;
 }
 
-function pickCoverImage(chunks: LoadedChapter['chunks']): string | undefined {
-  // Prefer a prominent visual (skip tiny decorative icons if a second image exists)
-  const images: string[] = [];
+type ImageBlock = Extract<ParsedBlock, { kind: 'image' }>;
+
+function toImageUrl(fileOrUrl: string): string {
+  const trimmed = fileOrUrl.trim();
+  if (trimmed.startsWith('/')) return trimmed;
+  return `/content/images/${encodeURIComponent(trimmed)}`;
+}
+
+function collectImageBlocks(chunks: LoadedChapter['chunks']): { chunkIndex: number; block: ImageBlock }[] {
+  const result: { chunkIndex: number; block: ImageBlock }[] = [];
   for (const chunk of chunks) {
     for (const block of chunk.blocks) {
       if (block.kind === 'image') {
-        images.push(block.url);
+        result.push({ chunkIndex: chunk.index, block });
       }
     }
   }
-  if (images.length === 0) return undefined;
-  const preferred = images.find((u) => /lunar_features|full|mars|apollo|earth/i.test(u));
-  return preferred ?? images[0];
+  return result;
+}
+
+function pickCoverImage(
+  plan: RawChapterPlan,
+  chunks: LoadedChapter['chunks']
+): string | undefined {
+  if (plan.coverImage && plan.coverImage.trim()) {
+    return toImageUrl(plan.coverImage);
+  }
+
+  // Prefer a prominent visual (skip decorative telescope openers if another image exists)
+  const imageBlocks = collectImageBlocks(chunks);
+  if (imageBlocks.length === 0) return undefined;
+
+  const nonTelescope = imageBlocks.filter((entry) => !/telescope\.png$/i.test(entry.block.file));
+  const pool = nonTelescope.length > 0 ? nonTelescope : imageBlocks;
+  const preferred = pool.find((entry) =>
+    /full_disk|earthshine|hubble_syrtis_major|m31|valles_marineris|lunar_features|full|mars|apollo|earth/i.test(
+      entry.block.file
+    )
+  );
+  return (preferred ?? pool[0]).block.url;
+}
+
+function resolveOpenerMedia(
+  plan: RawChapterPlan,
+  chunks: LoadedChapter['chunks'],
+  coverImage?: string
+): ChapterOpenerMedia | undefined {
+  const imageBlocks = collectImageBlocks(chunks);
+  const chunk0Urls = new Set(
+    imageBlocks.filter((entry) => entry.chunkIndex === 0).map((entry) => entry.block.url)
+  );
+
+  let targetUrl: string | undefined;
+  if (plan.openerImage && plan.openerImage.trim()) {
+    targetUrl = toImageUrl(plan.openerImage);
+  } else if (coverImage && !chunk0Urls.has(coverImage)) {
+    targetUrl = coverImage;
+  } else {
+    const laterImages = imageBlocks.filter(
+      (entry) => entry.chunkIndex > 0 && !/telescope\.png$/i.test(entry.block.file)
+    );
+    const preferredLater = laterImages.find((entry) =>
+      /full_disk|earthshine|hubble|webb|juno|cassini|m31|nucleus|shadow|ceres|apollo/i.test(
+        entry.block.file
+      )
+    );
+    targetUrl = (preferredLater ?? laterImages[0])?.block.url ?? coverImage;
+  }
+
+  if (!targetUrl) return undefined;
+
+  const matched = imageBlocks.find((entry) => entry.block.url === targetUrl)?.block;
+  return {
+    url: targetUrl,
+    alt: matched?.caption || plan.title,
+    credit: matched?.credit,
+    source: matched?.source,
+    fit: plan.openerFit ?? 'cover'
+  };
 }
 
 export class ContentLoader {
@@ -84,12 +156,16 @@ export class ContentLoader {
           ? parseChapterReview(raw)
           : parseAppendixStrings(raw.appendix ?? []);
 
+      const coverImage = pickCoverImage(raw, chunks);
+      const openerMedia = resolveOpenerMedia(raw, chunks, coverImage);
+
       loaded.push({
         id,
         fileName,
         chapterNumber,
         title: raw.title,
-        coverImage: pickCoverImage(chunks),
+        coverImage,
+        openerMedia,
         chunks,
         reviewPolicy: raw.reviewPolicy ?? DEFAULT_REVIEW_POLICY,
         chapterReview,
